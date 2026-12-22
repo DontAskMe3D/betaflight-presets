@@ -1,0 +1,20 @@
+#$ TITLE: Grins - Basis
+#$ FIRMWARE_VERSION: 4.4
+#$ FIRMWARE_VERSION: 4.5
+#$ FIRMWARE_VERSION: 2025.12
+#$ CATEGORY: OTHER
+#$ STATUS: COMMUNITY
+#$ KEYWORDS: grins, basis, standard
+#$ AUTHOR: Grins
+#$ DESCRIPTION: Allgemeine Einstellungen, die auf allen Drohnen gleich sind. Ports, Motoren, Akku und Tune bleiben unberuehrt.
+
+# Armen in jeder Lage erlauben
+set small_angle = 180
+# Zellspannung statt Gesamtspannung an den Sender melden
+set report_cell_voltage = ON
+feature TELEMETRY
+set rc_smoothing_auto_factor = 25
+set rc_smoothing_auto_factor_throttle = 25
+beacon RX_SET
+set debug_mode = GYRO_SCALED
+set pilot_name = Grins

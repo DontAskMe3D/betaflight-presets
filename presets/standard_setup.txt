@@ -1,0 +1,61 @@
+#$ TITLE: Grins - Standard-Setup
+#$ FIRMWARE_VERSION: 4.4
+#$ FIRMWARE_VERSION: 4.5
+#$ FIRMWARE_VERSION: 2025.12
+#$ CATEGORY: OTHER
+#$ STATUS: COMMUNITY
+#$ KEYWORDS: grins, standard, setup, walksnail
+#$ AUTHOR: Grins
+#$ DESCRIPTION: Mein Grundsetup fuer eine neue Drohne. Unten auswaehlen, was uebernommen werden soll.
+#$ DESCRIPTION: Nicht enthalten: Ports, Empfaenger, Board-Ausrichtung, Akkuwerte, Filter und PID-Tune.
+#$ WARNING: Vorher ein Backup machen. Danach ohne Propeller Schalter, Motorreihenfolge und Drehrichtung pruefen.
+#$ FORCE_OPTIONS_REVIEW: true
+
+#$ OPTION BEGIN (CHECKED): Basis
+    #$ INCLUDE: presets/bausteine/basis.txt
+#$ OPTION END
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Modes
+    #$ OPTION BEGIN (CHECKED): Modes Standard
+        #$ INCLUDE: presets/bausteine/modes_standard.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Modes Mobula8
+        #$ INCLUDE: presets/bausteine/modes_mobula8.txt
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Rates
+    #$ OPTION BEGIN (CHECKED): Rates Betaflight
+        #$ INCLUDE: presets/bausteine/rates_betaflight.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Rates Mobula8 (Actual)
+        #$ INCLUDE: presets/bausteine/rates_mobula8.txt
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION_GROUP BEGIN: Walksnail
+    #$ OPTION BEGIN (CHECKED): OSD auf Walksnail HD
+        #$ INCLUDE: presets/bausteine/osd_walksnail.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (CHECKED): VTX-Tabelle
+        #$ INCLUDE: presets/bausteine/vtx_walksnail.txt
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) OSD-Layout
+    #$ OPTION BEGIN (CHECKED): Layout Crazybee
+        #$ INCLUDE: presets/bausteine/osd_layout_crazybee.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Layout Mobula8
+        #$ INCLUDE: presets/bausteine/osd_layout_mobula8.txt
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION_GROUP BEGIN: Motoren (vorher pruefen)
+    #$ OPTION BEGIN (UNCHECKED): DShot300 mit RPM-Filter
+        #$ INCLUDE: presets/bausteine/motoren_dshot300.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Props out
+        #$ INCLUDE: presets/bausteine/motoren_props_out.txt
+    #$ OPTION END
+#$ OPTION_GROUP END

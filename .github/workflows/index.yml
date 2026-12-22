@@ -1,0 +1,20 @@
+name: index.json aktualisieren
+on:
+  push:
+    branches: [main]
+    paths: ["presets/**", "tools/**"]
+permissions:
+  contents: write
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tools/index.mjs
+      - run: |
+          git add index.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "index.json aktualisiert"
+          git push

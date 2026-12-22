@@ -1,0 +1,13 @@
+#$ TITLE: Grins - Props out
+#$ FIRMWARE_VERSION: 4.4
+#$ FIRMWARE_VERSION: 4.5
+#$ FIRMWARE_VERSION: 2025.12
+#$ CATEGORY: OTHER
+#$ STATUS: COMMUNITY
+#$ KEYWORDS: grins, motor, props out
+#$ AUTHOR: Grins
+#$ DESCRIPTION: Meldet Betaflight, dass die Motoren andersherum drehen (Props out). Dreht die Motoren nicht selbst um.
+
+#$ WARNING: Nur verwenden, wenn die Motoren wirklich Props out drehen. Danach die Drehrichtung ohne Propeller pruefen, sonst dreht die Drohne beim Start unkontrolliert.
+
+set yaw_motors_reversed = ON

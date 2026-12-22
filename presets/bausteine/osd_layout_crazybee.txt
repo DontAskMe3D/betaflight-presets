@@ -1,0 +1,20 @@
+#$ TITLE: Grins - OSD-Layout Crazybee
+#$ FIRMWARE_VERSION: 4.4
+#$ FIRMWARE_VERSION: 4.5
+#$ FIRMWARE_VERSION: 2025.12
+#$ CATEGORY: OSD
+#$ STATUS: COMMUNITY
+#$ KEYWORDS: grins, osd, layout
+#$ AUTHOR: Grins
+#$ DESCRIPTION: OSD-Positionen der Crazybee. Elemente, die hier nicht stehen, bleiben wie sie sind.
+
+set osd_rssi_dbm_alarm = -95
+set osd_rssi_dbm_pos = 3556
+set osd_throttle_pos = 3589
+set osd_pilot_name_pos = 2614
+set osd_warnings_pos = 14642
+set osd_avg_cell_voltage_pos = 2375
+set osd_battery_usage_pos = 35175
+set osd_stick_overlay_left_pos = 2481
+set osd_stick_overlay_right_pos = 2489
+set osd_stat_bitmask = 8484652

@@ -1,0 +1,267 @@
+defaults nosave
+
+
+# version
+# Betaflight / STM32F405 (S405) 4.4.3 Nov 18 2023 / 14:10:15 (738127e7e) MSP API: 1.45
+
+# config: YES
+
+# start the command batch
+batch start
+
+# reset configuration to default settings
+defaults nosave
+
+board_name BETAFLIGHTF4
+manufacturer_id FPVM
+# mcu_id entfernt
+signature 
+
+# name: Mobula8 Walksnai
+
+# feature
+feature -TELEMETRY
+feature OSD
+
+# serial
+serial 0 131073 115200 57600 0 115200
+serial 1 64 115200 57600 0 115200
+
+# beacon
+beacon RX_LOST
+beacon RX_SET
+
+# aux
+aux 0 0 0 1800 2100 0 0
+aux 1 1 1 900 1200 0 0
+aux 2 35 2 1800 2100 0 0
+
+# vtxtable
+vtxtable bands 5
+vtxtable channels 8
+vtxtable band 1 BOSCAM_A A CUSTOM     0    0    0    0    0    0    0    0
+vtxtable band 2 BOSCAM_B B CUSTOM     0    0    0    0    0    0    0    0
+vtxtable band 3 BOSCAM_E E CUSTOM     0    0    0    0    0    0    0    0
+vtxtable band 4 FATSHARK F CUSTOM     0 5760    0 5800    0    0    0    0
+vtxtable band 5 RACEBAND R CUSTOM  5658 5695 5732 5769 5806 5843 5880 5917
+vtxtable powerlevels 3
+vtxtable powervalues 14 23 0
+vtxtable powerlabels 25 200 0
+
+# master
+set gyro_lpf1_static_hz = 0
+set dyn_notch_q = 500
+set dyn_notch_min_hz = 120
+set dyn_notch_max_hz = 450
+set gyro_lpf1_dyn_min_hz = 0
+set acc_lpf_hz = 10
+set acc_calibration = 12,15,-60,1
+set baro_hardware = NONE
+set blackbox_sample_rate = 1/2
+set dshot_idle_value = 1000
+set dshot_bidir = ON
+set motor_pwm_protocol = DSHOT300
+set motor_poles = 12
+set current_meter = ADC
+set battery_meter = ADC
+set ibata_scale = 470
+set beeper_dshot_beacon_tone = 3
+set yaw_motors_reversed = ON
+set small_angle = 180
+set osd_vbat_pos = 234
+set osd_rssi_pos = 314
+set osd_link_quality_pos = 3491
+set osd_link_tx_power_pos = 234
+set osd_rssi_dbm_pos = 3459
+set osd_rsnr_pos = 234
+set osd_tim_1_pos = 234
+set osd_tim_2_pos = 2529
+set osd_remaining_time_estimate_pos = 234
+set osd_flymode_pos = 3555
+set osd_anti_gravity_pos = 234
+set osd_g_force_pos = 234
+set osd_throttle_pos = 1475
+set osd_vtx_channel_pos = 33
+set osd_crosshairs_pos = 2328
+set osd_ah_sbar_pos = 206
+set osd_ah_pos = 78
+set osd_current_pos = 2433
+set osd_mah_drawn_pos = 2466
+set osd_wh_drawn_pos = 234
+set osd_motor_diag_pos = 234
+set osd_craft_name_pos = 2542
+set osd_pilot_name_pos = 234
+set osd_gps_speed_pos = 65
+set osd_gps_lon_pos = 33
+set osd_gps_lat_pos = 49
+set osd_gps_sats_pos = 88
+set osd_home_dir_pos = 79
+set osd_home_dist_pos = 364
+set osd_flight_dist_pos = 234
+set osd_compass_bar_pos = 234
+set osd_altitude_pos = 234
+set osd_pid_roll_pos = 234
+set osd_pid_pitch_pos = 234
+set osd_pid_yaw_pos = 234
+set osd_debug_pos = 234
+set osd_power_pos = 234
+set osd_pidrate_profile_pos = 234
+set osd_warnings_pos = 2512
+set osd_avg_cell_voltage_pos = 2498
+set osd_pit_ang_pos = 234
+set osd_rol_ang_pos = 234
+set osd_battery_usage_pos = 234
+set osd_disarmed_pos = 2480
+set osd_nheading_pos = 234
+set osd_up_down_reference_pos = 205
+set osd_ready_mode_pos = 234
+set osd_esc_tmp_pos = 234
+set osd_esc_rpm_pos = 161
+set osd_esc_rpm_freq_pos = 234
+set osd_rtc_date_time_pos = 234
+set osd_adjustment_range_pos = 234
+set osd_flip_arrow_pos = 234
+set osd_core_temp_pos = 2103
+set osd_log_status_pos = 234
+set osd_stick_overlay_left_pos = 234
+set osd_stick_overlay_right_pos = 234
+set osd_rate_profile_name_pos = 234
+set osd_pid_profile_name_pos = 234
+set osd_profile_name_pos = 234
+set osd_rcchannels_pos = 234
+set osd_camera_frame_pos = 35
+set osd_efficiency_pos = 234
+set osd_total_flights_pos = 234
+set osd_aux_pos = 234
+set osd_sys_goggle_voltage_pos = 234
+set osd_sys_vtx_voltage_pos = 234
+set osd_sys_bitrate_pos = 234
+set osd_sys_delay_pos = 234
+set osd_sys_distance_pos = 234
+set osd_sys_lq_pos = 234
+set osd_sys_goggle_dvr_pos = 234
+set osd_sys_vtx_dvr_pos = 234
+set osd_sys_warnings_pos = 234
+set osd_sys_vtx_temp_pos = 234
+set osd_sys_fan_speed_pos = 234
+set osd_displayport_device = MSP
+set osd_canvas_width = 50
+set osd_canvas_height = 18
+set debug_mode = GYRO_SCALED
+set vtx_band = 5
+set vtx_channel = 1
+set vtx_power = 1
+set vtx_freq = 5658
+set vcd_video_system = HD
+set gyro_1_sensor_align = CW0
+set gyro_1_align_yaw = 0
+set craft_name = Mobula8 Walksnai
+
+profile 0
+
+# profile 0
+set vbat_sag_compensation = 100
+set p_pitch = 62
+set i_pitch = 99
+set d_pitch = 55
+set f_pitch = 143
+set p_roll = 59
+set i_roll = 95
+set d_roll = 46
+set f_roll = 138
+set p_yaw = 59
+set i_yaw = 95
+set f_yaw = 138
+set d_min_roll = 34
+set d_min_pitch = 41
+set thrust_linear = 20
+set feedforward_averaging = 2_POINT
+set feedforward_smooth_factor = 65
+set dyn_idle_min_rpm = 45
+set simplified_master_multiplier = 115
+set simplified_i_gain = 90
+set simplified_pi_gain = 115
+set simplified_pitch_d_gain = 105
+set tpa_breakpoint = 1250
+
+profile 1
+
+# profile 1
+set dterm_lpf1_dyn_min_hz = 90
+set dterm_lpf1_dyn_max_hz = 180
+set dterm_lpf1_static_hz = 90
+set dterm_lpf2_static_hz = 180
+set vbat_sag_compensation = 100
+set anti_gravity_gain = 90
+set iterm_relax_cutoff = 5
+set pidsum_limit = 1000
+set pidsum_limit_yaw = 1000
+set yaw_lowpass_hz = 125
+set p_pitch = 75
+set i_pitch = 134
+set d_pitch = 76
+set f_pitch = 199
+set p_roll = 71
+set i_roll = 127
+set d_roll = 67
+set f_roll = 191
+set p_yaw = 71
+set i_yaw = 127
+set f_yaw = 191
+set d_min_roll = 67
+set d_min_pitch = 76
+set thrust_linear = 20
+set feedforward_averaging = 2_POINT
+set feedforward_smooth_factor = 65
+set dyn_idle_min_rpm = 40
+set simplified_pids_mode = OFF
+set simplified_master_multiplier = 115
+set simplified_i_gain = 90
+set simplified_pi_gain = 115
+set simplified_feedforward_gain = 0
+set simplified_pitch_d_gain = 105
+set simplified_dterm_filter = OFF
+set simplified_dterm_filter_multiplier = 80
+set tpa_breakpoint = 1250
+
+profile 2
+
+profile 3
+
+# restore original profile selection
+profile 0
+
+rateprofile 0
+
+# rateprofile 0
+set roll_rc_rate = 15
+set pitch_rc_rate = 15
+set yaw_rc_rate = 15
+set roll_expo = 39
+set pitch_expo = 39
+set yaw_expo = 39
+set roll_srate = 49
+set pitch_srate = 49
+set yaw_srate = 49
+
+rateprofile 1
+
+rateprofile 2
+
+# rateprofile 2
+set roll_rc_rate = 19
+set pitch_rc_rate = 19
+set yaw_rc_rate = 19
+set roll_expo = 39
+set pitch_expo = 39
+set yaw_expo = 39
+set roll_srate = 49
+set pitch_srate = 49
+set yaw_srate = 49
+
+rateprofile 3
+
+# restore original rateprofile selection
+rateprofile 2
+
+# save configuration

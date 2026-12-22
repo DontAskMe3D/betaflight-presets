@@ -1,0 +1,13 @@
+#$ TITLE: Grins - DShot300 mit RPM-Filter
+#$ FIRMWARE_VERSION: 4.4
+#$ FIRMWARE_VERSION: 4.5
+#$ FIRMWARE_VERSION: 2025.12
+#$ CATEGORY: OTHER
+#$ STATUS: COMMUNITY
+#$ KEYWORDS: grins, motor, dshot, rpm
+#$ AUTHOR: Grins
+#$ DESCRIPTION: Bidirektionales DShot300 fuer Motoren mit 12 Magneten. Die ESC-Firmware muss es unterstuetzen (z. B. Bluejay, BLHeli_32, AM32).
+
+set motor_pwm_protocol = DSHOT300
+set dshot_bidir = ON
+set motor_poles = 12

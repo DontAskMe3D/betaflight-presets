@@ -1,0 +1,409 @@
+{
+  "majorVersion": 1,
+  "minorVersion": 0,
+  "settings": {
+    "MetapropertyDirective": "#$",
+    "PresetCategories": {
+      "TUNE": "TUNE",
+      "RATES": "RATES",
+      "OSD": "OSD",
+      "VTX": "VTX",
+      "LEDS": "LEDS",
+      "MODES": "MODES",
+      "FILTERS": "FILTERS",
+      "RC_LINK": "RC_LINK",
+      "BNF": "BNF",
+      "OTHER": "OTHER"
+    },
+    "PresetCategoriesPriorities": {
+      "TUNE": 1000000000000,
+      "RATES": 10000,
+      "OSD": 0,
+      "VTX": 1000000,
+      "LEDS": 0,
+      "MODES": 0,
+      "FILTERS": 100,
+      "RC_LINK": 10000000000,
+      "BNF": 0,
+      "OTHER": 0
+    },
+    "MetadataTypes": {
+      "STRING": "STRING",
+      "STRING_ARRAY": "STRING_ARRAY",
+      "PRESET_CATEGORY": "PRESET_CATEGORY",
+      "FILE_PATH": "FILE_PATH",
+      "BOOLEAN": "BOOLEAN",
+      "WORDS_ARRAY": "WORDS_ARRAY",
+      "FILE_PATH_ARRAY": "FILE_PATH_ARRAY",
+      "PRESET_STATUS": "PRESET_STATUS",
+      "PRIORITY": "PRIORITY",
+      "PARSER": "PARSER"
+    },
+    "OptionsDirectives": {
+      "OPTION_DIRECTIVE": "option",
+      "BEGIN_OPTION_DIRECTIVE": "option begin",
+      "END_OPTION_DIRECTIVE": "option end",
+      "OPTION_CHECKED": "(checked)",
+      "OPTION_UNCHECKED": "(unchecked)",
+      "BEGIN_OPTION_GROUP_DIRECTIVE": "option_group begin",
+      "END_OPTION_GROUP_DIRECTIVE": "option_group end",
+      "EXCLUSIVE_OPTION_GROUP": "(exclusive)"
+    },
+    "PresetStatusEnum": [
+      "OFFICIAL",
+      "COMMUNITY",
+      "EXPERIMENTAL"
+    ],
+    "ParserEnum": [
+      "TEXT",
+      "MARKED"
+    ],
+    "presetsDir": "presets",
+    "presetsFileEncoding": "utf-8",
+    "presetsFileMetadata": {
+      "title": {
+        "type": "STRING",
+        "optional": false
+      },
+      "firmware_version": {
+        "type": "STRING_ARRAY",
+        "optional": false
+      },
+      "category": {
+        "type": "PRESET_CATEGORY",
+        "optional": false
+      },
+      "status": {
+        "type": "PRESET_STATUS",
+        "optional": false
+      },
+      "author": {
+        "type": "STRING",
+        "optional": true
+      },
+      "description": {
+        "type": "STRING_ARRAY",
+        "optional": true
+      },
+      "include": {
+        "type": "FILE_PATH_ARRAY",
+        "optional": true
+      },
+      "keywords": {
+        "type": "WORDS_ARRAY",
+        "optional": true
+      },
+      "hidden": {
+        "type": "BOOLEAN",
+        "optional": true
+      },
+      "discussion": {
+        "type": "STRING",
+        "optional": true
+      },
+      "warning": {
+        "type": "STRING",
+        "optional": true
+      },
+      "disclaimer": {
+        "type": "STRING",
+        "optional": true
+      },
+      "include_warning": {
+        "type": "FILE_PATH_ARRAY",
+        "optional": true
+      },
+      "include_disclaimer": {
+        "type": "FILE_PATH_ARRAY",
+        "optional": true
+      },
+      "priority": {
+        "type": "PRIORITY",
+        "optional": true
+      },
+      "force_options_review": {
+        "type": "BOOLEAN",
+        "optional": true
+      },
+      "parser": {
+        "type": "PARSER",
+        "optional": true
+      }
+    }
+  },
+  "uniqueValues": {
+    "firmware_version": [
+      "2025.12",
+      "4.4",
+      "4.5"
+    ],
+    "category": [
+      "MODES",
+      "OSD",
+      "OTHER",
+      "RATES",
+      "VTX"
+    ],
+    "author": [
+      "Grins"
+    ],
+    "keywords": [
+      "actual",
+      "aux",
+      "basis",
+      "dshot",
+      "grins",
+      "hd",
+      "layout",
+      "mobula8",
+      "modes",
+      "motor",
+      "osd",
+      "props out",
+      "rates",
+      "rpm",
+      "setup",
+      "standard",
+      "vtx",
+      "vtxtable",
+      "walksnail"
+    ]
+  },
+  "presets": [
+    {
+      "fullPath": "presets/bausteine/basis.txt",
+      "hash": "9638402e1bba28fedd693bf4b6ac299c5f0e79ce4c688991b04f132084386008",
+      "title": "Grins - Basis",
+      "firmware_version": [
+        "4.4",
+        "4.5",
+        "2025.12"
+      ],
+      "category": "OTHER",
+      "status": "COMMUNITY",
+      "keywords": [
+        "grins",
+        "basis",
+        "standard"
+      ],
+      "author": "Grins",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/bausteine/modes_mobula8.txt",
+      "hash": "a410c21bb1fc032b95a94e1e2e18fe6c7b8d2f82380a378f1836d33c29d65ead",
+      "title": "Grins - Modes Mobula8",
+      "firmware_version": [
+        "4.4",
+        "4.5",
+        "2025.12"
+      ],
+      "category": "MODES",
+      "status": "COMMUNITY",
+      "keywords": [
+        "grins",
+        "modes",
+        "aux",
+        "mobula8"
+      ],
+      "author": "Grins",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/bausteine/modes_standard.txt",
+      "hash": "07fb5ee3af7ec5238a5346d9414f8dbe6fffba12cbb90491d620fb4d9522582b",
+      "title": "Grins - Modes Standard",
+      "firmware_version": [
+        "4.4",
+        "4.5",
+        "2025.12"
+      ],
+      "category": "MODES",
+      "status": "COMMUNITY",
+      "keywords": [
+        "grins",
+        "modes",
+        "aux"
+      ],
+      "author": "Grins",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/bausteine/motoren_dshot300.txt",
+      "hash": "f8f5fddf9501e6e70a500aba9510fa21c41660b3d2ab3fddc2eb59e11e1904c8",
+      "title": "Grins - DShot300 mit RPM-Filter",
+      "firmware_version": [
+        "4.4",
+        "4.5",
+        "2025.12"
+      ],
+      "category": "OTHER",
+      "status": "COMMUNITY",
+      "keywords": [
+        "grins",
+        "motor",
+        "dshot",
+        "rpm"
+      ],
+      "author": "Grins",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/bausteine/motoren_props_out.txt",
+      "hash": "79bd58cea44aec6f53f38574aa9482a38eae51f5a243822391dfcc1c9113c513",
+      "title": "Grins - Props out",
+      "firmware_version": [
+        "4.4",
+        "4.5",
+        "2025.12"
+      ],
+      "category": "OTHER",
+      "status": "COMMUNITY",
+      "keywords": [
+        "grins",
+        "motor",
+        "props out"
+      ],
+      "author": "Grins",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/bausteine/osd_layout_crazybee.txt",
+      "hash": "3d1996a9ae60e81d75bf19922ba31da22d3944a531e48b461afc21dff358ed7a",
+      "title": "Grins - OSD-Layout Crazybee",
+      "firmware_version": [
+        "4.4",
+        "4.5",
+        "2025.12"
+      ],
+      "category": "OSD",
+      "status": "COMMUNITY",
+      "keywords": [
+        "grins",
+        "osd",
+        "layout"
+      ],
+      "author": "Grins",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/bausteine/osd_layout_mobula8.txt",
+      "hash": "ec97a07e66977e4837bfb08db99b462f6719803990ece293453c0aa4bf506b0c",
+      "title": "Grins - OSD-Layout Mobula8",
+      "firmware_version": [
+        "4.4",
+        "4.5",
+        "2025.12"
+      ],
+      "category": "OSD",
+      "status": "COMMUNITY",
+      "keywords": [
+        "grins",
+        "osd",
+        "layout",
+        "mobula8"
+      ],
+      "author": "Grins",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/bausteine/osd_walksnail.txt",
+      "hash": "0186a5f899e84f1bf925a6f1f731c049df852bd55baa7147c7f9422bf003c7a0",
+      "title": "Grins - Walksnail OSD Grundlage",
+      "firmware_version": [
+        "4.4",
+        "4.5",
+        "2025.12"
+      ],
+      "category": "OSD",
+      "status": "COMMUNITY",
+      "keywords": [
+        "grins",
+        "osd",
+        "walksnail",
+        "hd"
+      ],
+      "author": "Grins",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/bausteine/rates_betaflight.txt",
+      "hash": "53d86d7a3c78fcf7f9f5315f5d3fccf4cc46aebb44643345f9324c4c6eb547e3",
+      "title": "Grins - Rates Betaflight",
+      "firmware_version": [
+        "4.4",
+        "4.5",
+        "2025.12"
+      ],
+      "category": "RATES",
+      "status": "COMMUNITY",
+      "keywords": [
+        "grins",
+        "rates"
+      ],
+      "author": "Grins",
+      "priority": 10000
+    },
+    {
+      "fullPath": "presets/bausteine/rates_mobula8.txt",
+      "hash": "e3900e51fae3e20792aef2fb801e64bc632236f25415ad0632b373ea302c56de",
+      "title": "Grins - Rates Mobula8 (Actual)",
+      "firmware_version": [
+        "4.4",
+        "4.5",
+        "2025.12"
+      ],
+      "category": "RATES",
+      "status": "COMMUNITY",
+      "keywords": [
+        "grins",
+        "rates",
+        "actual",
+        "mobula8"
+      ],
+      "author": "Grins",
+      "priority": 10000
+    },
+    {
+      "fullPath": "presets/bausteine/vtx_walksnail.txt",
+      "hash": "329afeb08e900834855e0e05f99b81fc36296856af9c3e9c8d3000ced27ddf69",
+      "title": "Grins - Walksnail VTX-Tabelle",
+      "firmware_version": [
+        "4.4",
+        "4.5",
+        "2025.12"
+      ],
+      "category": "VTX",
+      "status": "COMMUNITY",
+      "keywords": [
+        "grins",
+        "vtx",
+        "walksnail",
+        "vtxtable"
+      ],
+      "author": "Grins",
+      "priority": 1000000
+    },
+    {
+      "fullPath": "presets/standard_setup.txt",
+      "hash": "4daefa69cc237d7963bf51184e587388b1eada3768130fbfc674307305c46f05",
+      "title": "Grins - Standard-Setup",
+      "firmware_version": [
+        "4.4",
+        "4.5",
+        "2025.12"
+      ],
+      "category": "OTHER",
+      "status": "COMMUNITY",
+      "keywords": [
+        "grins",
+        "standard",
+        "setup",
+        "walksnail"
+      ],
+      "author": "Grins",
+      "force_options_review": true,
+      "priority": 0
+    }
+  ]
+}

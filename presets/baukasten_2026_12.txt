@@ -86,8 +86,8 @@
     #$ OPTION BEGIN (UNCHECKED): GPS einschalten
         #$ INCLUDE: presets/bausteine/gps.txt
     #$ OPTION END
-    #$ OPTION BEGIN (UNCHECKED): Rueckkehr auf AUX2 unten statt Pit Mode, Armen erst mit Fix
-        aux 4 0 0 900 900 0 0
+    #$ OPTION BEGIN (UNCHECKED): Rueckkehr auf AUX2 unten, Pit Mode Mitte, Armen erst mit Fix
+        aux 4 39 1 1300 1700 0 0
         aux 11 46 1 900 1300 0 0
         set gps_rescue_min_sats = 8
         set gps_rescue_return_alt = 30

@@ -1,0 +1,95 @@
+# NeutronRC F435 SE - Neustart fuer Chirp/Autotune
+# Fuer Betaflight 2026.12, gebaut mit der Option "Chirp", nach dem Flashen mit Full Chip Erase.
+# PIDs, Filter und Slider fehlen absichtlich und bleiben auf Standard.
+
+feature TELEMETRY
+
+# Ports aus dem alten Backup
+serial UART1 131073 115200 57600 0 115200
+serial UART5 64 115200 57600 0 115200
+
+# Modes aus dem alten Backup, Chirp neu auf AUX4 oben
+aux 0 0 0 1700 2100 0 0
+aux 1 1 2 1300 1700 0 0
+aux 2 55 3 1700 2100 0 0
+aux 3 13 3 1700 2100 0 0
+aux 4 35 2 900 1300 0 0
+aux 5 39 1 900 1300 0 0
+
+# VTX
+vtxtable bands 6
+vtxtable channels 8
+vtxtable band 1 BOSCAM_A A CUSTOM     0    0    0    0    0    0    0    0
+vtxtable band 2 BOSCAM_B B CUSTOM     0    0    0    0    0    0    0    0
+vtxtable band 3 BOSCAM_E E CUSTOM  5705    0    0    0    0    0    0    0
+vtxtable band 4 FATSHARK F CUSTOM  5740 5760    0 5800    0    0    0    0
+vtxtable band 5 RACEBAND R CUSTOM  5658 5695 5732 5769 5806 5843 5880 5917
+vtxtable band 6 LOWBAND  L CUSTOM     0    0    0    0    0    0    0    0
+vtxtable powerlevels 3
+vtxtable powervalues 14 23 0
+vtxtable powerlabels 25 200 0
+set vtx_band = 5
+set vtx_channel = 6
+set vtx_power = 1
+set vtx_freq = 5843
+
+# Hardware dieser Drohne
+set gyro_calib_noise_limit = 200
+set acc_calibration = 7,-72,-9,1
+set baro_hardware = NONE
+set rc_smoothing_auto_factor = 25
+set rc_smoothing_auto_factor_throttle = 25
+set dshot_bidir = ON
+set motor_output_reordering = 3,2,1,0,4,5,6,7
+set align_board_roll = 180
+set vbat_max_cell_voltage = 440
+set yaw_motors_reversed = ON
+set report_cell_voltage = ON
+set displayport_msp_fonts = 0,0,0,0
+set pilot_name = Gsus
+
+# OSD
+set osd_warn_bitmask = 270333
+set osd_link_quality_pos = 2615
+set osd_tim_2_pos = 3623
+set osd_flymode_pos = 3076
+set osd_throttle_pos = 3081
+set osd_vtx_channel_pos = 2054
+set osd_current_pos = 2598
+set osd_pilot_name_pos = 2068
+set osd_warnings_pos = 14676
+set osd_avg_cell_voltage_pos = 2444
+set osd_flip_arrow_pos = 2489
+set osd_rate_profile_name_pos = 2606
+set osd_stat_bitmask = 1882194596
+
+# Blackbox fuer den Autotune-Tab: ohne CHIRP lehnt er das Log ab
+set debug_mode = CHIRP
+
+# Rates
+rateprofile 0
+set thr_mid = 25
+set thr_expo = 65
+set rates_type = BETAFLIGHT
+set roll_rc_rate = 112
+set pitch_rc_rate = 90
+set yaw_rc_rate = 80
+set roll_srate = 70
+set pitch_srate = 70
+set yaw_srate = 70
+
+rateprofile 2
+set thr_mid = 25
+set thr_expo = 65
+set roll_rc_rate = 2
+set pitch_rc_rate = 2
+set yaw_rc_rate = 2
+set roll_srate = 50
+set pitch_srate = 50
+set yaw_srate = 50
+
+# Aktive Profile
+profile 0
+rateprofile 0
+
+save

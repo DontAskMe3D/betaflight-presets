@@ -1,0 +1,38 @@
+#$ TITLE: Grins - OSD leeren
+#$ FIRMWARE_VERSION: 4.4
+#$ FIRMWARE_VERSION: 4.5
+#$ FIRMWARE_VERSION: 2025.12
+#$ FIRMWARE_VERSION: 2026.12
+#$ CATEGORY: OSD
+#$ STATUS: COMMUNITY
+#$ KEYWORDS: grins, osd, leeren, layout
+#$ AUTHOR: Grins
+#$ DESCRIPTION: Blendet alle Anzeigen aus, die in den Grins-Layouts vorkommen, nur Warnungen bleiben.
+#$ DESCRIPTION: Vor einem Layout-Wechsel laden, damit nicht zwei Layouts uebereinander liegen.
+
+set osd_altitude_pos = 341
+set osd_avg_cell_voltage_pos = 341
+set osd_battery_usage_pos = 341
+set osd_core_temp_pos = 341
+set osd_craft_name_pos = 341
+set osd_crosshairs_pos = 341
+set osd_current_pos = 341
+set osd_disarmed_pos = 341
+set osd_flip_arrow_pos = 341
+set osd_flymode_pos = 341
+set osd_gps_lat_pos = 341
+set osd_gps_lon_pos = 341
+set osd_gps_sats_pos = 341
+set osd_gps_speed_pos = 341
+set osd_home_dir_pos = 341
+set osd_home_dist_pos = 341
+set osd_link_quality_pos = 341
+set osd_mah_drawn_pos = 341
+set osd_pilot_name_pos = 341
+set osd_rate_profile_name_pos = 341
+set osd_rssi_dbm_pos = 341
+set osd_stick_overlay_left_pos = 341
+set osd_stick_overlay_right_pos = 341
+set osd_throttle_pos = 341
+set osd_tim_2_pos = 341
+set osd_vtx_channel_pos = 341

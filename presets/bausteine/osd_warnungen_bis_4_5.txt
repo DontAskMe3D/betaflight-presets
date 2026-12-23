@@ -1,0 +1,11 @@
+#$ TITLE: Grins - OSD-Warnungen (bis 4.5)
+#$ FIRMWARE_VERSION: 4.4
+#$ FIRMWARE_VERSION: 4.5
+#$ CATEGORY: OSD
+#$ STATUS: COMMUNITY
+#$ KEYWORDS: grins, osd, warnungen
+#$ AUTHOR: Grins
+#$ DESCRIPTION: Akku, Failsafe, ESC, Beeper, GPS Rescue und schwaches Signal (dBm).
+
+set osd_rssi_dbm_alarm = -95
+set osd_warn_bitmask = 40959

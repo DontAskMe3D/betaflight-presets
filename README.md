@@ -23,6 +23,15 @@ Am einfachsten über den Configurator, siehe unten. Ohne Internet geht es auch �
 Einmalig unter **Presets → Preset Sources** eine Quelle anlegen: URL `https://github.com/DontAskMe3D/betaflight-presets`, Branch `main`, dann aktivieren.
 Danach nach **Grins** suchen. Klappt nur, solange das Repo öffentlich ist.
 
+## Baukasten für 2026.12
+
+**Grins - Baukasten 2026.12** enthält alles zum Ankreuzen: Racing- oder Stick-OSD, GPS, Rückkehr (GPS Rescue), GPS-Anzeigen und Chirp.
+
+- **Rückkehr:** liegt auf AUX2 oben. Erst per Schalter über freiem Feld testen, dann "Bei Funkverlust automatisch zurück" einschalten.
+- **Kompass:** erst benutzen, wenn die Richtung geprüft ist.
+- **OSD:** Die GPS-Anzeigen liegen in den Zeilen 2 bis 5 und passen zu allen drei Layouts.
+- **Nicht im Preset:** Ports, Ausrichtung, Motoren, Akku, Filter und PID-Tune. Die sind bei jeder Drohne anders.
+
 ## Neue Drohne mit Chirp und Autotune tunen
 
 Ab Betaflight 2026.12, Firmware mit der Option **Chirp** bauen.
@@ -38,7 +47,7 @@ Ab Betaflight 2026.12, Firmware mit der Option **Chirp** bauen.
 | Pfad | Inhalt |
 | --- | --- |
 | `presets/standard_setup.txt` | Alles zusammen, zum Ankreuzen (nur als Preset-Quelle) |
-| `presets/bausteine/` | Einzelne Presets: Basis, Modes, Rates, OSD, VTX, Motoren, Chirp |
+| `presets/bausteine/` | Einzelne Presets: Basis, Modes, Rates, OSD, VTX, Motoren, GPS, Chirp |
 | `drohnen/` | Vollständige Backups je Drohne, inklusive Tune |
 | `index.json` | Liste für den Configurator, wird automatisch erzeugt |
 

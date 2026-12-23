@@ -1,0 +1,31 @@
+#$ TITLE: Grins - OSD GPS-Anzeigen
+#$ FIRMWARE_VERSION: 4.4
+#$ FIRMWARE_VERSION: 4.5
+#$ FIRMWARE_VERSION: 2025.12
+#$ FIRMWARE_VERSION: 2026.12
+#$ CATEGORY: OSD
+#$ STATUS: COMMUNITY
+#$ KEYWORDS: grins, osd, gps, walksnail
+#$ AUTHOR: Grins
+#$ DESCRIPTION: Ergaenzt GPS-Anzeigen in den Zeilen 2 bis 5. Dort liegt in keinem der Grins-Layouts etwas, es ueberlappt also nichts.
+#$ DESCRIPTION: Koordinaten sind in DVR-Aufnahmen lesbar und verraten den Flugort.
+
+#$ OPTION_GROUP BEGIN: GPS-Anzeigen
+    #$ OPTION BEGIN (CHECKED): Rueckkehr: Satelliten, Entfernung, Hoehe, Pfeil zum Start
+        set osd_gps_sats_pos = 2113
+        set osd_home_dist_pos = 2145
+        set osd_altitude_pos = 2177
+        set osd_home_dir_pos = 2136
+    #$ OPTION END
+    #$ OPTION BEGIN (CHECKED): Tempo
+        set osd_gps_speed_pos = 2209
+    #$ OPTION END
+    #$ OPTION BEGIN (CHECKED): Flugmodus (zeigt RESC bei der Rueckkehr)
+        set osd_flymode_pos = 3140
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Koordinaten (zum Wiederfinden)
+        set osd_gps_lat_pos = 3172
+        set osd_gps_lon_pos = 3204
+    #$ OPTION END
+#$ OPTION_GROUP END
+

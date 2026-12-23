@@ -1,0 +1,155 @@
+#$ TITLE: Grins - Baukasten 2026.12
+#$ FIRMWARE_VERSION: 2026.12
+#$ CATEGORY: OTHER
+#$ STATUS: COMMUNITY
+#$ KEYWORDS: grins, baukasten, standard, setup, gps, chirp, osd, racing
+#$ AUTHOR: Grins
+#$ DESCRIPTION: Alles zum Ankreuzen: Racing oder GPS, Rueckkehr, OSD und Chirp. Unten auswaehlen, was die Drohne haben soll.
+#$ DESCRIPTION: Nicht enthalten, weil je Drohne verschieden: Ports, Ausrichtung, Motorreihenfolge, Akku, Kompass, Filter und PID-Tune.
+#$ WARNING: Vorher Backup machen. Danach ohne Propeller Schalter, Failsafe, Motorreihenfolge und Drehrichtung pruefen.
+#$ FORCE_OPTIONS_REVIEW: true
+
+#$ OPTION BEGIN (CHECKED): Basis
+    #$ INCLUDE: presets/bausteine/basis.txt
+#$ OPTION END
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Schalter
+    #$ OPTION BEGIN (CHECKED): Standard (AUX1 Arm, AUX3 Flugmodus, AUX4 Beeper)
+        #$ INCLUDE: presets/bausteine/modes_standard.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Mobula8
+        #$ INCLUDE: presets/bausteine/modes_mobula8.txt
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Rates
+    #$ OPTION BEGIN (CHECKED): Betaflight
+        #$ INCLUDE: presets/bausteine/rates_betaflight.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Mobula8 (Actual)
+        #$ INCLUDE: presets/bausteine/rates_mobula8.txt
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION_GROUP BEGIN: Rates-Extras
+    #$ OPTION BEGIN (UNCHECKED): Gaskurve fuer starke Drohnen
+        #$ INCLUDE: presets/bausteine/gaskurve.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Ruhige Rates in Rate-Profil 3
+        #$ INCLUDE: presets/bausteine/rates_ruhig.txt
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Motoren (vorher pruefen)
+    #$ OPTION BEGIN (UNCHECKED): DShot300 mit RPM-Filter, 12 Magnete
+        #$ INCLUDE: presets/bausteine/motoren_dshot300.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): DShot600 mit RPM-Filter, 14 Magnete
+        #$ INCLUDE: presets/bausteine/motoren_dshot600.txt
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION BEGIN (UNCHECKED): Props out (Drehrichtung vorher pruefen)
+    #$ INCLUDE: presets/bausteine/motoren_props_out.txt
+#$ OPTION END
+
+#$ OPTION_GROUP BEGIN: Walksnail
+    #$ OPTION BEGIN (CHECKED): OSD auf Walksnail HD
+        #$ INCLUDE: presets/bausteine/osd_walksnail.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (CHECKED): VTX-Tabelle
+        #$ INCLUDE: presets/bausteine/vtx_walksnail.txt
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION BEGIN (CHECKED): OSD vorher leeren (kein Durcheinander)
+    #$ INCLUDE: presets/bausteine/osd_leeren.txt
+#$ OPTION END
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) OSD-Layout
+    #$ OPTION BEGIN (CHECKED): Stick-Anzeige (Crazybee, Flywoo)
+        #$ INCLUDE: presets/bausteine/osd_layout_crazybee.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Racing (NeutronRC)
+        #$ INCLUDE: presets/bausteine/osd_layout_neutronrc.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Mobula8
+        #$ INCLUDE: presets/bausteine/osd_layout_mobula8.txt
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION BEGIN (CHECKED): OSD-Warnungen
+    #$ INCLUDE: presets/bausteine/osd_warnungen.txt
+#$ OPTION END
+
+#$ OPTION_GROUP BEGIN: GPS
+    #$ OPTION BEGIN (UNCHECKED): GPS einschalten
+        #$ INCLUDE: presets/bausteine/gps.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Rueckkehr auf AUX2 oben, Armen erst mit Fix
+        aux 11 46 1 1700 2100 0 0
+        set gps_rescue_min_sats = 8
+        set gps_rescue_return_alt = 30
+        set gps_rescue_initial_climb = 10
+        set gps_rescue_allow_arming_without_fix = OFF
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Kompass nicht benutzen
+        set mag_hardware = NONE
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Bei Funkverlust automatisch zurueck (erst nach Test)
+        set failsafe_procedure = GPS-RESCUE
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION_GROUP BEGIN: OSD fuer GPS
+    #$ OPTION BEGIN (UNCHECKED): Rueckkehr: Satelliten, Entfernung, Hoehe, Pfeil zum Start
+        set osd_gps_sats_pos = 2113
+        set osd_home_dist_pos = 2145
+        set osd_altitude_pos = 2177
+        set osd_home_dir_pos = 2136
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Tempo
+        set osd_gps_speed_pos = 2209
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Flugmodus (zeigt RESC bei der Rueckkehr)
+        set osd_flymode_pos = 3140
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Koordinaten (zum Wiederfinden)
+        set osd_gps_lat_pos = 3172
+        set osd_gps_lon_pos = 3204
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Chirp fuer Autotune, AUX4 oben (Firmware mit Option Chirp)
+    #$ OPTION BEGIN (UNCHECKED): PID-Loop 3,2 kHz (BMI270)
+        set debug_mode = CHIRP
+        set blackbox_mode = NORMAL
+        set blackbox_high_resolution = OFF
+        set blackbox_disable_setpoint = OFF
+        set blackbox_disable_gyro = OFF
+        set blackbox_disable_debug = OFF
+        set blackbox_sample_rate = 1/2
+        aux 10 55 3 1700 2100 0 0
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): PID-Loop 4 kHz
+        set debug_mode = CHIRP
+        set blackbox_mode = NORMAL
+        set blackbox_high_resolution = OFF
+        set blackbox_disable_setpoint = OFF
+        set blackbox_disable_gyro = OFF
+        set blackbox_disable_debug = OFF
+        set blackbox_sample_rate = 1/2
+        aux 10 55 3 1700 2100 0 0
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): PID-Loop 8 kHz
+        set debug_mode = CHIRP
+        set blackbox_mode = NORMAL
+        set blackbox_high_resolution = OFF
+        set blackbox_disable_setpoint = OFF
+        set blackbox_disable_gyro = OFF
+        set blackbox_disable_debug = OFF
+        set blackbox_sample_rate = 1/4
+        aux 10 55 3 1700 2100 0 0
+    #$ OPTION END
+#$ OPTION_GROUP END
+

@@ -7,9 +7,8 @@
 #$ STATUS: COMMUNITY
 #$ KEYWORDS: grins, osd, walksnail, layout
 #$ AUTHOR: Grins
-#$ DESCRIPTION: OSD-Positionen und Warnungen der NeutronRC F435 SE (53x20). Elemente, die hier nicht stehen, bleiben wie sie sind.
+#$ DESCRIPTION: OSD-Positionen der NeutronRC F435 SE (53x20). Elemente, die hier nicht stehen, bleiben wie sie sind.
 
-set osd_warn_bitmask = 270333
 set osd_link_quality_pos = 2615
 set osd_tim_2_pos = 3623
 set osd_flymode_pos = 3076

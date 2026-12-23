@@ -1,0 +1,155 @@
+# Flywoo F745 AIO mit GPS (M10), Betaflight 4.5.1, ausgelesen am 23.12.2026
+# Ohne Board-ID, Beschleunigungs- und Kompass-Kalibrierung
+
+# version
+# Betaflight / STM32F745 (S745) 4.5.1 Jul 27 2024 / 16:43:33 (77d01ba3b) MSP API: 1.46
+# config rev: 6440ad8
+
+# start the command batch
+
+# reset configuration to default settings
+
+board_name FLYWOOF745AIO
+manufacturer_id FLWO
+
+# feature
+feature GPS
+feature TELEMETRY
+feature LED_STRIP
+feature OSD
+
+# serial
+serial 3 131073 115200 57600 0 115200
+serial 4 64 115200 57600 0 115200
+serial 5 2 115200 57600 0 115200
+
+# beeper
+beeper -RX_LOST
+
+# beacon
+beacon RX_SET
+
+# aux
+aux 0 0 0 1700 2100 0 0
+aux 1 1 2 1300 1700 0 0
+aux 2 13 3 1700 2100 0 0
+aux 3 35 2 900 1300 0 0
+aux 4 39 1 900 1300 0 0
+
+# vtxtable
+vtxtable bands 6
+vtxtable channels 8
+vtxtable band 1 BOSCAM_A A CUSTOM     0    0    0    0    0    0    0    0
+vtxtable band 2 BOSCAM_B B CUSTOM     0    0    0    0    0    0    0    0
+vtxtable band 3 BOSCAM_E E CUSTOM  5705    0    0    0    0    0    0    0
+vtxtable band 4 FATSHARK F CUSTOM  5740 5760    0 5800    0    0    0    0
+vtxtable band 5 RACEBAND R CUSTOM  5658 5695 5732 5769 5806 5843 5880 5917
+vtxtable band 6 LOWBAND  L CUSTOM     0    0    0    0    0    0    0    0
+vtxtable powerlevels 3
+vtxtable powervalues 14 23 0
+vtxtable powerlabels 25 200 0
+
+# master
+set gyro_lpf1_static_hz = 0
+set gyro_lpf2_static_hz = 0
+set dyn_notch_count = 2
+set dyn_notch_min_hz = 150
+set dyn_notch_max_hz = 850
+set gyro_lpf1_dyn_min_hz = 0
+set gyro_lpf1_dyn_max_hz = 0
+set min_check = 1000
+set max_check = 2000
+set rc_smoothing_auto_factor = 25
+set rc_smoothing_auto_factor_throttle = 25
+set dshot_bidir = ON
+set motor_pwm_protocol = DSHOT300
+set motor_output_reordering = 0,2,1,3,4,5,6,7
+set align_board_roll = 180
+set align_board_yaw = 180
+set yaw_motors_reversed = ON
+set small_angle = 180
+set gps_ublox_use_galileo = ON
+set pid_process_denom = 2
+set simplified_gyro_filter = OFF
+set report_cell_voltage = ON
+set osd_warn_bitmask = 40959
+set osd_rssi_alarm = 1
+set osd_rssi_dbm_alarm = -95
+set osd_cap_alarm = 768
+set osd_alt_alarm = 0
+set osd_rssi_dbm_pos = 3556
+set osd_throttle_pos = 3589
+set osd_pilot_name_pos = 2614
+set osd_gps_lon_pos = 3076
+set osd_gps_lat_pos = 3108
+set osd_altitude_pos = 18823
+set osd_warnings_pos = 14642
+set osd_avg_cell_voltage_pos = 2375
+set osd_battery_usage_pos = 35175
+set osd_stick_overlay_left_pos = 2481
+set osd_stick_overlay_right_pos = 2489
+set osd_stat_bitmask = 8484652
+set osd_canvas_width = 50
+set osd_canvas_height = 18
+set debug_mode = GYRO_SCALED
+set vtx_band = 5
+set vtx_channel = 1
+set vtx_power = 2
+set vtx_freq = 5658
+set displayport_msp_fonts = 0,0,0,0
+set gyro_1_sensor_align = DEFAULT
+set rpm_filter_harmonics = 2
+set pilot_name = Gsus
+
+profile 0
+
+# profile 0
+set dterm_lpf1_dyn_min_hz = 90
+set dterm_lpf1_dyn_max_hz = 180
+set dterm_lpf1_static_hz = 90
+set dterm_lpf2_static_hz = 180
+set pidsum_limit = 1000
+set pidsum_limit_yaw = 1000
+set yaw_lowpass_hz = 0
+set feedforward_averaging = 2_POINT
+set feedforward_smooth_factor = 65
+set feedforward_jitter_factor = 3
+set feedforward_boost = 18
+set dyn_idle_min_rpm = 35
+set simplified_pids_mode = OFF
+set simplified_master_multiplier = 150
+set simplified_d_gain = 90
+set simplified_dmax_gain = 0
+set simplified_dterm_filter_multiplier = 120
+set ez_landing_limit = 5
+
+profile 1
+
+profile 2
+
+profile 3
+
+# restore original profile selection
+profile 0
+
+rateprofile 0
+
+# rateprofile 0
+set rates_type = BETAFLIGHT
+set roll_rc_rate = 112
+set pitch_rc_rate = 90
+set yaw_rc_rate = 80
+set roll_srate = 70
+set pitch_srate = 70
+set yaw_srate = 70
+
+rateprofile 1
+
+rateprofile 2
+
+rateprofile 3
+
+# restore original rateprofile selection
+rateprofile 0
+
+# save configuration

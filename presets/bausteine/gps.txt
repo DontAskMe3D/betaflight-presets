@@ -1,0 +1,16 @@
+#$ TITLE: Grins - GPS
+#$ FIRMWARE_VERSION: 4.4
+#$ FIRMWARE_VERSION: 4.5
+#$ FIRMWARE_VERSION: 2025.12
+#$ FIRMWARE_VERSION: 2026.12
+#$ CATEGORY: OTHER
+#$ STATUS: COMMUNITY
+#$ KEYWORDS: grins, gps
+#$ AUTHOR: Grins
+#$ DESCRIPTION: Schaltet GPS fuer u-blox-Module (z. B. M10) mit Galileo ein. Den GPS-Port im Ports-Tab von Hand setzen.
+
+feature GPS
+set gps_provider = UBLOX
+set gps_auto_config = ON
+set gps_ublox_use_galileo = ON
+set gps_set_home_point_once = OFF

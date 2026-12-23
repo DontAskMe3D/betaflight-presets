@@ -1,0 +1,41 @@
+#$ TITLE: Grins - GPS Rescue (Rueckkehr)
+#$ FIRMWARE_VERSION: 4.4
+#$ FIRMWARE_VERSION: 4.5
+#$ FIRMWARE_VERSION: 2025.12
+#$ FIRMWARE_VERSION: 2026.12
+#$ CATEGORY: OTHER
+#$ STATUS: COMMUNITY
+#$ KEYWORDS: grins, gps, rescue, rueckkehr, return to home, rth, failsafe
+#$ AUTHOR: Grins
+#$ DESCRIPTION: AUX2 oben startet die Rueckkehr zum Startpunkt, Mode-Platz 11. Rueckflug in 30 m Hoehe, mindestens 8 Satelliten.
+#$ DESCRIPTION: Braucht GPS. Schwebegas und Kompass sind je Drohne verschieden und muessen von Hand geprueft werden.
+#$ WARNING: Vor dem ersten Einsatz ueber freiem Feld testen: Schalter kurz an und wieder aus, Daumen an den Knueppeln. Ein falsch ausgerichteter Kompass kann die Drohne in die falsche Richtung schicken.
+#$ FORCE_OPTIONS_REVIEW: true
+
+# Rueckkehr auf AUX2 oben
+aux 11 46 1 1700 2100 0 0
+set gps_rescue_min_sats = 8
+set gps_rescue_return_alt = 30
+set gps_rescue_initial_climb = 10
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Bei Funkverlust
+    #$ OPTION BEGIN (CHECKED): Motoren aus (DROP), Rueckkehr nur per Schalter
+        set failsafe_procedure = DROP
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Automatisch zurueckfliegen (erst nach Test per Schalter)
+        set failsafe_procedure = GPS-RESCUE
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Armen
+    #$ OPTION BEGIN (CHECKED): Erst mit GPS-Fix
+        set gps_rescue_allow_arming_without_fix = OFF
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Auch ohne Fix, dann evtl. keine Rueckkehr
+        set gps_rescue_allow_arming_without_fix = ON
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION BEGIN (CHECKED): Kompass nicht benutzen (empfohlen, solange er nicht geprueft ist)
+    set mag_hardware = NONE
+#$ OPTION END

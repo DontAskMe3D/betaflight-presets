@@ -1,0 +1,12 @@
+#$ TITLE: Grins - OSD-Warnungen (ab 2025.12)
+#$ FIRMWARE_VERSION: 2025.12
+#$ FIRMWARE_VERSION: 2026.12
+#$ CATEGORY: OSD
+#$ STATUS: COMMUNITY
+#$ KEYWORDS: grins, osd, warnungen
+#$ AUTHOR: Grins
+#$ DESCRIPTION: Akku, Failsafe, ESC, Beeper, GPS Rescue und schwaches Signal (dBm).
+#$ DESCRIPTION: Ab 2025.12 sind die Warnungen anders nummeriert, deshalb gibt es fuer aeltere Versionen ein eigenes Preset.
+
+set osd_rssi_dbm_alarm = -95
+set osd_warn_bitmask = 20479

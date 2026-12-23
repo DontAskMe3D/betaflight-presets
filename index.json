@@ -154,22 +154,31 @@
       "autotune",
       "aux",
       "basis",
+      "baukasten",
       "blackbox",
       "chirp",
       "dshot",
       "expo",
+      "failsafe",
       "film",
       "gas",
+      "gps",
       "grins",
       "hd",
       "layout",
+      "leeren",
       "mobula8",
       "modes",
       "motor",
       "osd",
       "props out",
+      "racing",
       "rates",
+      "rescue",
+      "return to home",
       "rpm",
+      "rth",
+      "rueckkehr",
       "ruhig",
       "setup",
       "standard",
@@ -177,10 +186,34 @@
       "tune",
       "vtx",
       "vtxtable",
-      "walksnail"
+      "walksnail",
+      "warnungen"
     ]
   },
   "presets": [
+    {
+      "fullPath": "presets/baukasten_2026_12.txt",
+      "hash": "3fdfa017f5c419f14ad26e48de097a745ab8d30b4b62c53065d806af4687b865",
+      "title": "Grins - Baukasten 2026.12",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "OTHER",
+      "status": "COMMUNITY",
+      "keywords": [
+        "grins",
+        "baukasten",
+        "standard",
+        "setup",
+        "gps",
+        "chirp",
+        "osd",
+        "racing"
+      ],
+      "author": "Grins",
+      "force_options_review": true,
+      "priority": 0
+    },
     {
       "fullPath": "presets/bausteine/basis.txt",
       "hash": "60ccc0c9e34e9afdda640c3be9af11887d929fc02d71622e4f90592cd9637380",
@@ -259,6 +292,50 @@
       ],
       "author": "Grins",
       "priority": 10000
+    },
+    {
+      "fullPath": "presets/bausteine/gps.txt",
+      "hash": "b1ddf6d044623818b6301dd245065740b5184ca827b9585d1034bb095ca04e94",
+      "title": "Grins - GPS",
+      "firmware_version": [
+        "4.4",
+        "4.5",
+        "2025.12",
+        "2026.12"
+      ],
+      "category": "OTHER",
+      "status": "COMMUNITY",
+      "keywords": [
+        "grins",
+        "gps"
+      ],
+      "author": "Grins",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/bausteine/gps_rescue.txt",
+      "hash": "6376a6fcb9d1b4d986ea47dae5629ae23a77412c9329bf9215821ceb9a00fd1e",
+      "title": "Grins - GPS Rescue (Rueckkehr)",
+      "firmware_version": [
+        "4.4",
+        "4.5",
+        "2025.12",
+        "2026.12"
+      ],
+      "category": "OTHER",
+      "status": "COMMUNITY",
+      "keywords": [
+        "grins",
+        "gps",
+        "rescue",
+        "rueckkehr",
+        "return to home",
+        "rth",
+        "failsafe"
+      ],
+      "author": "Grins",
+      "force_options_review": true,
+      "priority": 0
     },
     {
       "fullPath": "presets/bausteine/modes_mobula8.txt",
@@ -365,6 +442,27 @@
       "priority": 0
     },
     {
+      "fullPath": "presets/bausteine/osd_gps.txt",
+      "hash": "a3b1c655f9598f91fbeaf233c9f0ec40c14c75b30cf99ff3b0a3395e6ddb6b9d",
+      "title": "Grins - OSD GPS-Anzeigen",
+      "firmware_version": [
+        "4.4",
+        "4.5",
+        "2025.12",
+        "2026.12"
+      ],
+      "category": "OSD",
+      "status": "COMMUNITY",
+      "keywords": [
+        "grins",
+        "osd",
+        "gps",
+        "walksnail"
+      ],
+      "author": "Grins",
+      "priority": 0
+    },
+    {
       "fullPath": "presets/bausteine/osd_layout_crazybee.txt",
       "hash": "5e7221719dd1752d8a5c053ea6d851cc71e37779fe9d434dad5f621d8eee4f65",
       "title": "Grins - OSD-Layout Crazybee",
@@ -407,7 +505,7 @@
     },
     {
       "fullPath": "presets/bausteine/osd_layout_neutronrc.txt",
-      "hash": "9d741fbf030234408258618f1c45378663bc9d7f56872e2478954b68083809b1",
+      "hash": "c6b321741f8c0577e648e7765f54adf9582c4c6ff822308996e5eaf0dccbfeda",
       "title": "Grins - OSD-Layout NeutronRC",
       "firmware_version": [
         "4.4",
@@ -421,6 +519,27 @@
         "grins",
         "osd",
         "walksnail",
+        "layout"
+      ],
+      "author": "Grins",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/bausteine/osd_leeren.txt",
+      "hash": "d508cecd18db0639af43c4661be35d8432680414755b7e2eb0db40f5b177894d",
+      "title": "Grins - OSD leeren",
+      "firmware_version": [
+        "4.4",
+        "4.5",
+        "2025.12",
+        "2026.12"
+      ],
+      "category": "OSD",
+      "status": "COMMUNITY",
+      "keywords": [
+        "grins",
+        "osd",
+        "leeren",
         "layout"
       ],
       "author": "Grins",
@@ -443,6 +562,42 @@
         "osd",
         "walksnail",
         "hd"
+      ],
+      "author": "Grins",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/bausteine/osd_warnungen.txt",
+      "hash": "9d0eb203efdf056486876488ec0d29dbd2d89213373902e2d8b9424542ea51df",
+      "title": "Grins - OSD-Warnungen (ab 2025.12)",
+      "firmware_version": [
+        "2025.12",
+        "2026.12"
+      ],
+      "category": "OSD",
+      "status": "COMMUNITY",
+      "keywords": [
+        "grins",
+        "osd",
+        "warnungen"
+      ],
+      "author": "Grins",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/bausteine/osd_warnungen_bis_4_5.txt",
+      "hash": "dd51d21716890188ef68a495baf186d8d837404696e94f7b2ea5f09b0c5fe82f",
+      "title": "Grins - OSD-Warnungen (bis 4.5)",
+      "firmware_version": [
+        "4.4",
+        "4.5"
+      ],
+      "category": "OSD",
+      "status": "COMMUNITY",
+      "keywords": [
+        "grins",
+        "osd",
+        "warnungen"
       ],
       "author": "Grins",
       "priority": 0

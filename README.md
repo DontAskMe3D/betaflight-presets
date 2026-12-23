@@ -1,11 +1,13 @@
 # Meine Betaflight-Presets
 
+> Persönliche Einstellungen für meine eigenen Drohnen, nicht als Empfehlung gedacht. Nutzung auf eigene Gefahr.
+
 Standardeinstellungen für neue Drohnen.
 Erstellt aus Backups mit Betaflight 4.4, 4.5 und 2025.12. Für 2026.12 am Quellcode geprüft, aber noch nicht komplett auf einer Drohne getestet.
 
 ## Neue Drohne einrichten
 
-Das Repo ist privat, deshalb werden die Presets über die CLI eingespielt.
+Am einfachsten über den Configurator, siehe unten. Ohne Internet geht es auch über die CLI:
 
 1. Backup machen (`diff all` in der CLI) und in `drohnen/` ablegen.
 2. Gewünschte Dateien aus `presets/bausteine/` öffnen und den Inhalt nacheinander in die CLI kopieren.
@@ -16,10 +18,10 @@ Das Repo ist privat, deshalb werden die Presets über die CLI eingespielt.
 
 `presets/standard_setup.txt` nicht in die CLI kopieren. Die Datei verweist nur auf die Bausteine und funktioniert nur als Preset-Quelle.
 
-## Optional: direkt im Configurator laden
+## Direkt im Configurator laden
 
-Geht nur, wenn das Repo öffentlich ist, weil der Configurator ohne Login lädt.
-Dann unter **Presets → Preset Sources** die Repo-URL und den Branch `main` eintragen, die Quelle aktivieren und nach **Grins** suchen.
+Einmalig unter **Presets → Preset Sources** eine Quelle anlegen: URL `https://github.com/DontAskMe3D/betaflight-presets`, Branch `main`, dann aktivieren.
+Danach nach **Grins** suchen. Klappt nur, solange das Repo öffentlich ist.
 
 ## Neue Drohne mit Chirp und Autotune tunen
 

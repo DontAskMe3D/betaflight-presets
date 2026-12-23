@@ -65,6 +65,8 @@ set osd_stat_bitmask = 1882194596
 
 # Blackbox fuer den Autotune-Tab: ohne CHIRP lehnt er das Log ab
 set debug_mode = CHIRP
+# Loop laeuft mit 3,2 kHz: 1/2 = 1600 Hz, damit der Sweep bis 600 Hz sauber im Log landet
+set blackbox_sample_rate = 1/2
 
 # Rates
 rateprofile 0

@@ -47,6 +47,10 @@
     #$ OPTION BEGIN (CHECKED): OSD auf HDZero
         #$ INCLUDE: presets/bausteine/osd_hdzero.txt
     #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): OSD-Groesse 50x18 (nur Betaflight 4.4 und 4.5)
+        set osd_canvas_width = 50
+        set osd_canvas_height = 18
+    #$ OPTION END
     #$ OPTION BEGIN (CHECKED): VTX-Tabelle
         #$ INCLUDE: presets/bausteine/vtx_hdzero.txt
     #$ OPTION END

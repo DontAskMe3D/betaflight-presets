@@ -7,10 +7,8 @@
 #$ STATUS: COMMUNITY
 #$ KEYWORDS: grins, osd, hdzero, hd
 #$ AUTHOR: Grins
-#$ DESCRIPTION: Stellt das OSD auf HDZero (50x18) um. Der MSP-Port muss im Ports-Tab von Hand gesetzt werden.
+#$ DESCRIPTION: Stellt das OSD auf HDZero um. Bis 4.5 zusaetzlich die Groesse 50x18 setzen, ab 2025.12 gibt es dafuer keinen Befehl mehr. Der MSP-Port muss im Ports-Tab von Hand gesetzt werden.
 
 feature OSD
 set osd_displayport_device = MSP
 set vcd_video_system = HD
-set osd_canvas_width = 50
-set osd_canvas_height = 18

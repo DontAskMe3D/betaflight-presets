@@ -1,6 +1,6 @@
 # Flywoo F745 AIO mit GPS: nur die drohnenspezifischen Werte fuer Betaflight 2026.12
 # Reihenfolge: 1. diese Datei in die CLI, 2. Preset "Grins - Baukasten 2026.12", 3. Kalibrieren und pruefen
-# NOCH NICHT AUF DER DROHNE GETESTET
+# Am 23.12.2026 eingespielt und zurueckgelesen, NOCH NICHT GEFLOGEN
 
 # Ports: Empfaenger UART5, GPS UART6, HDZero UART4
 set rx_uart = UART5
@@ -13,8 +13,9 @@ set vtx_type = MSP
 
 # Einbaulage und Motoren. Danach im 3D-Bild und im Motoren-Tab ohne Propeller pruefen
 set align_board_roll = 180
-set align_board_yaw = 180
-# gyro_1_sensor_align gibt es hier nicht mehr. Stimmt das 3D-Bild nicht, align_board_yaw um 90, 180 oder 270 aendern
+set align_board_yaw = 90
+# Unter 4.5.1 war yaw = 180 mit gyro_1_sensor_align = DEFAULT richtig. 2026.12 nutzt fest CW270 aus der
+# Board-Definition, deshalb hier yaw = 90. Mit 180 waere alles um 90 Grad verdreht und die Drohne kippt beim Start.
 set motor_output_reordering = 0,2,1,3,4,5,6,7
 set yaw_motors_reversed = ON
 set motor_pwm_protocol = DSHOT300
@@ -29,15 +30,40 @@ feature LED_STRIP
 # GOKU GM10 Mini V3 (QMC5883), Stecker zeigt zur Drohne. Aus Flug-Logs berechnet
 # Vorsichtshalber aus: 2026.12 benutzt einen kalibrierten Kompass immer, auch bei der Rueckkehr.
 # Zum Kalibrieren: set mag_hardware = AUTO
-set align_mag = CW270
+# CW180 gehoert zu align_board_yaw = 90 (entspricht CW270 unter 4.5.1)
+set align_mag = CW180
 set mag_hardware = NONE
 
 # Schwebegas aus Flug-Logs (frueher gps_rescue_throttle_hover)
 set ap_hover_throttle = 1225
 
-# Log-Auswertung: PIDs, D und Feedforward bleiben auf dem Standard von 2026.12.
-# Alte D-Werte nicht uebernehmen, d_roll und d_pitch sind hier Grundwerte statt Hoechstwerte.
-# RPM-Filter ab 100 Hz, weil die Motoren schon im Schweben mit 210 bis 235 Hz drehen
+# Vor-Tune aus den Flug-Logs berechnet, Ausgangspunkt fuer Chirp-Autotune. NOCH NICHT GEFLOGEN
+# D-Werte sind hier Grundwerte. d_max = d, damit D beim Chirp gleich bleibt.
+profile 0
+set simplified_pids_mode = OFF
+set p_roll = 40
+set i_roll = 75
+set d_roll = 34
+set d_max_roll = 34
+set f_roll = 120
+set p_pitch = 42
+set i_pitch = 78
+set d_pitch = 38
+set d_max_pitch = 38
+set f_pitch = 125
+set p_yaw = 45
+set i_yaw = 80
+set d_yaw = 0
+set f_yaw = 120
+set simplified_gyro_filter = OFF
+set gyro_lpf1_static_hz = 0
+set gyro_lpf1_dyn_min_hz = 0
+set gyro_lpf1_dyn_max_hz = 0
+set gyro_lpf2_static_hz = 500
+set dyn_notch_count = 1
+set dyn_notch_q = 500
+set dyn_notch_min_hz = 150
+set dyn_notch_max_hz = 600
 set rpm_filter_harmonics = 3
 set rpm_filter_min_hz = 100
 set rpm_filter_fade_range_hz = 50

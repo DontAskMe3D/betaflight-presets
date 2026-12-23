@@ -464,7 +464,7 @@
     },
     {
       "fullPath": "presets/bausteine/osd_hdzero.txt",
-      "hash": "c82bcc5c1d0e7afaa0899e222efa10f2fe3965daa22fc11d840cc5941ef752f2",
+      "hash": "1cc59ac00af1301a5e8d4c5b9e56f97d39798590b2a6112e1da17b0d81ecb1a3",
       "title": "Grins - HDZero OSD Grundlage",
       "firmware_version": [
         "4.4",
@@ -686,7 +686,7 @@
     },
     {
       "fullPath": "presets/standard_setup.txt",
-      "hash": "ec86cd1a2baec7428e9d90e5697836ec3bca5dc6fa4db41fc710a0fb6a03ec09",
+      "hash": "47a232669ca819869caa1542e710742bd8765cbcbd20b210e86bce5e1abcdf02",
       "title": "Grins - Standard-Setup",
       "firmware_version": [
         "4.4",

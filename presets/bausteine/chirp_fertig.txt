@@ -1,0 +1,13 @@
+#$ TITLE: Grins - Nach dem Autotune aufraeumen
+#$ FIRMWARE_VERSION: 2026.12
+#$ CATEGORY: OTHER
+#$ STATUS: COMMUNITY
+#$ KEYWORDS: grins, chirp, autotune, blackbox
+#$ AUTHOR: Grins
+#$ DESCRIPTION: Entfernt den Chirp-Schalter von Mode-Platz 10 und stellt Debug und Blackbox auf normale Werte zurueck.
+#$ DESCRIPTION: Der Tune bleibt erhalten.
+#$ WARNING: Entfernt nur den Schalter aus dem Preset "Chirp und Autotune vorbereiten". Wurde Chirp von Hand angelegt, im Modi-Tab loeschen.
+
+set debug_mode = NONE
+set blackbox_sample_rate = 1/4
+aux 10 0 0 900 900 0 0

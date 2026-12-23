@@ -1,0 +1,13 @@
+#$ TITLE: Grins - Gaskurve fuer starke Drohnen
+#$ FIRMWARE_VERSION: 4.4
+#$ FIRMWARE_VERSION: 4.5
+#$ FIRMWARE_VERSION: 2025.12
+#$ FIRMWARE_VERSION: 2026.12
+#$ CATEGORY: RATES
+#$ STATUS: COMMUNITY
+#$ KEYWORDS: grins, gas, throttle, expo
+#$ AUTHOR: Grins
+#$ DESCRIPTION: Mehr Feingefuehl um den Schwebepunkt bei etwa 25 % Gas. Gilt fuer das gerade aktive Rate-Profil.
+
+set thr_mid = 25
+set thr_expo = 65

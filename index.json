@@ -134,6 +134,7 @@
   "uniqueValues": {
     "firmware_version": [
       "2025.12",
+      "2026.12",
       "4.4",
       "4.5"
     ],
@@ -148,10 +149,17 @@
       "Grins"
     ],
     "keywords": [
+      "5 zoll",
       "actual",
+      "autotune",
       "aux",
       "basis",
+      "blackbox",
+      "chirp",
       "dshot",
+      "expo",
+      "film",
+      "gas",
       "grins",
       "hd",
       "layout",
@@ -162,8 +170,11 @@
       "props out",
       "rates",
       "rpm",
+      "ruhig",
       "setup",
       "standard",
+      "throttle",
+      "tune",
       "vtx",
       "vtxtable",
       "walksnail"
@@ -172,12 +183,13 @@
   "presets": [
     {
       "fullPath": "presets/bausteine/basis.txt",
-      "hash": "9638402e1bba28fedd693bf4b6ac299c5f0e79ce4c688991b04f132084386008",
+      "hash": "60ccc0c9e34e9afdda640c3be9af11887d929fc02d71622e4f90592cd9637380",
       "title": "Grins - Basis",
       "firmware_version": [
         "4.4",
         "4.5",
-        "2025.12"
+        "2025.12",
+        "2026.12"
       ],
       "category": "OTHER",
       "status": "COMMUNITY",
@@ -190,13 +202,73 @@
       "priority": 0
     },
     {
+      "fullPath": "presets/bausteine/chirp_autotune.txt",
+      "hash": "7a57cc1e1f42fe72a214617940a3995fb0602b945dac00b23a4812aa93b5833d",
+      "title": "Grins - Chirp und Autotune vorbereiten",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "OTHER",
+      "status": "COMMUNITY",
+      "keywords": [
+        "grins",
+        "chirp",
+        "autotune",
+        "blackbox",
+        "tune"
+      ],
+      "author": "Grins",
+      "force_options_review": true,
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/bausteine/chirp_fertig.txt",
+      "hash": "9ede7c75a4c91e16be605d5646cbb426f56c5f0f5861f70d34373377a5ffded9",
+      "title": "Grins - Nach dem Autotune aufraeumen",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "OTHER",
+      "status": "COMMUNITY",
+      "keywords": [
+        "grins",
+        "chirp",
+        "autotune",
+        "blackbox"
+      ],
+      "author": "Grins",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/bausteine/gaskurve.txt",
+      "hash": "84506b921888417490ae350cd33f71e1689c4c04b279c9fcae3b91b2408e43fc",
+      "title": "Grins - Gaskurve fuer starke Drohnen",
+      "firmware_version": [
+        "4.4",
+        "4.5",
+        "2025.12",
+        "2026.12"
+      ],
+      "category": "RATES",
+      "status": "COMMUNITY",
+      "keywords": [
+        "grins",
+        "gas",
+        "throttle",
+        "expo"
+      ],
+      "author": "Grins",
+      "priority": 10000
+    },
+    {
       "fullPath": "presets/bausteine/modes_mobula8.txt",
-      "hash": "a410c21bb1fc032b95a94e1e2e18fe6c7b8d2f82380a378f1836d33c29d65ead",
+      "hash": "a6529f6752911dee41c82b1edf769ef1800a789e2e16e4803a88a74be4060353",
       "title": "Grins - Modes Mobula8",
       "firmware_version": [
         "4.4",
         "4.5",
-        "2025.12"
+        "2025.12",
+        "2026.12"
       ],
       "category": "MODES",
       "status": "COMMUNITY",
@@ -211,12 +283,13 @@
     },
     {
       "fullPath": "presets/bausteine/modes_standard.txt",
-      "hash": "07fb5ee3af7ec5238a5346d9414f8dbe6fffba12cbb90491d620fb4d9522582b",
+      "hash": "d0ff24f5ca1f55a6904ed8af7bc795b5d9db3c5f928ae8c7c3ff7d238c7cc87f",
       "title": "Grins - Modes Standard",
       "firmware_version": [
         "4.4",
         "4.5",
-        "2025.12"
+        "2025.12",
+        "2026.12"
       ],
       "category": "MODES",
       "status": "COMMUNITY",
@@ -230,12 +303,13 @@
     },
     {
       "fullPath": "presets/bausteine/motoren_dshot300.txt",
-      "hash": "f8f5fddf9501e6e70a500aba9510fa21c41660b3d2ab3fddc2eb59e11e1904c8",
+      "hash": "10e3dcffe144cb504462f577ed19115169a6109ce08042a67b8c8d11b00fa61a",
       "title": "Grins - DShot300 mit RPM-Filter",
       "firmware_version": [
         "4.4",
         "4.5",
-        "2025.12"
+        "2025.12",
+        "2026.12"
       ],
       "category": "OTHER",
       "status": "COMMUNITY",
@@ -249,13 +323,36 @@
       "priority": 0
     },
     {
+      "fullPath": "presets/bausteine/motoren_dshot600.txt",
+      "hash": "ac454e7f74b17742a48e1d460fef2647318cde34edc1bce372677a0a07b77ff9",
+      "title": "Grins - DShot600 mit RPM-Filter",
+      "firmware_version": [
+        "4.4",
+        "4.5",
+        "2025.12",
+        "2026.12"
+      ],
+      "category": "OTHER",
+      "status": "COMMUNITY",
+      "keywords": [
+        "grins",
+        "motor",
+        "dshot",
+        "rpm",
+        "5 zoll"
+      ],
+      "author": "Grins",
+      "priority": 0
+    },
+    {
       "fullPath": "presets/bausteine/motoren_props_out.txt",
-      "hash": "79bd58cea44aec6f53f38574aa9482a38eae51f5a243822391dfcc1c9113c513",
+      "hash": "e19792ba947d382534b71579511fd4ad980f605de6ff93a8ed09c6e7c5b4a41d",
       "title": "Grins - Props out",
       "firmware_version": [
         "4.4",
         "4.5",
-        "2025.12"
+        "2025.12",
+        "2026.12"
       ],
       "category": "OTHER",
       "status": "COMMUNITY",
@@ -269,12 +366,13 @@
     },
     {
       "fullPath": "presets/bausteine/osd_layout_crazybee.txt",
-      "hash": "3d1996a9ae60e81d75bf19922ba31da22d3944a531e48b461afc21dff358ed7a",
+      "hash": "5e7221719dd1752d8a5c053ea6d851cc71e37779fe9d434dad5f621d8eee4f65",
       "title": "Grins - OSD-Layout Crazybee",
       "firmware_version": [
         "4.4",
         "4.5",
-        "2025.12"
+        "2025.12",
+        "2026.12"
       ],
       "category": "OSD",
       "status": "COMMUNITY",
@@ -288,12 +386,13 @@
     },
     {
       "fullPath": "presets/bausteine/osd_layout_mobula8.txt",
-      "hash": "ec97a07e66977e4837bfb08db99b462f6719803990ece293453c0aa4bf506b0c",
+      "hash": "33ed3484b2d69ba48e8bb49670bc290940cdcc622e947e3c689c069c1d056ad1",
       "title": "Grins - OSD-Layout Mobula8",
       "firmware_version": [
         "4.4",
         "4.5",
-        "2025.12"
+        "2025.12",
+        "2026.12"
       ],
       "category": "OSD",
       "status": "COMMUNITY",
@@ -307,13 +406,35 @@
       "priority": 0
     },
     {
+      "fullPath": "presets/bausteine/osd_layout_neutronrc.txt",
+      "hash": "9d741fbf030234408258618f1c45378663bc9d7f56872e2478954b68083809b1",
+      "title": "Grins - OSD-Layout NeutronRC",
+      "firmware_version": [
+        "4.4",
+        "4.5",
+        "2025.12",
+        "2026.12"
+      ],
+      "category": "OSD",
+      "status": "COMMUNITY",
+      "keywords": [
+        "grins",
+        "osd",
+        "walksnail",
+        "layout"
+      ],
+      "author": "Grins",
+      "priority": 0
+    },
+    {
       "fullPath": "presets/bausteine/osd_walksnail.txt",
-      "hash": "0186a5f899e84f1bf925a6f1f731c049df852bd55baa7147c7f9422bf003c7a0",
+      "hash": "ba25ab0b3bf4f8dcb06cfe017abc9e33e6c62f342fcfd3d5825f93c606d6812d",
       "title": "Grins - Walksnail OSD Grundlage",
       "firmware_version": [
         "4.4",
         "4.5",
-        "2025.12"
+        "2025.12",
+        "2026.12"
       ],
       "category": "OSD",
       "status": "COMMUNITY",
@@ -328,12 +449,13 @@
     },
     {
       "fullPath": "presets/bausteine/rates_betaflight.txt",
-      "hash": "53d86d7a3c78fcf7f9f5315f5d3fccf4cc46aebb44643345f9324c4c6eb547e3",
+      "hash": "9d5e9ce48db0124c5cea7e45332282898a1d12995d64a4879f8c7609076de167",
       "title": "Grins - Rates Betaflight",
       "firmware_version": [
         "4.4",
         "4.5",
-        "2025.12"
+        "2025.12",
+        "2026.12"
       ],
       "category": "RATES",
       "status": "COMMUNITY",
@@ -346,12 +468,13 @@
     },
     {
       "fullPath": "presets/bausteine/rates_mobula8.txt",
-      "hash": "e3900e51fae3e20792aef2fb801e64bc632236f25415ad0632b373ea302c56de",
+      "hash": "4845a1ceea3a2c6316cd4a5050a8005d20e4c07979739c322e5ab16b51d7ae8c",
       "title": "Grins - Rates Mobula8 (Actual)",
       "firmware_version": [
         "4.4",
         "4.5",
-        "2025.12"
+        "2025.12",
+        "2026.12"
       ],
       "category": "RATES",
       "status": "COMMUNITY",
@@ -365,13 +488,35 @@
       "priority": 10000
     },
     {
+      "fullPath": "presets/bausteine/rates_ruhig.txt",
+      "hash": "a85a837744b9fce4d0df03548900620616f446a22b5ef5166b5f2ad87bcb976f",
+      "title": "Grins - Rates ruhig (Rate-Profil 3)",
+      "firmware_version": [
+        "4.4",
+        "4.5",
+        "2025.12",
+        "2026.12"
+      ],
+      "category": "RATES",
+      "status": "COMMUNITY",
+      "keywords": [
+        "grins",
+        "rates",
+        "ruhig",
+        "film"
+      ],
+      "author": "Grins",
+      "priority": 10000
+    },
+    {
       "fullPath": "presets/bausteine/vtx_walksnail.txt",
-      "hash": "329afeb08e900834855e0e05f99b81fc36296856af9c3e9c8d3000ced27ddf69",
+      "hash": "f0c9c9cecaffa91fc68bd0140b26f3bbfac995396ac536615b463d63bf5754ca",
       "title": "Grins - Walksnail VTX-Tabelle",
       "firmware_version": [
         "4.4",
         "4.5",
-        "2025.12"
+        "2025.12",
+        "2026.12"
       ],
       "category": "VTX",
       "status": "COMMUNITY",
@@ -386,12 +531,13 @@
     },
     {
       "fullPath": "presets/standard_setup.txt",
-      "hash": "4daefa69cc237d7963bf51184e587388b1eada3768130fbfc674307305c46f05",
+      "hash": "a61152850ba8216f8bfebb5f93c602ce980fc6cd26f0daf779e67dc867c6e143",
       "title": "Grins - Standard-Setup",
       "firmware_version": [
         "4.4",
         "4.5",
-        "2025.12"
+        "2025.12",
+        "2026.12"
       ],
       "category": "OTHER",
       "status": "COMMUNITY",

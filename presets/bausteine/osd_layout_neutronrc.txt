@@ -1,0 +1,24 @@
+#$ TITLE: Grins - OSD-Layout NeutronRC
+#$ FIRMWARE_VERSION: 4.4
+#$ FIRMWARE_VERSION: 4.5
+#$ FIRMWARE_VERSION: 2025.12
+#$ FIRMWARE_VERSION: 2026.12
+#$ CATEGORY: OSD
+#$ STATUS: COMMUNITY
+#$ KEYWORDS: grins, osd, walksnail, layout
+#$ AUTHOR: Grins
+#$ DESCRIPTION: OSD-Positionen und Warnungen der NeutronRC F435 SE (53x20). Elemente, die hier nicht stehen, bleiben wie sie sind.
+
+set osd_warn_bitmask = 270333
+set osd_link_quality_pos = 2615
+set osd_tim_2_pos = 3623
+set osd_flymode_pos = 3076
+set osd_throttle_pos = 3081
+set osd_vtx_channel_pos = 2054
+set osd_current_pos = 2598
+set osd_pilot_name_pos = 2068
+set osd_warnings_pos = 14676
+set osd_avg_cell_voltage_pos = 2444
+set osd_flip_arrow_pos = 2489
+set osd_rate_profile_name_pos = 2606
+set osd_stat_bitmask = 1882194596

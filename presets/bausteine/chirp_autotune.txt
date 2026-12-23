@@ -1,0 +1,36 @@
+#$ TITLE: Grins - Chirp und Autotune vorbereiten
+#$ FIRMWARE_VERSION: 2026.12
+#$ CATEGORY: OTHER
+#$ STATUS: COMMUNITY
+#$ KEYWORDS: grins, chirp, autotune, blackbox, tune
+#$ AUTHOR: Grins
+#$ DESCRIPTION: Stellt Blackbox und Debug so ein, wie der Autotune-Tab sie braucht, und legt Chirp auf AUX4 oben.
+#$ DESCRIPTION: PIDs, Filter und Chirp-Signal bleiben unveraendert. Vorher Blackbox-Speicher leeren.
+#$ DESCRIPTION: Alle drei Achsen in einem Flug ohne Disarm fliegen, in Acro. AUX4 aus schaltet zur naechsten Achse.
+#$ WARNING: Die Firmware muss mit der Option Chirp gebaut sein, sonst fehlt der Modus. Liegt auf AUX4 schon etwas anderes, wird es gleichzeitig ausgeloest.
+#$ FORCE_OPTIONS_REVIEW: true
+
+# Ohne debug_mode CHIRP lehnt der Autotune-Tab das Log ab
+set debug_mode = CHIRP
+set blackbox_mode = NORMAL
+set blackbox_high_resolution = OFF
+set blackbox_disable_setpoint = OFF
+set blackbox_disable_gyro = OFF
+set blackbox_disable_debug = OFF
+
+# Der Sweep geht bis 600 Hz, das Log braucht deshalb deutlich mehr als 1200 Hz
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) PID-Loop dieser Drohne
+    #$ OPTION BEGIN (CHECKED): 3,2 kHz (BMI270), Log 1600 Hz
+        set blackbox_sample_rate = 1/2
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): 4 kHz, Log 2000 Hz
+        set blackbox_sample_rate = 1/2
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): 8 kHz, Log 2000 Hz
+        set blackbox_sample_rate = 1/4
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION BEGIN (CHECKED): Chirp auf AUX4 oben (Mode-Platz 10)
+    aux 10 55 3 1700 2100 0 0
+#$ OPTION END

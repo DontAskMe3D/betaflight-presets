@@ -1,7 +1,7 @@
 # Meine Betaflight-Presets
 
 Standardeinstellungen für neue Drohnen.
-Erstellt aus Backups mit Betaflight 4.4 und 4.5.
+Erstellt aus Backups mit Betaflight 4.4, 4.5 und 2025.12. Für 2026.12 am Quellcode geprüft, aber noch nicht komplett auf einer Drohne getestet.
 
 ## Neue Drohne einrichten
 
@@ -21,12 +21,22 @@ Das Repo ist privat, deshalb werden die Presets über die CLI eingespielt.
 Geht nur, wenn das Repo öffentlich ist, weil der Configurator ohne Login lädt.
 Dann unter **Presets → Preset Sources** die Repo-URL und den Branch `main` eintragen, die Quelle aktivieren und nach **Grins** suchen.
 
+## Neue Drohne mit Chirp und Autotune tunen
+
+Ab Betaflight 2026.12, Firmware mit der Option **Chirp** bauen.
+
+1. `chirp_autotune.txt` einspielen. In der CLI aus der Gruppe "PID-Loop" nur **eine** `blackbox_sample_rate`-Zeile übernehmen.
+2. Blackbox-Speicher leeren.
+3. In Acro fliegen, alles in einem Flug ohne Disarm: AUX4 oben, 20 Sekunden warten, AUX4 aus. Dreimal, für Roll, Pitch und Yaw.
+4. Log im Tab **Autotune** laden und die Werte übernehmen.
+5. `chirp_fertig.txt` einspielen und ein Backup in `drohnen/` ablegen.
+
 ## Aufbau
 
 | Pfad | Inhalt |
 | --- | --- |
 | `presets/standard_setup.txt` | Alles zusammen, zum Ankreuzen (nur als Preset-Quelle) |
-| `presets/bausteine/` | Einzelne Presets: Basis, Modes, Rates, OSD, VTX, Motoren |
+| `presets/bausteine/` | Einzelne Presets: Basis, Modes, Rates, OSD, VTX, Motoren, Chirp |
 | `drohnen/` | Vollständige Backups je Drohne, inklusive Tune |
 | `index.json` | Liste für den Configurator, wird automatisch erzeugt |
 

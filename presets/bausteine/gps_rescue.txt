@@ -7,13 +7,14 @@
 #$ STATUS: COMMUNITY
 #$ KEYWORDS: grins, gps, rescue, rueckkehr, return to home, rth, failsafe
 #$ AUTHOR: Grins
-#$ DESCRIPTION: AUX2 oben startet die Rueckkehr zum Startpunkt, Mode-Platz 11. Rueckflug in 30 m Hoehe, mindestens 8 Satelliten.
+#$ DESCRIPTION: AUX2 unten startet die Rueckkehr zum Startpunkt, Mode-Platz 11. Leert Mode-Platz 4 (Pit Mode), der sonst auf derselben Stellung liegt. Rueckflug in 30 m Hoehe, mindestens 8 Satelliten.
 #$ DESCRIPTION: Braucht GPS. Schwebegas und Kompass sind je Drohne verschieden und muessen von Hand geprueft werden.
 #$ WARNING: Vor dem ersten Einsatz ueber freiem Feld testen: Schalter kurz an und wieder aus, Daumen an den Knueppeln. Ein falsch ausgerichteter Kompass kann die Drohne in die falsche Richtung schicken.
 #$ FORCE_OPTIONS_REVIEW: true
 
-# Rueckkehr auf AUX2 oben
-aux 11 46 1 1700 2100 0 0
+# Pit Mode weg (sonst kein Bild bei der Rueckkehr), Rueckkehr auf AUX2 unten
+aux 4 0 0 900 900 0 0
+aux 11 46 1 900 1300 0 0
 set gps_rescue_min_sats = 8
 set gps_rescue_return_alt = 30
 set gps_rescue_initial_climb = 10

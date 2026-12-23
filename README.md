@@ -27,7 +27,7 @@ Danach nach **Grins** suchen. Klappt nur, solange das Repo öffentlich ist.
 
 **Grins - Baukasten 2026.12** enthält alles zum Ankreuzen: Racing- oder Stick-OSD, GPS, Rückkehr (GPS Rescue), GPS-Anzeigen und Chirp.
 
-- **Rückkehr:** liegt auf AUX2 oben. Erst per Schalter über freiem Feld testen, dann "Bei Funkverlust automatisch zurück" einschalten.
+- **Rückkehr:** liegt auf AUX2 unten, der Pit Mode fällt dafür weg. Erst per Schalter über freiem Feld testen, dann "Bei Funkverlust automatisch zurück" einschalten.
 - **Kompass:** erst benutzen, wenn die Richtung geprüft ist.
 - **OSD:** Die GPS-Anzeigen liegen in den Zeilen 2 bis 5 und passen zu allen drei Layouts.
 - **Nicht im Preset:** Ports, Ausrichtung, Motoren, Akku, Filter und PID-Tune. Die sind bei jeder Drohne anders.

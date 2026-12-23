@@ -5,7 +5,7 @@
 #$ FIRMWARE_VERSION: 2026.12
 #$ CATEGORY: OSD
 #$ STATUS: COMMUNITY
-#$ KEYWORDS: grins, osd, gps, walksnail
+#$ KEYWORDS: grins, osd, gps, hdzero
 #$ AUTHOR: Grins
 #$ DESCRIPTION: Ergaenzt GPS-Anzeigen in den Zeilen 2 bis 5. Dort liegt in keinem der Grins-Layouts etwas, es ueberlappt also nichts.
 #$ DESCRIPTION: Koordinaten sind in DVR-Aufnahmen lesbar und verraten den Flugort.

@@ -53,12 +53,12 @@
     #$ INCLUDE: presets/bausteine/motoren_props_out.txt
 #$ OPTION END
 
-#$ OPTION_GROUP BEGIN: Walksnail
-    #$ OPTION BEGIN (CHECKED): OSD auf Walksnail HD
-        #$ INCLUDE: presets/bausteine/osd_walksnail.txt
+#$ OPTION_GROUP BEGIN: HDZero
+    #$ OPTION BEGIN (CHECKED): OSD auf HDZero
+        #$ INCLUDE: presets/bausteine/osd_hdzero.txt
     #$ OPTION END
     #$ OPTION BEGIN (CHECKED): VTX-Tabelle
-        #$ INCLUDE: presets/bausteine/vtx_walksnail.txt
+        #$ INCLUDE: presets/bausteine/vtx_hdzero.txt
     #$ OPTION END
 #$ OPTION_GROUP END
 

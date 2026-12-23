@@ -5,7 +5,7 @@
 #$ FIRMWARE_VERSION: 2026.12
 #$ CATEGORY: OTHER
 #$ STATUS: COMMUNITY
-#$ KEYWORDS: grins, standard, setup, walksnail
+#$ KEYWORDS: grins, standard, setup, hdzero
 #$ AUTHOR: Grins
 #$ DESCRIPTION: Mein Grundsetup fuer eine neue Drohne. Unten auswaehlen, was uebernommen werden soll.
 #$ DESCRIPTION: Nicht enthalten: Ports, Empfaenger, Board-Ausrichtung, Akkuwerte, Filter und PID-Tune.
@@ -43,12 +43,12 @@
     #$ OPTION END
 #$ OPTION_GROUP END
 
-#$ OPTION_GROUP BEGIN: Walksnail
-    #$ OPTION BEGIN (CHECKED): OSD auf Walksnail HD
-        #$ INCLUDE: presets/bausteine/osd_walksnail.txt
+#$ OPTION_GROUP BEGIN: HDZero
+    #$ OPTION BEGIN (CHECKED): OSD auf HDZero
+        #$ INCLUDE: presets/bausteine/osd_hdzero.txt
     #$ OPTION END
     #$ OPTION BEGIN (CHECKED): VTX-Tabelle
-        #$ INCLUDE: presets/bausteine/vtx_walksnail.txt
+        #$ INCLUDE: presets/bausteine/vtx_hdzero.txt
     #$ OPTION END
 #$ OPTION_GROUP END
 

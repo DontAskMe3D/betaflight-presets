@@ -5,7 +5,7 @@
 #$ FIRMWARE_VERSION: 2026.12
 #$ CATEGORY: OSD
 #$ STATUS: COMMUNITY
-#$ KEYWORDS: grins, osd, walksnail, layout
+#$ KEYWORDS: grins, osd, hdzero, layout
 #$ AUTHOR: Grins
 #$ DESCRIPTION: OSD-Positionen der NeutronRC F435 SE (53x20). Elemente, die hier nicht stehen, bleiben wie sie sind.
 

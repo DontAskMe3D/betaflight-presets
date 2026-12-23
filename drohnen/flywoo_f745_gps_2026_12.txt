@@ -2,7 +2,7 @@
 # Reihenfolge: 1. diese Datei in die CLI, 2. Preset "Grins - Baukasten 2026.12", 3. Kalibrieren und pruefen
 # NOCH NICHT AUF DER DROHNE GETESTET
 
-# Ports: Empfaenger UART5, GPS UART6, Walksnail UART4
+# Ports: Empfaenger UART5, GPS UART6, HDZero UART4
 set rx_uart = UART5
 set gps_uart = UART6
 set gps_baud = 57600

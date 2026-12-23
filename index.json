@@ -165,6 +165,7 @@
       "gps",
       "grins",
       "hd",
+      "hdzero",
       "layout",
       "leeren",
       "mobula8",
@@ -186,14 +187,13 @@
       "tune",
       "vtx",
       "vtxtable",
-      "walksnail",
       "warnungen"
     ]
   },
   "presets": [
     {
       "fullPath": "presets/baukasten_2026_12.txt",
-      "hash": "2db748b82bf9779c3baa78d7b43415894270c609b4d3a824441eee7e34e1ef30",
+      "hash": "4c8d227ae0764fa378a879598178a24746e952534c64f89cc34966f26adffcf8",
       "title": "Grins - Baukasten 2026.12",
       "firmware_version": [
         "2026.12"
@@ -443,7 +443,7 @@
     },
     {
       "fullPath": "presets/bausteine/osd_gps.txt",
-      "hash": "a3b1c655f9598f91fbeaf233c9f0ec40c14c75b30cf99ff3b0a3395e6ddb6b9d",
+      "hash": "8b8b09daf4e6f68ef9a293a2b9e8f8333b4168fe0c38719da8564396ac29b4b1",
       "title": "Grins - OSD GPS-Anzeigen",
       "firmware_version": [
         "4.4",
@@ -457,7 +457,28 @@
         "grins",
         "osd",
         "gps",
-        "walksnail"
+        "hdzero"
+      ],
+      "author": "Grins",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/bausteine/osd_hdzero.txt",
+      "hash": "c82bcc5c1d0e7afaa0899e222efa10f2fe3965daa22fc11d840cc5941ef752f2",
+      "title": "Grins - HDZero OSD Grundlage",
+      "firmware_version": [
+        "4.4",
+        "4.5",
+        "2025.12",
+        "2026.12"
+      ],
+      "category": "OSD",
+      "status": "COMMUNITY",
+      "keywords": [
+        "grins",
+        "osd",
+        "hdzero",
+        "hd"
       ],
       "author": "Grins",
       "priority": 0
@@ -505,7 +526,7 @@
     },
     {
       "fullPath": "presets/bausteine/osd_layout_neutronrc.txt",
-      "hash": "c6b321741f8c0577e648e7765f54adf9582c4c6ff822308996e5eaf0dccbfeda",
+      "hash": "60ba11a7178bd2f179b63d01d90ba7ba6a5405a6be28eaddfa6639699c205a0e",
       "title": "Grins - OSD-Layout NeutronRC",
       "firmware_version": [
         "4.4",
@@ -518,7 +539,7 @@
       "keywords": [
         "grins",
         "osd",
-        "walksnail",
+        "hdzero",
         "layout"
       ],
       "author": "Grins",
@@ -541,27 +562,6 @@
         "osd",
         "leeren",
         "layout"
-      ],
-      "author": "Grins",
-      "priority": 0
-    },
-    {
-      "fullPath": "presets/bausteine/osd_walksnail.txt",
-      "hash": "ba25ab0b3bf4f8dcb06cfe017abc9e33e6c62f342fcfd3d5825f93c606d6812d",
-      "title": "Grins - Walksnail OSD Grundlage",
-      "firmware_version": [
-        "4.4",
-        "4.5",
-        "2025.12",
-        "2026.12"
-      ],
-      "category": "OSD",
-      "status": "COMMUNITY",
-      "keywords": [
-        "grins",
-        "osd",
-        "walksnail",
-        "hd"
       ],
       "author": "Grins",
       "priority": 0
@@ -664,9 +664,9 @@
       "priority": 10000
     },
     {
-      "fullPath": "presets/bausteine/vtx_walksnail.txt",
-      "hash": "f0c9c9cecaffa91fc68bd0140b26f3bbfac995396ac536615b463d63bf5754ca",
-      "title": "Grins - Walksnail VTX-Tabelle",
+      "fullPath": "presets/bausteine/vtx_hdzero.txt",
+      "hash": "5f1bb89232a7b3f4dce5f6d2eabcebba7210a76949bc8f7b6784ce84bb9444c1",
+      "title": "Grins - HDZero VTX-Tabelle",
       "firmware_version": [
         "4.4",
         "4.5",
@@ -678,7 +678,7 @@
       "keywords": [
         "grins",
         "vtx",
-        "walksnail",
+        "hdzero",
         "vtxtable"
       ],
       "author": "Grins",
@@ -686,7 +686,7 @@
     },
     {
       "fullPath": "presets/standard_setup.txt",
-      "hash": "a61152850ba8216f8bfebb5f93c602ce980fc6cd26f0daf779e67dc867c6e143",
+      "hash": "ec86cd1a2baec7428e9d90e5697836ec3bca5dc6fa4db41fc710a0fb6a03ec09",
       "title": "Grins - Standard-Setup",
       "firmware_version": [
         "4.4",
@@ -700,7 +700,7 @@
         "grins",
         "standard",
         "setup",
-        "walksnail"
+        "hdzero"
       ],
       "author": "Grins",
       "force_options_review": true,

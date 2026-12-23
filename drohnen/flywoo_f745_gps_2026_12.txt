@@ -26,8 +26,21 @@ set pid_process_denom = 2
 feature GPS
 feature LED_STRIP
 
-# GOKU GM10 Mini V3 (QMC5883), Stecker zeigt zur Drohne. Aus Flug-Logs berechnet, danach kalibrieren und pruefen
+# GOKU GM10 Mini V3 (QMC5883), Stecker zeigt zur Drohne. Aus Flug-Logs berechnet
+# Vorsichtshalber aus: 2026.12 benutzt einen kalibrierten Kompass immer, auch bei der Rueckkehr.
+# Zum Kalibrieren: set mag_hardware = AUTO
 set align_mag = CW270
+set mag_hardware = NONE
+
+# Schwebegas aus Flug-Logs (frueher gps_rescue_throttle_hover)
+set ap_hover_throttle = 1225
+
+# Log-Auswertung: PIDs, D und Feedforward bleiben auf dem Standard von 2026.12.
+# Alte D-Werte nicht uebernehmen, d_roll und d_pitch sind hier Grundwerte statt Hoechstwerte.
+# RPM-Filter ab 100 Hz, weil die Motoren schon im Schweben mit 210 bis 235 Hz drehen
+set rpm_filter_harmonics = 3
+set rpm_filter_min_hz = 100
+set rpm_filter_fade_range_hz = 50
 
 vtxtable bands 6
 vtxtable channels 8

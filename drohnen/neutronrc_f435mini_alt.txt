@@ -1,0 +1,146 @@
+
+# version
+# Betaflight / AT32F435G (A435G) 2025.12.1 Dec 28 2025 / 21:44:59 (85d201376) MSP API: 1.47
+# config rev: 46f5576
+
+# start the command batch
+batch start
+
+# reset configuration to default settings
+defaults nosave
+
+board_name NEUTRONRCF435MINI
+manufacturer_id NERC
+# mcu_id entfernt
+signature 
+
+# feature
+feature GPS
+feature TELEMETRY
+feature OSD
+
+# serial
+serial UART1 64 115200 57600 0 115200
+serial UART2 2 115200 115200 0 115200
+serial UART3 131073 115200 57600 0 115200
+
+# aux
+aux 0 0 0 1700 2100 0 0
+aux 1 1 2 1300 1700 0 0
+aux 2 3 1 1675 1900 0 0
+aux 3 55 1 900 1075 0 0
+aux 4 11 1 1625 1950 0 0
+aux 5 46 1 900 1300 0 0
+aux 6 13 3 1700 2100 0 0
+aux 7 26 1 900 1200 0 0
+aux 8 26 1 1850 2100 0 0
+aux 9 35 2 900 1300 0 0
+
+# rxfail
+rxfail 3 h
+rxfail 6 s 1500
+
+# master
+set dyn_notch_count = 2
+set dyn_notch_min_hz = 125
+set dyn_notch_max_hz = 850
+set acc_calibration = -79,9,21,1
+set baro_hardware = NONE
+set rc_smoothing_auto_factor = 25
+set rc_smoothing_auto_factor_throttle = 25
+set dshot_bidir = ON
+set motor_pwm_protocol = DSHOT300
+set motor_poles = 12
+set failsafe_procedure = GPS-RESCUE
+set vbat_min_cell_voltage = 300
+set vbat_warning_cell_voltage = 330
+set yaw_motors_reversed = ON
+set gps_sbas_mode = AUTO
+set gps_ublox_use_galileo = ON
+set gps_rescue_min_start_dist = 10
+set gps_rescue_return_alt = 50
+set gps_rescue_ground_speed = 1000
+set gps_rescue_min_sats = 5
+set gps_rescue_allow_arming_without_fix = ON
+set pos_hold_without_mag = ON
+set report_cell_voltage = ON
+set osd_rssi_alarm = 0
+set osd_rssi_dbm_alarm = -102
+set osd_cap_alarm = 256
+set osd_alt_alarm = 0
+set osd_rssi_pos = 2528
+set osd_rssi_dbm_pos = 2496
+set osd_rsnr_pos = 2464
+set osd_pilot_name_pos = 2680
+set osd_gps_speed_pos = 3183
+set osd_gps_lon_pos = 3112
+set osd_gps_lat_pos = 3080
+set osd_gps_sats_pos = 3151
+set osd_altitude_pos = 2560
+set osd_warnings_pos = 14612
+set osd_avg_cell_voltage_pos = 2404
+set rpm_filter_harmonics = 2
+set pilot_name = Gsus
+
+profile 0
+
+# profile 0
+set dterm_lpf1_dyn_min_hz = 90
+set dterm_lpf1_dyn_max_hz = 180
+set dterm_lpf1_static_hz = 90
+set dterm_lpf2_static_hz = 180
+set pidsum_limit = 1000
+set pidsum_limit_yaw = 1000
+set yaw_lowpass_hz = 0
+set p_pitch = 70
+set i_pitch = 126
+set d_pitch = 45
+set f_pitch = 187
+set p_roll = 67
+set i_roll = 120
+set d_roll = 40
+set f_roll = 180
+set p_yaw = 67
+set i_yaw = 120
+set f_yaw = 180
+set d_max_pitch = 45
+set feedforward_averaging = OFF
+set feedforward_jitter_factor = 5
+set dyn_idle_min_rpm = 35
+set simplified_master_multiplier = 150
+set simplified_d_gain = 90
+set simplified_d_max_gain = 0
+set simplified_dterm_filter_multiplier = 120
+set ez_landing_limit = 5
+
+profile 1
+
+profile 2
+
+profile 3
+
+# restore original profile selection
+profile 0
+
+rateprofile 0
+
+# rateprofile 0
+set rates_type = BETAFLIGHT
+set roll_rc_rate = 112
+set pitch_rc_rate = 90
+set yaw_rc_rate = 80
+set roll_srate = 70
+set pitch_srate = 70
+set yaw_srate = 70
+
+rateprofile 1
+
+rateprofile 2
+
+rateprofile 3
+
+# restore original rateprofile selection
+rateprofile 0
+
+# save configuration
+save

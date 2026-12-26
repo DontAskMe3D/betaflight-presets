@@ -73,6 +73,9 @@
     #$ OPTION BEGIN (UNCHECKED): Racing (NeutronRC)
         #$ INCLUDE: presets/bausteine/osd_layout_neutronrc.txt
     #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): DJI O4 (NeutronRC Mini)
+        #$ INCLUDE: presets/bausteine/osd_layout_o4.txt
+    #$ OPTION END
     #$ OPTION BEGIN (UNCHECKED): Mobula8
         #$ INCLUDE: presets/bausteine/osd_layout_mobula8.txt
     #$ OPTION END
@@ -153,4 +156,3 @@
         aux 10 55 3 1700 2100 0 0
     #$ OPTION END
 #$ OPTION_GROUP END
-

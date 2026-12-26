@@ -10,6 +10,7 @@
 #$ DESCRIPTION: AUX2 unten startet die Rueckkehr zum Startpunkt, Mode-Platz 11. Der Pit Mode (Platz 4) wandert dafuer auf AUX2 Mitte. Rueckflug in 30 m Hoehe, mindestens 8 Satelliten.
 #$ DESCRIPTION: Braucht GPS. Schwebegas und Kompass sind je Drohne verschieden und muessen von Hand geprueft werden.
 #$ WARNING: Vor dem ersten Einsatz ueber freiem Feld testen: Schalter kurz an und wieder aus, Daumen an den Knueppeln. Ein falsch ausgerichteter Kompass kann die Drohne in die falsche Richtung schicken.
+#$ WARNING: Ohne Kompass kennt die Drohne ihre Richtung erst nach einem Stueck Vorwaertsflug. Vor dem Test zuegig geradeaus fliegen und erst mit deutlich mehr als 10 m Abstand ausloesen. Am 29.12.2025 (2025.12.1, 6 Satelliten, kein Kompass) flog eine Drohne beim Rescue vom Start weg und schaltete in 78 m Hoehe ab.
 #$ FORCE_OPTIONS_REVIEW: true
 
 # Pit Mode auf AUX2 Mitte, Rueckkehr auf AUX2 unten. AUX2 oben ist normal

@@ -1,0 +1,19 @@
+#$ TITLE: Grins - OSD-Layout DJI O4
+#$ FIRMWARE_VERSION: 2025.12
+#$ FIRMWARE_VERSION: 2026.12
+#$ CATEGORY: OSD
+#$ STATUS: COMMUNITY
+#$ KEYWORDS: grins, osd, dji, o4, layout
+#$ AUTHOR: Grins
+#$ DESCRIPTION: OSD-Positionen der NeutronRC F435 Mini mit DJI O4 (53x20): Signal, Zellspannung, Hoehe, Tempo, Satelliten. Elemente, die hier nicht stehen, bleiben wie sie sind.
+#$ DESCRIPTION: Koordinaten fehlen absichtlich, weil sie in Aufnahmen den Flugort verraten.
+
+set osd_rssi_pos = 2528
+set osd_rssi_dbm_pos = 2496
+set osd_rsnr_pos = 2464
+set osd_pilot_name_pos = 2680
+set osd_gps_speed_pos = 3183
+set osd_gps_sats_pos = 3151
+set osd_altitude_pos = 2560
+set osd_warnings_pos = 14612
+set osd_avg_cell_voltage_pos = 2404

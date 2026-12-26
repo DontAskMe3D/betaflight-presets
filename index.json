@@ -157,6 +157,7 @@
       "baukasten",
       "blackbox",
       "chirp",
+      "dji",
       "dshot",
       "expo",
       "failsafe",
@@ -171,6 +172,7 @@
       "mobula8",
       "modes",
       "motor",
+      "o4",
       "osd",
       "props out",
       "racing",
@@ -193,7 +195,7 @@
   "presets": [
     {
       "fullPath": "presets/baukasten_2026_12.txt",
-      "hash": "4c8d227ae0764fa378a879598178a24746e952534c64f89cc34966f26adffcf8",
+      "hash": "2eecfd0313ab2ea3c83de8f757e6d047e023d723159d74f177e68f689e73b5e3",
       "title": "Grins - Baukasten 2026.12",
       "firmware_version": [
         "2026.12"
@@ -314,7 +316,7 @@
     },
     {
       "fullPath": "presets/bausteine/gps_rescue.txt",
-      "hash": "4758267a3a02ba53dfbd1b0175a2a5cc6890a05945b4220ce2e4cc88f2f8b6e5",
+      "hash": "5d1bd530b27297aa915524795b90cf523f20404551bccee4b85be7a0bde35dc5",
       "title": "Grins - GPS Rescue (Rueckkehr)",
       "firmware_version": [
         "4.4",
@@ -540,6 +542,26 @@
         "grins",
         "osd",
         "hdzero",
+        "layout"
+      ],
+      "author": "Grins",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/bausteine/osd_layout_o4.txt",
+      "hash": "6fb4dfbacb6d59732daff64a0e4054c4f3b91fbb243df3e3677277c9295226ac",
+      "title": "Grins - OSD-Layout DJI O4",
+      "firmware_version": [
+        "2025.12",
+        "2026.12"
+      ],
+      "category": "OSD",
+      "status": "COMMUNITY",
+      "keywords": [
+        "grins",
+        "osd",
+        "dji",
+        "o4",
         "layout"
       ],
       "author": "Grins",

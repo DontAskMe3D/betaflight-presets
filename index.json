@@ -216,7 +216,7 @@
   "presets": [
     {
       "fullPath": "presets/baukasten_2026_12.txt",
-      "hash": "8591fb481ec26fc03069085cff72b4070531ac2497b37022b3718da380af1a1b",
+      "hash": "de959bee07bb241a28a2ac56e1c579774d77a6f96a756e01bf5789473db374d7",
       "title": "Grins - Baukasten 2026.12 (auch 2025.12)",
       "firmware_version": [
         "2025.12",
@@ -342,11 +342,47 @@
     },
     {
       "fullPath": "presets/bausteine/gaskurve.txt",
-      "hash": "84506b921888417490ae350cd33f71e1689c4c04b279c9fcae3b91b2408e43fc",
-      "title": "Grins - Gaskurve fuer starke Drohnen",
+      "hash": "e553aed7f9fa35f0231c6967614f84ff434d2111dfecce82b4b4fb58c865d9cd",
+      "title": "Grins - Gaskurve fuer starke Drohnen (ab 2025.12)",
+      "firmware_version": [
+        "2025.12",
+        "2026.12"
+      ],
+      "category": "RATES",
+      "status": "COMMUNITY",
+      "keywords": [
+        "grins",
+        "gas",
+        "throttle",
+        "expo"
+      ],
+      "author": "Grins",
+      "priority": 10000
+    },
+    {
+      "fullPath": "presets/bausteine/gaskurve_bis_4_5.txt",
+      "hash": "6cc389f052fc40d713d67bb6ea1431f3f9c22dda6ac9e1fb35b633eab556cfa1",
+      "title": "Grins - Gaskurve fuer starke Drohnen (bis 4.5)",
       "firmware_version": [
         "4.4",
-        "4.5",
+        "4.5"
+      ],
+      "category": "RATES",
+      "status": "COMMUNITY",
+      "keywords": [
+        "grins",
+        "gas",
+        "throttle",
+        "expo"
+      ],
+      "author": "Grins",
+      "priority": 10000
+    },
+    {
+      "fullPath": "presets/bausteine/gaskurve_werk.txt",
+      "hash": "9db5c5b6930557e278ba77514aa06aad27623fa08ecf9384756c050cbf4adf4a",
+      "title": "Grins - Gaskurve wie ab Werk (ab 2025.12)",
+      "firmware_version": [
         "2025.12",
         "2026.12"
       ],
@@ -857,7 +893,7 @@
     },
     {
       "fullPath": "presets/bausteine/rates_ruhig.txt",
-      "hash": "a85a837744b9fce4d0df03548900620616f446a22b5ef5166b5f2ad87bcb976f",
+      "hash": "442b9116a70cf4f537a0aff033025ca915b5028724b1a95e44b77b3a35c7f6f1",
       "title": "Grins - Rates ruhig (Rate-Profil 3)",
       "firmware_version": [
         "4.4",
@@ -959,7 +995,7 @@
     },
     {
       "fullPath": "presets/rates_auswahl.txt",
-      "hash": "ab5942a3eb3a5322870250bfceb9a22129fbd0e7cb5e8b40426db4e0030fced5",
+      "hash": "550f0c5a3ebc98f108a2ec797911d53cb26c5aa61e76fc8163183ddda19cf358",
       "title": "Grins - Rates-Auswahl (Racing, Freestyle, Cinematic)",
       "firmware_version": [
         "4.4",
@@ -985,7 +1021,7 @@
     },
     {
       "fullPath": "presets/standard_setup.txt",
-      "hash": "6dc9ba64b4aff1a191940ab101346b5530947681070dbdde0af4f1b8c1211bdd",
+      "hash": "a67e572c98195b32518154127a2b6515c2761aad77acf2189df2f4fa5e3adf44",
       "title": "Grins - Standard-Setup",
       "firmware_version": [
         "4.4",

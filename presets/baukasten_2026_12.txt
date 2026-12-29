@@ -41,16 +41,7 @@
 
 #$ OPTION_GROUP BEGIN: Rates-Extras
     #$ OPTION BEGIN (UNCHECKED): Gaskurve fuer starke Drohnen, in Profil 1 bis 3
-        rateprofile 0
-        set thr_mid = 25
-        set thr_expo = 65
-        rateprofile 1
-        set thr_mid = 25
-        set thr_expo = 65
-        rateprofile 2
-        set thr_mid = 25
-        set thr_expo = 65
-        rateprofile 0
+        #$ INCLUDE: presets/bausteine/gaskurve.txt
     #$ OPTION END
     #$ OPTION BEGIN (UNCHECKED): Ruhige Rates in Rate-Profil 3
         #$ INCLUDE: presets/bausteine/rates_ruhig.txt

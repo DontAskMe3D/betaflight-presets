@@ -5,6 +5,8 @@
 Standardeinstellungen für neue Drohnen.
 Erstellt aus Backups mit Betaflight 4.4, 4.5 und 2025.12. Für 2026.12 am Quellcode geprüft, aber noch nicht komplett auf einer Drohne getestet.
 
+**Alle Einstellungen und die Preset-Auswahl zum Nachschlagen: [EINSTELLUNGEN.md](EINSTELLUNGEN.md)**
+
 ## Neue Drohne einrichten
 
 Am einfachsten über den Configurator, siehe unten. Ohne Internet geht es auch über die CLI:
@@ -44,7 +46,8 @@ Danach nach **Grins** suchen. Klappt nur, solange das Repo öffentlich ist.
 
 - **Umschalten im OSD:** unscharf, Gas Mitte, Gier links, Nick vor. Dann unter **PROFILE** den Punkt **RATE PROF** ändern und speichern.
 - **Umschalten am Sender:** Betaflight-Lua-Skript, Seite **Profiles**, Feld **Rate Profile**. Dort stehen nur Nummern, keine Namen. Nur 1 bis 4 benutzen, am besten am Boden.
-- **Gaskurve:** in allen drei Profilen gleich einstellen, sonst verschiebt sich beim Wechsel der Schwebepunkt.
+- **Gaskurve:** in allen drei Profilen gleich einstellen, sonst verschiebt sich beim Wechsel der Schwebepunkt. Dafür gibt es eigene Presets ("Grins - Gaskurve").
+- **Achtung bei alten Gaskurven:** Ab 2025.12 gehört `thr_hover` dazu und steht ab Werk auf 50. Mit `thr_mid = 25` allein geben 25 % Knüppel schon 50 % Gas. So steht es noch in den beiden Backups der NeutronRC F435 SE. Vor dem Flug `get thr_` prüfen: `thr_hover` sollte dort 25 sein.
 - **Andere Werte:** Frühere eigene Rates, Mobula8 und eine flottere Cinematic-Variante sind in der Rates-Auswahl zum Ankreuzen.
 
 ## Zusatzfunktionen zum Ankreuzen

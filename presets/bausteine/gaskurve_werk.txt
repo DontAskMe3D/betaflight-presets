@@ -1,0 +1,22 @@
+#$ TITLE: Grins - Gaskurve wie ab Werk (ab 2025.12)
+#$ FIRMWARE_VERSION: 2025.12
+#$ FIRMWARE_VERSION: 2026.12
+#$ CATEGORY: RATES
+#$ STATUS: COMMUNITY
+#$ KEYWORDS: grins, gas, throttle, expo
+#$ AUTHOR: Grins
+#$ DESCRIPTION: Setzt die Gaskurve in Rate-Profil 1 bis 3 auf die Werkswerte zurueck (50, 0, 50).
+
+rateprofile 0
+set thr_mid = 50
+set thr_expo = 0
+set thr_hover = 50
+rateprofile 1
+set thr_mid = 50
+set thr_expo = 0
+set thr_hover = 50
+rateprofile 2
+set thr_mid = 50
+set thr_expo = 0
+set thr_hover = 50
+rateprofile 0

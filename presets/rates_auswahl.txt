@@ -9,7 +9,7 @@
 #$ AUTHOR: Grins
 #$ DESCRIPTION: Fuer jede Drohne: drei benannte Rate-Profile auf einmal. 1 RACING (MCK), 2 FREESTYL, 3 CINEMA.
 #$ DESCRIPTION: Umschalten im OSD-Menue (nur unscharf) oder mit dem Betaflight-Lua-Skript.
-#$ DESCRIPTION: Bei der Gaskurve am besten eine Auswahl treffen, damit der Schwebepunkt beim Wechsel gleich bleibt.
+#$ DESCRIPTION: Die Gaskurve bleibt unveraendert. Dafuer gibt es eigene Presets: Grins - Gaskurve.
 #$ WARNING: Ueberschreibt die Rate-Profile 1 bis 3. Vorher Backup machen. Freestyle ist noch nicht geflogen.
 #$ FORCE_OPTIONS_REVIEW: true
 
@@ -59,33 +59,6 @@
         set yaw_rc_rate = 19
         set yaw_srate = 49
         set yaw_expo = 39
-        rateprofile 0
-    #$ OPTION END
-#$ OPTION_GROUP END
-
-#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Gaskurve in allen drei Profilen gleich
-    #$ OPTION BEGIN (UNCHECKED): Fuer starke Drohnen (Schwebepunkt bei etwa 25 % Gas)
-        rateprofile 0
-        set thr_mid = 25
-        set thr_expo = 65
-        rateprofile 1
-        set thr_mid = 25
-        set thr_expo = 65
-        rateprofile 2
-        set thr_mid = 25
-        set thr_expo = 65
-        rateprofile 0
-    #$ OPTION END
-    #$ OPTION BEGIN (UNCHECKED): Wie ab Werk
-        rateprofile 0
-        set thr_mid = 50
-        set thr_expo = 0
-        rateprofile 1
-        set thr_mid = 50
-        set thr_expo = 0
-        rateprofile 2
-        set thr_mid = 50
-        set thr_expo = 0
         rateprofile 0
     #$ OPTION END
 #$ OPTION_GROUP END

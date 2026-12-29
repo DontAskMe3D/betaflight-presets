@@ -61,6 +61,7 @@ Im Configurator unter **Presets** nach **Grins - Baukasten 2026.12 (auch 2025.12
 | Preset | Für | Zweck |
 | --- | --- | --- |
 | Grins - Rates-Auswahl | ab 4.4 | Drei Rate-Profile, mit anderen Freestyle- und Cinematic-Rates zur Wahl |
+| Grins - Race 5 Zoll | getrennt bis 4.5 und ab 2025.12 | Alles für 5-Zoll-Racer mit HDZero auf einmal, mit Race-Gaskurve |
 | Grins - Standard-Setup | ab 4.4 | Einfaches Grundsetup, vor allem für 4.4 und 4.5 |
 | Grins - Gaskurve | getrennt bis 4.5 und ab 2025.12 | Schwebepunkt bei etwa 25 % Gas, in Profil 1 bis 3 |
 | Grins - Chirp und Autotune | 2026.12 | Messflug zum Tunen vorbereiten und danach zurückstellen |

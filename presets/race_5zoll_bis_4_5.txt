@@ -1,0 +1,51 @@
+#$ TITLE: Grins - Race 5 Zoll (bis 4.5)
+#$ FIRMWARE_VERSION: 4.4
+#$ FIRMWARE_VERSION: 4.5
+#$ CATEGORY: OTHER
+#$ STATUS: COMMUNITY
+#$ KEYWORDS: grins, race, racing, racer, 5 zoll, 5 inch, 6s, hdzero, gaskurve, throttle, mck, setup
+#$ AUTHOR: Grins
+#$ DESCRIPTION: Alles fuer die 5-Zoll-Racer mit HDZero auf einmal: Schalter, drei Rate-Profile (RACING = MCK), Race-Gaskurve, OSD und VTX-Tabelle.
+#$ DESCRIPTION: Die Haken sind schon richtig gesetzt, damit alle Racer gleich sind. Einfach laden und speichern.
+#$ DESCRIPTION: Nicht enthalten, weil je Drohne verschieden: Ports, Empfaenger, Ausrichtung, Motoren, Akku, Filter und PID-Tune.
+#$ WARNING: Nur fuer starke Drohnen ohne GPS. Vorher Backup machen. Loescht alle alten Schalter, auch Chirp. Danach ohne Propeller Schalter und Failsafe pruefen und zuerst vorsichtig schweben.
+#$ FORCE_OPTIONS_REVIEW: true
+
+#$ OPTION BEGIN (CHECKED): Basis
+    #$ INCLUDE: presets/bausteine/basis.txt
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): Schalter: alte leeren, dann Standard (AUX1 Arm, AUX2 unten Pit, AUX3 Flugmodus, AUX4 Beeper)
+    #$ INCLUDE: presets/bausteine/schalter_leeren.txt
+    #$ INCLUDE: presets/bausteine/modes_standard.txt
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): Drei Rate-Profile: RACING (MCK), FREESTYL, CINEMA
+    #$ INCLUDE: presets/bausteine/rates_drei_profile.txt
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): Race-Gaskurve 25/65, in Profil 1 bis 3
+    #$ INCLUDE: presets/bausteine/gaskurve_bis_4_5.txt
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): OSD auf HDZero und VTX-Tabelle
+    #$ INCLUDE: presets/bausteine/osd_hdzero.txt
+    set osd_canvas_width = 50
+    set osd_canvas_height = 18
+    #$ INCLUDE: presets/bausteine/vtx_hdzero.txt
+#$ OPTION END
+
+#$ OPTION BEGIN (CHECKED): OSD-Layout Racing mit Warnungen
+    #$ INCLUDE: presets/bausteine/osd_leeren.txt
+    #$ INCLUDE: presets/bausteine/osd_layout_neutronrc.txt
+    #$ INCLUDE: presets/bausteine/osd_warnungen_bis_4_5.txt
+#$ OPTION END
+
+#$ OPTION_GROUP BEGIN: Extras (nicht geflogen)
+    #$ OPTION BEGIN (UNCHECKED): Launch Control auf AUX2 Mitte
+        #$ INCLUDE: presets/bausteine/launch_control.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Dynamic Idle 3500 (braucht bidirektionales DShot)
+        #$ INCLUDE: presets/bausteine/dynamic_idle.txt
+    #$ OPTION END
+#$ OPTION_GROUP END

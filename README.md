@@ -25,6 +25,17 @@ Am einfachsten über den Configurator, siehe unten. Ohne Internet geht es auch �
 Einmalig unter **Presets → Preset Sources** eine Quelle anlegen: URL `https://github.com/DontAskMe3D/betaflight-presets`, Branch `main`, dann aktivieren.
 Danach nach **Grins** suchen. Klappt nur, solange das Repo öffentlich ist.
 
+## Race-Drohnen: ein Preset für alle
+
+**Grins - Race 5 Zoll** (ab 2025.12) und **Grins - Race 5 Zoll (bis 4.5)** richten jeden 5-Zoll-Racer mit HDZero gleich ein. Alles Nötige ist schon angehakt: Schalter, drei Rate-Profile (RACING = MCK), Race-Gaskurve, OSD und VTX-Tabelle.
+
+- **Gaskurve:** `thr_mid = 25`, `thr_expo = 65`, ab 2025.12 zusätzlich `thr_hover = 25`. Fehlt der letzte Wert, kommt das Gas schon bei wenig Knüppel viel zu stark.
+- **Bleibt unberührt:** Ports, Empfänger, Ausrichtung, Motoren, Akku, Filter und PID-Tune.
+- **Alte Schalter werden gelöscht**, auch Chirp. Chirp bei Bedarf danach über "Grins - Chirp und Autotune vorbereiten" laden.
+- **Nicht für** GPS-Drohnen, Whoops oder schwache Drohnen.
+- **Passt vermutlich zu:** NeutronRC F435 SE und den Archiv-Modellen Foxeer Caesar, Foxeer Caesar V2 und Switchback Pro (alle 5 Zoll mit HDZero). Vorher prüfen, ob die Hardware noch stimmt. Noch auf keiner Drohne geladen.
+- **Für Agenten:** Einen 5-Zoll-Racer mit HDZero immer mit diesem Preset einrichten und danach `get thr_` in allen drei Rate-Profilen zurücklesen.
+
 ## Baukasten für 2026.12
 
 **Grins - Baukasten 2026.12 (auch 2025.12)** enthält alles zum Ankreuzen: Racing- oder Stick-OSD, GPS, Rückkehr (GPS Rescue), GPS-Anzeigen und Chirp.

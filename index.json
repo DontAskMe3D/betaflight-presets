@@ -149,6 +149,7 @@
       "Grins"
     ],
     "keywords": [
+      "5 inch",
       "5 zoll",
       "6s",
       "actual",
@@ -173,6 +174,7 @@
       "flip over after crash",
       "freestyle",
       "gas",
+      "gaskurve",
       "gps",
       "grins",
       "hd",
@@ -194,6 +196,7 @@
       "position hold",
       "props out",
       "race",
+      "racer",
       "racing",
       "rates",
       "rescue",
@@ -1000,6 +1003,62 @@
       ],
       "author": "Grins",
       "priority": 1000000
+    },
+    {
+      "fullPath": "presets/race_5zoll.txt",
+      "hash": "cb4b2c11c26824e3547cbf9a3264e11183b621adfee986765a60f914f46c5191",
+      "title": "Grins - Race 5 Zoll",
+      "firmware_version": [
+        "2025.12",
+        "2026.12"
+      ],
+      "category": "OTHER",
+      "status": "COMMUNITY",
+      "keywords": [
+        "grins",
+        "race",
+        "racing",
+        "racer",
+        "5 zoll",
+        "5 inch",
+        "6s",
+        "hdzero",
+        "gaskurve",
+        "throttle",
+        "mck",
+        "setup"
+      ],
+      "author": "Grins",
+      "force_options_review": true,
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/race_5zoll_bis_4_5.txt",
+      "hash": "ac5e8ef2593b5fe6c9f0f328d5d9d6464843317a0202608a4ef02304eb9e223a",
+      "title": "Grins - Race 5 Zoll (bis 4.5)",
+      "firmware_version": [
+        "4.4",
+        "4.5"
+      ],
+      "category": "OTHER",
+      "status": "COMMUNITY",
+      "keywords": [
+        "grins",
+        "race",
+        "racing",
+        "racer",
+        "5 zoll",
+        "5 inch",
+        "6s",
+        "hdzero",
+        "gaskurve",
+        "throttle",
+        "mck",
+        "setup"
+      ],
+      "author": "Grins",
+      "force_options_review": true,
+      "priority": 0
     },
     {
       "fullPath": "presets/rates_auswahl.txt",

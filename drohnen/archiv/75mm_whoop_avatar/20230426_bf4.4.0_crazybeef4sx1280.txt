@@ -1,0 +1,100 @@
+# ARCHIV: alt, nicht ungeprueft einspielen. Nur zum Nachschlagen.
+# Betaflight 4.4.0, Board CRAZYBEEF4SX1280, Stand 20230426
+# defaults nosave
+# defaults nosave
+board_name CRAZYBEEF4SX1280
+manufacturer_id HAMO
+feature -RX_SERIAL
+feature RX_SPI
+serial 1 131073 115200 57600 0 115200
+beacon RX_SET
+map TAER1234
+aux 0 0 0 1700 2100 0 0
+aux 1 1 2 1300 1700 0 0
+aux 2 6 1 900 1300 0 0
+aux 3 13 3 1700 2100 0 0
+aux 4 35 2 900 1300 0 0
+aux 5 39 1 900 1300 0 0
+set gyro_lpf1_static_hz = 300
+set gyro_lpf2_static_hz = 600
+set dyn_notch_count = 2
+set dyn_notch_min_hz = 125
+set dyn_notch_max_hz = 700
+set gyro_lpf1_dyn_min_hz = 300
+set gyro_lpf1_dyn_max_hz = 600
+set acc_lpf_hz = 10
+set rc_smoothing_auto_factor = 25
+set rc_smoothing_auto_factor_throttle = 25
+set dshot_bidir = ON
+set motor_pwm_protocol = DSHOT300
+set motor_poles = 12
+set align_board_yaw = 270
+set vbat_max_cell_voltage = 438
+set vbat_min_cell_voltage = 325
+set yaw_motors_reversed = ON
+set pid_process_denom = 1
+set simplified_gyro_filter_multiplier = 120
+set report_cell_voltage = ON
+set osd_avg_cell_voltage_pos = 2337
+set osd_displayport_device = MSP
+set osd_canvas_width = 30
+set osd_canvas_height = 13
+set vcd_video_system = HD
+set rpm_filter_harmonics = 2
+profile 0
+set dterm_lpf1_dyn_min_hz = 90
+set dterm_lpf1_dyn_max_hz = 180
+set dterm_lpf1_static_hz = 90
+set dterm_lpf2_static_hz = 180
+set vbat_sag_compensation = 100
+set anti_gravity_gain = 90
+set iterm_relax_cutoff = 5
+set pidsum_limit = 1000
+set pidsum_limit_yaw = 1000
+set yaw_lowpass_hz = 0
+set p_pitch = 75
+set i_pitch = 134
+set d_pitch = 76
+set f_pitch = 199
+set p_roll = 71
+set i_roll = 127
+set d_roll = 67
+set f_roll = 191
+set p_yaw = 71
+set i_yaw = 127
+set f_yaw = 191
+set d_min_roll = 67
+set d_min_pitch = 76
+set feedforward_averaging = 2_POINT
+set feedforward_smooth_factor = 65
+set feedforward_jitter_factor = 3
+set feedforward_boost = 18
+set simplified_master_multiplier = 160
+set simplified_d_gain = 140
+set simplified_dmax_gain = 0
+set simplified_dterm_filter_multiplier = 120
+profile 1
+profile 2
+profile 3
+profile 0
+rateprofile 0
+set rates_type = BETAFLIGHT
+set roll_rc_rate = 112
+set pitch_rc_rate = 90
+set yaw_rc_rate = 80
+set roll_srate = 70
+set pitch_srate = 70
+set yaw_srate = 70
+rateprofile 1
+set roll_rc_rate = 1
+set pitch_rc_rate = 1
+set yaw_rc_rate = 1
+set roll_expo = 70
+set pitch_expo = 70
+set yaw_expo = 70
+set roll_srate = 100
+set pitch_srate = 100
+set yaw_srate = 70
+rateprofile 2
+rateprofile 3
+rateprofile 0

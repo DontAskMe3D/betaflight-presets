@@ -1,0 +1,152 @@
+# ARCHIV: alt, nicht ungeprueft einspielen. Nur zum Nachschlagen.
+# Betaflight 4.4.0, Board CRAZYBEEF4SX1280, Stand 20230623
+# defaults nosave
+# defaults nosave
+board_name CRAZYBEEF4SX1280
+manufacturer_id HAMO
+dma ADC 1 1
+feature -RX_SERIAL
+feature RX_SPI
+serial 0 0 115200 57600 0 2000000
+serial 1 2048 115200 57600 0 115200
+beacon RX_SET
+aux 0 0 0 1700 2100 0 0
+aux 1 1 2 1300 1700 0 0
+aux 2 6 1 900 1300 0 0
+aux 3 13 3 1700 2100 0 0
+aux 4 35 2 900 1300 0 0
+aux 5 39 1 900 1300 0 0
+adjrange 0 0 3 1500 2100 12 3 0 0
+adjrange 1 0 3 900 1500 12 3 0 0
+adjrange 2 0 1 1800 2100 12 1 0 0
+vtxtable bands 6
+vtxtable channels 8
+vtxtable band 1 BOSCAM_A A FACTORY 5865 5845 5825 5805 5785 5765 5745 5725
+vtxtable band 2 BOSCAM_B B FACTORY 5733 5752 5771 5790 5809 5828 5847 5866
+vtxtable band 3 BOSCAM_E E FACTORY 5705 5685 5665    0 5885 5905    0    0
+vtxtable band 4 FATSHARK F FACTORY 5740 5760 5780 5800 5820 5840 5860 5880
+vtxtable band 5 RACEBAND R FACTORY 5658 5695 5732 5769 5806 5843 5880 5917
+vtxtable band 6 LOWRACE  L FACTORY 5333 5373 5413 5453 5493 5533 5573 5613
+vtxtable powerlevels 5
+vtxtable powervalues 10 2 14 20 26
+vtxtable powerlabels 0 RCE 25 100 400
+set serialrx_provider = CRSF
+set blackbox_sample_rate = 1/2
+set dshot_idle_value = 800
+set dshot_bidir = ON
+set motor_pwm_protocol = DSHOT300
+set motor_poles = 12
+set failsafe_delay = 4
+set failsafe_recovery_delay = 20
+set vbat_max_cell_voltage = 450
+set vbat_min_cell_voltage = 310
+set vbat_warning_cell_voltage = 320
+set ibata_scale = 470
+set yaw_motors_reversed = ON
+set small_angle = 180
+set deadband = 1
+set yaw_deadband = 1
+set simplified_gyro_filter = OFF
+set osd_rssi_pos = 314
+set osd_link_quality_pos = 2392
+set osd_rssi_dbm_pos = 2360
+set osd_tim_2_pos = 2433
+set osd_flymode_pos = 2457
+set osd_throttle_pos = 2425
+set osd_vtx_channel_pos = 2305
+set osd_current_pos = 2336
+set osd_mah_drawn_pos = 2368
+set osd_craft_name_pos = 2442
+set osd_warnings_pos = 2345
+set osd_avg_cell_voltage_pos = 2401
+set osd_disarmed_pos = 2314
+set osd_esc_rpm_pos = 161
+set osd_core_temp_pos = 2328
+set osd_canvas_width = 30
+set osd_canvas_height = 13
+set debug_mode = DUAL_GYRO_SCALED
+set vtx_band = 3
+set vtx_channel = 2
+set vtx_power = 5
+set vtx_low_power_disarm = ON
+set vtx_freq = 5685
+set rpm_filter_min_hz = 200
+profile 0
+set vbat_sag_compensation = 100
+set iterm_relax_cutoff = 25
+set yaw_lowpass_hz = 0
+set p_pitch = 56
+set i_pitch = 100
+set d_pitch = 52
+set f_pitch = 149
+set p_roll = 53
+set i_roll = 95
+set d_roll = 46
+set f_roll = 143
+set p_yaw = 53
+set i_yaw = 95
+set f_yaw = 143
+set d_min_roll = 43
+set d_min_pitch = 48
+set d_max_advance = 0
+set thrust_linear = 20
+set feedforward_jitter_factor = 5
+set feedforward_boost = 18
+set feedforward_max_rate_limit = 95
+set simplified_master_multiplier = 120
+set simplified_i_gain = 65
+set simplified_d_gain = 120
+set simplified_pi_gain = 190
+set simplified_dmax_gain = 20
+set simplified_feedforward_gain = 130
+set simplified_pitch_d_gain = 85
+set simplified_pitch_pi_gain = 90
+profile 1
+set iterm_relax_cutoff = 25
+set p_pitch = 56
+set i_pitch = 100
+set d_pitch = 52
+set f_pitch = 149
+set p_roll = 53
+set i_roll = 95
+set d_roll = 46
+set f_roll = 143
+set p_yaw = 53
+set i_yaw = 95
+set f_yaw = 143
+set d_min_roll = 43
+set d_min_pitch = 48
+set thrust_linear = 20
+set simplified_master_multiplier = 120
+set simplified_d_gain = 120
+set simplified_dmax_gain = 20
+set simplified_dterm_filter_multiplier = 135
+profile 2
+set p_pitch = 43
+set i_pitch = 77
+set d_pitch = 35
+set f_pitch = 129
+set p_roll = 35
+set i_roll = 63
+set d_roll = 28
+set f_roll = 108
+set p_yaw = 35
+set i_yaw = 63
+set f_yaw = 108
+set d_min_roll = 28
+set d_min_pitch = 35
+set simplified_d_gain = 95
+set simplified_pi_gain = 80
+set simplified_dmax_gain = 0
+set simplified_feedforward_gain = 90
+set simplified_pitch_d_gain = 110
+set simplified_pitch_pi_gain = 115
+set simplified_dterm_filter = OFF
+set simplified_dterm_filter_multiplier = 145
+profile 3
+profile 0
+rateprofile 0
+rateprofile 1
+rateprofile 2
+rateprofile 3
+rateprofile 0

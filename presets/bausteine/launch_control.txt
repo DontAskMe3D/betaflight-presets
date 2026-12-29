@@ -1,0 +1,18 @@
+#$ TITLE: Grins - Launch Control (Racing)
+#$ FIRMWARE_VERSION: 4.4
+#$ FIRMWARE_VERSION: 4.5
+#$ FIRMWARE_VERSION: 2025.12
+#$ FIRMWARE_VERSION: 2026.12
+#$ CATEGORY: MODES
+#$ STATUS: EXPERIMENTAL
+#$ KEYWORDS: grins, launch control, racing, start
+#$ AUTHOR: Grins
+#$ DESCRIPTION: AUX2 Mitte beim Armen haelt am Start den Winkel, Mode-Platz 7. Nur fuer Drohnen ohne GPS, der Pit Mode bleibt auf AUX2 unten.
+#$ DESCRIPTION: Ablauf: Acro (AUX3 oben), AUX2 Mitte, armen, Nase mit Nick nach vorn stellen (hoechstens 30 Grad), ab 20 % Gas geht es los.
+#$ DESCRIPTION: Die Werte gelten fuer das gerade aktive PID-Profil. Nicht geflogen.
+#$ WARNING: Die Motoren laufen, waehrend die Drohne auf zwei Punkten steht. Abstand halten, fester Untergrund. Nicht zusammen mit Position Hold oder Pit Mode auf AUX2 Mitte benutzen.
+
+aux 7 49 1 1300 1700 0 0
+set launch_angle_limit = 30
+set launch_trigger_throttle_percent = 20
+set launch_trigger_allow_reset = ON

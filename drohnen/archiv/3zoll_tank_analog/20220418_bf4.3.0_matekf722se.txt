@@ -1,0 +1,25 @@
+# ARCHIV: alt, nicht ungeprueft einspielen. Nur zum Nachschlagen.
+# Betaflight 4.3.0, Board MATEKF722SE, Stand 20220418
+# defaults nosave
+# defaults nosave
+board_name MATEKF722SE
+manufacturer_id MTKS
+serial 1 0 115200 57600 0 115200
+set min_throttle = 1070
+set use_unsynced_pwm = OFF
+set motor_pwm_protocol = DISABLED
+set motor_pwm_rate = 480
+set gyro_1_align_pitch = 1800
+set gyro_1_align_yaw = 1800
+set gyro_2_align_yaw = 900
+profile 0
+profile 1
+profile 2
+profile 0
+rateprofile 0
+rateprofile 1
+rateprofile 2
+rateprofile 3
+rateprofile 4
+rateprofile 5
+rateprofile 0

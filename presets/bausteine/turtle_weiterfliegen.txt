@@ -1,0 +1,12 @@
+#$ TITLE: Grins - Turtle ohne neues Armen
+#$ FIRMWARE_VERSION: 2025.12
+#$ FIRMWARE_VERSION: 2026.12
+#$ CATEGORY: OTHER
+#$ STATUS: EXPERIMENTAL
+#$ KEYWORDS: grins, turtle, crashflip, auto rearm, racing
+#$ AUTHOR: Grins
+#$ DESCRIPTION: Wie Turtle mit Autostopp. Zusaetzlich kann man direkt weiterfliegen, sobald AUX3 zurueckgeschaltet wird. Nicht geflogen.
+#$ WARNING: Die Drohne bleibt gearmt. Nach dem Zurueckschalten koennen die Propeller sofort loslaufen.
+
+set crashflip_rate = 30
+set crashflip_auto_rearm = ON

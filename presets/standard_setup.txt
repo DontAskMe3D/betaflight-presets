@@ -26,7 +26,10 @@
 #$ OPTION_GROUP END
 
 #$ OPTION_GROUP BEGIN: (EXCLUSIVE) Rates
-    #$ OPTION BEGIN (CHECKED): Rates Betaflight
+    #$ OPTION BEGIN (CHECKED): Alle drei Profile: RACING (MCK), FREESTYL, CINEMA
+        #$ INCLUDE: presets/bausteine/rates_drei_profile.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Rates Betaflight (nur das aktive Profil)
         #$ INCLUDE: presets/bausteine/rates_betaflight.txt
     #$ OPTION END
     #$ OPTION BEGIN (UNCHECKED): Rates Mobula8 (Actual)
@@ -35,8 +38,17 @@
 #$ OPTION_GROUP END
 
 #$ OPTION_GROUP BEGIN: Rates-Extras
-    #$ OPTION BEGIN (UNCHECKED): Gaskurve fuer starke Drohnen
-        #$ INCLUDE: presets/bausteine/gaskurve.txt
+    #$ OPTION BEGIN (UNCHECKED): Gaskurve fuer starke Drohnen, in Profil 1 bis 3
+        rateprofile 0
+        set thr_mid = 25
+        set thr_expo = 65
+        rateprofile 1
+        set thr_mid = 25
+        set thr_expo = 65
+        rateprofile 2
+        set thr_mid = 25
+        set thr_expo = 65
+        rateprofile 0
     #$ OPTION END
     #$ OPTION BEGIN (UNCHECKED): Rates ruhig in Rate-Profil 3
         #$ INCLUDE: presets/bausteine/rates_ruhig.txt

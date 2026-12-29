@@ -1,0 +1,83 @@
+# ARCHIV: alt, nicht ungeprueft einspielen. Nur zum Nachschlagen.
+# Betaflight 4.5.0, Board NEUTRONRCF435SE, Stand 20240309
+# defaults nosave
+# defaults nosave
+board_name NEUTRONRCF435SE
+manufacturer_id NERC
+feature TELEMETRY
+serial 1 131073 115200 57600 0 115200
+serial 4 64 115200 57600 0 115200
+beacon RX_SET
+aux 0 0 0 1700 2100 0 0
+aux 1 1 2 1300 1700 0 0
+aux 2 13 3 1700 2100 0 0
+aux 3 35 2 900 1300 0 0
+aux 4 39 1 900 1300 0 0
+set gyro_lpf1_static_hz = 212
+set gyro_lpf2_static_hz = 425
+set gyro_calib_noise_limit = 200
+set dyn_notch_count = 2
+set dyn_notch_min_hz = 125
+set dyn_notch_max_hz = 850
+set gyro_lpf1_dyn_min_hz = 212
+set gyro_lpf1_dyn_max_hz = 425
+set baro_hardware = NONE
+set rc_smoothing_auto_factor = 250
+set rc_smoothing_auto_factor_throttle = 250
+set rc_smoothing_setpoint_cutoff = 12
+set rc_smoothing_feedforward_cutoff = 12
+set rc_smoothing_throttle_cutoff = 20
+set dshot_bidir = ON
+set motor_poles = 12
+set motor_output_reordering = 2,3,0,1,4,5,6,7
+set align_board_pitch = 180
+set vbat_max_cell_voltage = 440
+set yaw_motors_reversed = ON
+set small_angle = 180
+set simplified_gyro_filter_multiplier = 85
+set report_cell_voltage = ON
+set osd_warn_bitmask = 40959
+set osd_rssi_dbm_alarm = -95
+set osd_rssi_dbm_pos = 2530
+set osd_throttle_pos = 2562
+set osd_pilot_name_pos = 2606
+set osd_warnings_pos = 14634
+set osd_avg_cell_voltage_pos = 2337
+set osd_battery_usage_pos = 33089
+set osd_stick_overlay_left_pos = 2473
+set osd_stick_overlay_right_pos = 2481
+set osd_stat_bitmask = 8484652
+set osd_displayport_device = MSP
+set osd_canvas_width = 50
+set osd_canvas_height = 18
+set debug_mode = GYRO_SCALED
+set vcd_video_system = HD
+set displayport_msp_fonts = 0,0,0,0
+set gyro_1_sensor_align = DEFAULT
+set rpm_filter_harmonics = 2
+profile 0
+set dterm_lpf1_dyn_min_hz = 90
+set dterm_lpf1_dyn_max_hz = 180
+set dterm_lpf1_static_hz = 90
+set dterm_lpf2_static_hz = 180
+set yaw_lowpass_hz = 0
+set feedforward_averaging = 2_POINT
+set feedforward_smooth_factor = 70
+set feedforward_jitter_factor = 11
+set simplified_dterm_filter_multiplier = 120
+profile 1
+profile 2
+profile 3
+profile 0
+rateprofile 0
+set rates_type = BETAFLIGHT
+set roll_rc_rate = 112
+set pitch_rc_rate = 90
+set yaw_rc_rate = 80
+set roll_srate = 70
+set pitch_srate = 70
+set yaw_srate = 70
+rateprofile 1
+rateprofile 2
+rateprofile 3
+rateprofile 0

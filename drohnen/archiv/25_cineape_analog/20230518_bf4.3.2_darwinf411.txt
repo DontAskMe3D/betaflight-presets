@@ -1,0 +1,128 @@
+# ARCHIV: alt, nicht ungeprueft einspielen. Nur zum Nachschlagen.
+# Betaflight 4.3.2, Board DARWINF411, Stand 20230518
+# defaults nosave
+# defaults nosave
+board_name DARWINF411
+manufacturer_id DAFP
+beacon RX_SET
+map TAER1234
+aux 0 0 0 1725 2100 0 0
+aux 1 1 2 1200 1675 0 0
+aux 2 13 3 1775 2100 0 0
+aux 3 35 2 900 1300 0 0
+aux 4 39 1 900 1300 0 0
+vtxtable bands 6
+vtxtable channels 8
+vtxtable band 1 BOSCAM_A A FACTORY 5865 5845 5825 5805 5785 5765 5745 5725
+vtxtable band 2 BOSCAM_B B FACTORY 5733 5752 5771 5790 5809 5828 5847 5866
+vtxtable band 3 BOSCAM_E E FACTORY 5705 5685 5665    0 5885 5905    0    0
+vtxtable band 4 FATSHARK F FACTORY 5740 5760 5780 5800 5820 5840 5860 5880
+vtxtable band 5 RACEBAND R FACTORY 5658 5695 5732 5769 5806 5843 5880 5917
+vtxtable band 6 IMD6     I CUSTOM  5732 5765 5828 5840 5866 5740    0    0
+vtxtable powerlevels 4
+vtxtable powervalues 0 1 2 3
+vtxtable powerlabels 25 200 400 600
+set gyro_lpf1_static_hz = 375
+set gyro_lpf2_static_hz = 750
+set dyn_notch_count = 1
+set dyn_notch_q = 600
+set dyn_notch_min_hz = 250
+set dyn_notch_max_hz = 650
+set gyro_lpf1_dyn_min_hz = 375
+set gyro_lpf1_dyn_max_hz = 750
+set mag_hardware = NONE
+set rc_smoothing_auto_factor = 250
+set rc_smoothing_auto_factor_throttle = 250
+set rc_smoothing_setpoint_cutoff = 12
+set rc_smoothing_feedforward_cutoff = 12
+set rc_smoothing_throttle_cutoff = 20
+set dshot_bidir = ON
+set motor_pwm_protocol = DSHOT300
+set vbat_max_cell_voltage = 439
+set vbat_min_cell_voltage = 321
+set vbat_warning_cell_voltage = 340
+set small_angle = 180
+set simplified_gyro_filter_multiplier = 150
+set report_cell_voltage = ON
+set osd_vbat_pos = 2455
+set osd_link_quality_pos = 2082
+set osd_tim_2_pos = 2433
+set osd_flymode_pos = 2105
+set osd_throttle_pos = 2401
+set osd_crosshairs_pos = 2253
+set osd_craft_name_pos = 2444
+set osd_altitude_pos = 66
+set osd_warnings_pos = 14697
+set osd_avg_cell_voltage_pos = 2423
+set osd_nheading_pos = 2381
+set osd_flip_arrow_pos = 2222
+set vtx_band = 4
+set vtx_channel = 7
+set vtx_power = 4
+set vtx_freq = 5860
+set gyro_1_sensor_align = CW90
+set gyro_1_align_pitch = 0
+set rpm_filter_min_hz = 200
+set rpm_filter_fade_range_hz = 100
+profile 0
+set dterm_lpf1_dyn_min_hz = 150
+set dterm_lpf1_dyn_max_hz = 750
+set dterm_lpf1_static_hz = 150
+set dterm_lpf2_static_hz = 70
+set vbat_sag_compensation = 100
+set iterm_relax_cutoff = 20
+set iterm_limit = 500
+set pidsum_limit_yaw = 1000
+set yaw_lowpass_hz = 0
+set throttle_boost = 2
+set p_pitch = 45
+set i_pitch = 92
+set d_pitch = 40
+set f_pitch = 150
+set p_roll = 43
+set i_roll = 90
+set d_roll = 37
+set f_roll = 155
+set p_yaw = 39
+set i_yaw = 85
+set f_yaw = 150
+set d_min_roll = 20
+set d_min_pitch = 22
+set d_max_gain = 25
+set d_max_advance = 0
+set feedforward_averaging = 2_POINT
+set feedforward_smooth_factor = 70
+set feedforward_jitter_factor = 11
+set feedforward_boost = 12
+set feedforward_max_rate_limit = 100
+set simplified_pids_mode = OFF
+set simplified_dterm_filter = OFF
+set simplified_dterm_filter_multiplier = 200
+profile 1
+profile 2
+profile 0
+rateprofile 0
+set rates_type = BETAFLIGHT
+set roll_rc_rate = 112
+set pitch_rc_rate = 90
+set yaw_rc_rate = 80
+set roll_srate = 70
+set pitch_srate = 70
+set yaw_srate = 70
+set tpa_rate = 60
+set tpa_breakpoint = 1250
+rateprofile 1
+set roll_rc_rate = 1
+set pitch_rc_rate = 1
+set yaw_rc_rate = 1
+set roll_expo = 70
+set pitch_expo = 70
+set yaw_expo = 70
+set roll_srate = 100
+set pitch_srate = 100
+set yaw_srate = 70
+rateprofile 2
+rateprofile 3
+rateprofile 4
+rateprofile 5
+rateprofile 1

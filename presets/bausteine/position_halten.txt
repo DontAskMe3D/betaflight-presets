@@ -1,0 +1,15 @@
+#$ TITLE: Grins - Position halten (Position Hold)
+#$ FIRMWARE_VERSION: 2025.12
+#$ FIRMWARE_VERSION: 2026.12
+#$ CATEGORY: MODES
+#$ STATUS: EXPERIMENTAL
+#$ KEYWORDS: grins, position hold, gps, kompass
+#$ AUTHOR: Grins
+#$ DESCRIPTION: AUX2 Mitte haelt Ort und Hoehe, Mode-Plaetze 5 und 6. Braucht GPS mit gutem Empfang. Nicht geflogen.
+#$ DESCRIPTION: Darf sich AUX2 Mitte mit dem Pit Mode teilen: Der schaltet nur um, solange nicht gearmt ist.
+#$ DESCRIPTION: 2025.12: ohne Kompass gesperrt, solange pos_hold_without_mag aus ist. 2026.12: Ohne Kompass muss sie erst ein Stueck geradeaus fliegen.
+#$ WARNING: Erst benutzen, wenn Lage, Kompass und Schwebegas geprueft sind und Altitude Hold allein sauber klappt. Mit falscher Richtung kann sie kreisen oder wegfliegen. Dann sofort AUX2 hoch. Nur mit AUX2 oben armen.
+
+# Altitude Hold und Position Hold zusammen auf AUX2 Mitte
+aux 5 3 1 1300 1700 0 0
+aux 6 11 1 1300 1700 0 0

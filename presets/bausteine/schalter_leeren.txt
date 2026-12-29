@@ -1,0 +1,33 @@
+#$ TITLE: Grins - Schalter vorher leeren
+#$ FIRMWARE_VERSION: 4.4
+#$ FIRMWARE_VERSION: 4.5
+#$ FIRMWARE_VERSION: 2025.12
+#$ FIRMWARE_VERSION: 2026.12
+#$ CATEGORY: MODES
+#$ STATUS: EXPERIMENTAL
+#$ KEYWORDS: grins, modes, aux, leeren
+#$ AUTHOR: Grins
+#$ DESCRIPTION: Loescht alle 20 Mode-Plaetze. Danach unbedingt ein Schalter-Preset laden, sonst laesst sich die Drohne nicht armen.
+#$ DESCRIPTION: Sinnvoll, wenn eine Drohne alte oder andere Belegungen hat, die sich sonst mit den neuen mischen.
+#$ WARNING: Auch Rescue-, Blackbox- und Chirp-Schalter sind danach weg. Vorher Backup machen.
+
+aux 0 0 0 900 900 0 0
+aux 1 0 0 900 900 0 0
+aux 2 0 0 900 900 0 0
+aux 3 0 0 900 900 0 0
+aux 4 0 0 900 900 0 0
+aux 5 0 0 900 900 0 0
+aux 6 0 0 900 900 0 0
+aux 7 0 0 900 900 0 0
+aux 8 0 0 900 900 0 0
+aux 9 0 0 900 900 0 0
+aux 10 0 0 900 900 0 0
+aux 11 0 0 900 900 0 0
+aux 12 0 0 900 900 0 0
+aux 13 0 0 900 900 0 0
+aux 14 0 0 900 900 0 0
+aux 15 0 0 900 900 0 0
+aux 16 0 0 900 900 0 0
+aux 17 0 0 900 900 0 0
+aux 18 0 0 900 900 0 0
+aux 19 0 0 900 900 0 0

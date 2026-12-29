@@ -1,0 +1,14 @@
+#$ TITLE: Grins - Akku-Ausgleich
+#$ FIRMWARE_VERSION: 4.4
+#$ FIRMWARE_VERSION: 4.5
+#$ FIRMWARE_VERSION: 2025.12
+#$ FIRMWARE_VERSION: 2026.12
+#$ CATEGORY: OTHER
+#$ STATUS: EXPERIMENTAL
+#$ KEYWORDS: grins, akku, vbat sag
+#$ AUTHOR: Grins
+#$ DESCRIPTION: Gleicht den Spannungsabfall aus, damit sich die Drohne bis zum Akkuende gleich anfuehlt. Gilt fuer das aktive PID-Profil.
+#$ DESCRIPTION: Stand in vielen frueheren eigenen Configs auf 100.
+#$ WARNING: Ein leerer Akku ist dadurch schwerer zu spueren. Nur mit sichtbarer Zellspannung im OSD benutzen.
+
+set vbat_sag_compensation = 100

@@ -1,0 +1,91 @@
+#$ TITLE: Grins - Rates-Auswahl (Racing, Freestyle, Cinematic)
+#$ FIRMWARE_VERSION: 4.4
+#$ FIRMWARE_VERSION: 4.5
+#$ FIRMWARE_VERSION: 2025.12
+#$ FIRMWARE_VERSION: 2026.12
+#$ CATEGORY: RATES
+#$ STATUS: COMMUNITY
+#$ KEYWORDS: grins, rates, racing, freestyle, cinematic, film, mck, minchan
+#$ AUTHOR: Grins
+#$ DESCRIPTION: Fuer jede Drohne: drei benannte Rate-Profile auf einmal. 1 RACING (MCK), 2 FREESTYL, 3 CINEMA.
+#$ DESCRIPTION: Umschalten im OSD-Menue (nur unscharf) oder mit dem Betaflight-Lua-Skript.
+#$ DESCRIPTION: Bei der Gaskurve am besten eine Auswahl treffen, damit der Schwebepunkt beim Wechsel gleich bleibt.
+#$ WARNING: Ueberschreibt die Rate-Profile 1 bis 3. Vorher Backup machen. Freestyle ist noch nicht geflogen.
+#$ FORCE_OPTIONS_REVIEW: true
+
+#$ INCLUDE: presets/bausteine/rates_drei_profile.txt
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Andere Freestyle-Rates in Profil 2
+    #$ OPTION BEGIN (UNCHECKED): Fruehere eigene Rates (Mitte 220, max. 880/880/667)
+        rateprofile 1
+        set rates_type = BETAFLIGHT
+        set roll_rc_rate = 110
+        set roll_srate = 75
+        set roll_expo = 0
+        set pitch_rc_rate = 110
+        set pitch_srate = 75
+        set pitch_expo = 0
+        set yaw_rc_rate = 100
+        set yaw_srate = 70
+        set yaw_expo = 0
+        rateprofile 0
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Andere Cinematic-Rates in Profil 3
+    #$ OPTION BEGIN (UNCHECKED): Nach Oscar Liang (Mitte 70, max. 670), weniger traege
+        rateprofile 2
+        set rates_type = ACTUAL
+        set roll_rc_rate = 7
+        set roll_srate = 67
+        set roll_expo = 70
+        set pitch_rc_rate = 7
+        set pitch_srate = 67
+        set pitch_expo = 70
+        set yaw_rc_rate = 7
+        set yaw_srate = 67
+        set yaw_expo = 70
+        rateprofile 0
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Mobula8 (Mitte 190, max. 490)
+        rateprofile 2
+        set rates_type = ACTUAL
+        set roll_rc_rate = 19
+        set roll_srate = 49
+        set roll_expo = 39
+        set pitch_rc_rate = 19
+        set pitch_srate = 49
+        set pitch_expo = 39
+        set yaw_rc_rate = 19
+        set yaw_srate = 49
+        set yaw_expo = 39
+        rateprofile 0
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Gaskurve in allen drei Profilen gleich
+    #$ OPTION BEGIN (UNCHECKED): Fuer starke Drohnen (Schwebepunkt bei etwa 25 % Gas)
+        rateprofile 0
+        set thr_mid = 25
+        set thr_expo = 65
+        rateprofile 1
+        set thr_mid = 25
+        set thr_expo = 65
+        rateprofile 2
+        set thr_mid = 25
+        set thr_expo = 65
+        rateprofile 0
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Wie ab Werk
+        rateprofile 0
+        set thr_mid = 50
+        set thr_expo = 0
+        rateprofile 1
+        set thr_mid = 50
+        set thr_expo = 0
+        rateprofile 2
+        set thr_mid = 50
+        set thr_expo = 0
+        rateprofile 0
+    #$ OPTION END
+#$ OPTION_GROUP END

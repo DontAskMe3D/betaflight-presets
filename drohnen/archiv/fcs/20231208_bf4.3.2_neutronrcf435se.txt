@@ -1,0 +1,18 @@
+# ARCHIV: alt, nicht ungeprueft einspielen. Nur zum Nachschlagen.
+# Betaflight 4.3.2, Board NEUTRONRCF435SE, Stand 20231208
+# defaults nosave
+# defaults nosave
+board_name NEUTRONRCF435SE
+feature -SOFTSERIAL
+set motor_pwm_protocol = DSHOT600
+profile 0
+profile 1
+profile 2
+profile 0
+rateprofile 0
+rateprofile 1
+rateprofile 2
+rateprofile 3
+rateprofile 4
+rateprofile 5
+rateprofile 0

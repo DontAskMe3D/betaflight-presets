@@ -1,0 +1,12 @@
+#$ TITLE: Grins - OSD: Name des Rate-Profils
+#$ FIRMWARE_VERSION: 4.4
+#$ FIRMWARE_VERSION: 4.5
+#$ FIRMWARE_VERSION: 2025.12
+#$ FIRMWARE_VERSION: 2026.12
+#$ CATEGORY: OSD
+#$ STATUS: EXPERIMENTAL
+#$ KEYWORDS: grins, osd, rates
+#$ AUTHOR: Grins
+#$ DESCRIPTION: Zeigt RACING, FREESTYL oder CINEMA im OSD, Zeile 9 links.
+
+set osd_rate_profile_name_pos = 2337

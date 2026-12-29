@@ -1,0 +1,129 @@
+# ARCHIV: alt, nicht ungeprueft einspielen. Nur zum Nachschlagen.
+# Betaflight 4.3.1, Board MATEKF722SE, Stand 20221009
+# defaults nosave
+# defaults nosave
+board_name MATEKF722SE
+manufacturer_id MTKS
+feature -RX_PARALLEL_PWM
+feature -AIRMODE
+serial 2 2048 115200 57600 0 115200
+map TAER1234
+aux 0 0 2 1800 2100 0 0
+aux 1 1 1 1375 1650 0 0
+aux 2 13 3 1825 2100 0 0
+aux 3 28 1 1750 2100 0 0
+aux 4 35 1 900 1125 0 0
+aux 5 39 0 900 1125 0 0
+vtxtable bands 5
+vtxtable channels 8
+vtxtable band 1 BOSCAM_A A CUSTOM  5865 5845 5825 5805 5785 5765 5745 5725
+vtxtable band 2 BOSCAM_B B CUSTOM  5733 5752 5771 5790 5809 5828 5847 5866
+vtxtable band 3 BOSCAM_E E CUSTOM  5705 5685 5665 5645 5885 5905 5925 5945
+vtxtable band 4 FATSHARK F CUSTOM  5740 5760 5780 5800 5820 5840 5860 5880
+vtxtable band 5 RACEBAND R CUSTOM  5658 5695 5732 5769 5806 5843 5880 5917
+vtxtable powerlevels 4
+vtxtable powervalues 14 20 27 36
+vtxtable powerlabels 25 100 500 800
+set gyro_lpf1_static_hz = 150
+set gyro_lpf2_static_hz = 300
+set dyn_notch_count = 2
+set dyn_notch_min_hz = 125
+set dyn_notch_max_hz = 650
+set gyro_lpf1_dyn_min_hz = 150
+set gyro_lpf1_dyn_max_hz = 300
+set align_mag = CW180
+set mag_align_yaw = 1800
+set serialrx_provider = CRSF
+set dshot_bidir = ON
+set motor_pwm_protocol = DSHOT300
+set align_board_yaw = 180
+set yaw_motors_reversed = ON
+set small_angle = 180
+set pid_process_denom = 16
+set simplified_gyro_filter_multiplier = 60
+set osd_warn_batt_not_full = OFF
+set osd_warn_batt_warning = OFF
+set osd_warn_esc_fail = OFF
+set osd_warn_core_temp = OFF
+set osd_rssi_pos = 314
+set osd_link_quality_pos = 2401
+set osd_rssi_dbm_pos = 2369
+set osd_tim_2_pos = 2433
+set osd_flymode_pos = 409
+set osd_g_force_pos = 2361
+set osd_throttle_pos = 377
+set osd_vtx_channel_pos = 257
+set osd_current_pos = 448
+set osd_mah_drawn_pos = 2392
+set osd_craft_name_pos = 2444
+set osd_warnings_pos = 14761
+set osd_avg_cell_voltage_pos = 2423
+set osd_disarmed_pos = 2314
+set osd_esc_rpm_pos = 161
+set osd_core_temp_pos = 2455
+set osd_stat_tim_1 = ON
+set osd_stat_max_spd = OFF
+set osd_stat_battery = ON
+set osd_stat_bbox = OFF
+set osd_stat_bb_no = OFF
+set vtx_band = 5
+set vtx_channel = 6
+set vtx_power = 4
+set vtx_freq = 5843
+set gyro_1_align_pitch = 1800
+set gyro_1_align_yaw = 1800
+set gyro_2_align_yaw = 900
+set rpm_filter_harmonics = 2
+profile 0
+set dterm_lpf1_dyn_min_hz = 90
+set dterm_lpf1_dyn_max_hz = 180
+set dterm_lpf1_static_hz = 90
+set dterm_lpf2_static_hz = 180
+set vbat_sag_compensation = 100
+set anti_gravity_gain = 5000
+set crash_recovery = ON
+set pidsum_limit = 1000
+set pidsum_limit_yaw = 1000
+set yaw_lowpass_hz = 0
+set p_pitch = 69
+set i_pitch = 124
+set d_pitch = 45
+set f_pitch = 219
+set p_roll = 66
+set i_roll = 118
+set f_roll = 210
+set p_yaw = 66
+set i_yaw = 118
+set f_yaw = 210
+set d_min_roll = 40
+set d_min_pitch = 45
+set feedforward_averaging = 2_POINT
+set feedforward_smooth_factor = 35
+set feedforward_jitter_factor = 4
+set feedforward_boost = 18
+set simplified_master_multiplier = 135
+set simplified_pi_gain = 110
+set simplified_dmax_gain = 0
+set simplified_feedforward_gain = 130
+set simplified_dterm_filter_multiplier = 120
+profile 1
+profile 2
+profile 0
+rateprofile 0
+set rates_type = BETAFLIGHT
+set roll_rc_rate = 110
+set pitch_rc_rate = 110
+set yaw_rc_rate = 100
+set roll_srate = 75
+set pitch_srate = 75
+set yaw_srate = 70
+set throttle_limit_type = SCALE
+set throttle_limit_percent = 96
+rateprofile 1
+rateprofile 2
+rateprofile 3
+set throttle_limit_type = SCALE
+set throttle_limit_percent = 96
+rateprofile 4
+rateprofile 5
+rateprofile 0

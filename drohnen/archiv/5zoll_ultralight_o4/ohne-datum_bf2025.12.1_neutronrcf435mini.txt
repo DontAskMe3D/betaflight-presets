@@ -1,0 +1,17 @@
+# ARCHIV: alt, nicht ungeprueft einspielen. Nur zum Nachschlagen.
+# Betaflight 2025.12.1, Board NEUTRONRCF435MINI, Stand unbekannt
+# defaults nosave
+board_name NEUTRONRCF435MINI
+manufacturer_id NERC
+feature TELEMETRY
+feature OSD
+profile 0
+profile 1
+profile 2
+profile 3
+profile 0
+rateprofile 0
+rateprofile 1
+rateprofile 2
+rateprofile 3
+rateprofile 0

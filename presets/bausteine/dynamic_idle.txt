@@ -1,0 +1,15 @@
+#$ TITLE: Grins - Dynamic Idle 3500
+#$ FIRMWARE_VERSION: 4.4
+#$ FIRMWARE_VERSION: 4.5
+#$ FIRMWARE_VERSION: 2025.12
+#$ FIRMWARE_VERSION: 2026.12
+#$ CATEGORY: OTHER
+#$ STATUS: EXPERIMENTAL
+#$ KEYWORDS: grins, dynamic idle, leerlauf
+#$ AUTHOR: Grins
+#$ DESCRIPTION: Haelt die Motoren bei Gas null auf mindestens 3500 U/min. Das hilft gegen Aussetzer und wackelige Sturzfluege.
+#$ DESCRIPTION: Fuer 5 Zoll. Der Wert stand auch in vielen frueheren eigenen Configs mit 3 bis 5 Zoll. Whoops brauchen andere Werte.
+#$ DESCRIPTION: Gilt fuer das gerade aktive PID-Profil. Braucht bidirektionales DShot.
+#$ WARNING: Ohne funktionierende Drehzahlmeldung laesst sich die Drohne nicht armen. Zuerst ohne Propeller im Motoren-Tab pruefen.
+
+set dyn_idle_min_rpm = 35

@@ -1,0 +1,12 @@
+#$ TITLE: Grins - Turtle mit Autostopp
+#$ FIRMWARE_VERSION: 2025.12
+#$ FIRMWARE_VERSION: 2026.12
+#$ CATEGORY: OTHER
+#$ STATUS: EXPERIMENTAL
+#$ KEYWORDS: grins, turtle, crashflip, flip over after crash
+#$ AUTHOR: Grins
+#$ DESCRIPTION: Begrenzt die Drehgeschwindigkeit beim Umdrehen und stoppt die Motoren, sobald die Drohne richtig herum liegt.
+#$ DESCRIPTION: In normalen Builds ab Werk aus. Schalter bleibt AUX3 unten. Danach wie bisher neu armen. Nicht geflogen.
+
+set crashflip_rate = 30
+set crashflip_auto_rearm = OFF

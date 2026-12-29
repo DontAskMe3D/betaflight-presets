@@ -1,8 +1,9 @@
-#$ TITLE: Grins - Baukasten 2026.12
+#$ TITLE: Grins - Baukasten 2026.12 (auch 2025.12)
+#$ FIRMWARE_VERSION: 2025.12
 #$ FIRMWARE_VERSION: 2026.12
 #$ CATEGORY: OTHER
 #$ STATUS: COMMUNITY
-#$ KEYWORDS: grins, baukasten, standard, setup, gps, chirp, osd, racing
+#$ KEYWORDS: grins, position hold, launch control, turtle, lap timer, baukasten, standard, setup, gps, chirp, osd, racing
 #$ AUTHOR: Grins
 #$ DESCRIPTION: Alles zum Ankreuzen: Racing oder GPS, Rueckkehr, OSD und Chirp. Unten auswaehlen, was die Drohne haben soll.
 #$ DESCRIPTION: Nicht enthalten, weil je Drohne verschieden: Ports, Ausrichtung, Motorreihenfolge, Akku, Kompass, Filter und PID-Tune.
@@ -11,6 +12,10 @@
 
 #$ OPTION BEGIN (CHECKED): Basis
     #$ INCLUDE: presets/bausteine/basis.txt
+#$ OPTION END
+
+#$ OPTION BEGIN (UNCHECKED): Alle Schalter vorher leeren (danach Schalter unten waehlen)
+    #$ INCLUDE: presets/bausteine/schalter_leeren.txt
 #$ OPTION END
 
 #$ OPTION_GROUP BEGIN: (EXCLUSIVE) Schalter
@@ -23,7 +28,10 @@
 #$ OPTION_GROUP END
 
 #$ OPTION_GROUP BEGIN: (EXCLUSIVE) Rates
-    #$ OPTION BEGIN (CHECKED): Betaflight
+    #$ OPTION BEGIN (CHECKED): Alle drei Profile: RACING (MCK), FREESTYL, CINEMA
+        #$ INCLUDE: presets/bausteine/rates_drei_profile.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Betaflight (nur das aktive Profil)
         #$ INCLUDE: presets/bausteine/rates_betaflight.txt
     #$ OPTION END
     #$ OPTION BEGIN (UNCHECKED): Mobula8 (Actual)
@@ -32,8 +40,17 @@
 #$ OPTION_GROUP END
 
 #$ OPTION_GROUP BEGIN: Rates-Extras
-    #$ OPTION BEGIN (UNCHECKED): Gaskurve fuer starke Drohnen
-        #$ INCLUDE: presets/bausteine/gaskurve.txt
+    #$ OPTION BEGIN (UNCHECKED): Gaskurve fuer starke Drohnen, in Profil 1 bis 3
+        rateprofile 0
+        set thr_mid = 25
+        set thr_expo = 65
+        rateprofile 1
+        set thr_mid = 25
+        set thr_expo = 65
+        rateprofile 2
+        set thr_mid = 25
+        set thr_expo = 65
+        rateprofile 0
     #$ OPTION END
     #$ OPTION BEGIN (UNCHECKED): Ruhige Rates in Rate-Profil 3
         #$ INCLUDE: presets/bausteine/rates_ruhig.txt
@@ -102,6 +119,42 @@
     #$ OPTION END
     #$ OPTION BEGIN (UNCHECKED): Bei Funkverlust automatisch zurueck (erst nach Test)
         set failsafe_procedure = GPS-RESCUE
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) AUX2 Mitte (nicht geflogen)
+    #$ OPTION BEGIN (UNCHECKED): Mit GPS: nur Hoehe halten, erster Test
+        #$ INCLUDE: presets/bausteine/hoehe_halten.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Mit GPS: Position und Hoehe halten, erst nach Pruefung
+        #$ INCLUDE: presets/bausteine/position_halten.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Ohne GPS: Launch Control, Pit Mode bleibt unten
+        #$ INCLUDE: presets/bausteine/launch_control.txt
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Turtle (nicht geflogen)
+    #$ OPTION BEGIN (UNCHECKED): Autostopp, danach neu armen
+        #$ INCLUDE: presets/bausteine/turtle_autostopp.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Autostopp und direkt weiterfliegen, Motoren bleiben scharf
+        #$ INCLUDE: presets/bausteine/turtle_weiterfliegen.txt
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION_GROUP BEGIN: Extras
+    #$ OPTION BEGIN (UNCHECKED): Dynamic Idle 3500 (5 Zoll, braucht bidirektionales DShot)
+        #$ INCLUDE: presets/bausteine/dynamic_idle.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Akku-Ausgleich
+        #$ INCLUDE: presets/bausteine/akku_ausgleich.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): OSD: Name des Rate-Profils
+        #$ INCLUDE: presets/bausteine/osd_rate_profil.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): GPS Lap Timer (Firmware mit GPS_LAP_TIMER)
+        #$ INCLUDE: presets/bausteine/gps_lap_timer.txt
     #$ OPTION END
 #$ OPTION_GROUP END
 

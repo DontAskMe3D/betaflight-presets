@@ -1,0 +1,16 @@
+#$ TITLE: Grins - Hoehe halten (Altitude Hold)
+#$ FIRMWARE_VERSION: 2025.12
+#$ FIRMWARE_VERSION: 2026.12
+#$ CATEGORY: MODES
+#$ STATUS: EXPERIMENTAL
+#$ KEYWORDS: grins, altitude hold, hoehe, baro
+#$ AUTHOR: Grins
+#$ DESCRIPTION: AUX2 Mitte haelt die Hoehe, Mode-Platz 5. Seitlich fliegst du selbst, die Drohne bleibt dabei waagerecht wie in Angle.
+#$ DESCRIPTION: Braucht Barometer oder GPS und ein passendes Schwebegas (ap_hover_throttle, je Drohne verschieden). Nicht geflogen.
+#$ DESCRIPTION: Schaltet Position Hold auf Platz 6 aus. Als erster Test vor Position Hold gedacht.
+#$ WARNING: Nur mit AUX2 oben armen. Erst in ein paar Metern Hoehe ueber freiem Feld kurz einschalten. Springt oder sinkt sie, sofort AUX2 hoch und das Schwebegas anpassen.
+
+# Altitude Hold auf AUX2 Mitte
+aux 5 3 1 1300 1700 0 0
+# Position Hold aus
+aux 6 0 0 900 900 0 0

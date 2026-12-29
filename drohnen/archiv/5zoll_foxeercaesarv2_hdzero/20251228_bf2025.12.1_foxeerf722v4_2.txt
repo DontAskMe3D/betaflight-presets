@@ -1,0 +1,83 @@
+# ARCHIV: alt, nicht ungeprueft einspielen. Nur zum Nachschlagen.
+# Betaflight 2025.12.1, Board FOXEERF722V4, Stand 20251228
+# defaults nosave
+board_name FOXEERF722V4
+manufacturer_id FOXE
+feature TELEMETRY
+feature LED_STRIP
+feature OSD
+serial UART1 64 115200 57600 0 115200
+serial UART2 131073 115200 57600 0 115200
+beacon RX_SET
+aux 0 0 0 1700 2100 0 0
+aux 1 1 2 1300 1700 0 0
+aux 2 13 3 1700 2100 0 0
+aux 3 26 1 900 1625 0 0
+aux 4 35 2 900 1300 0 0
+vtxtable bands 6
+vtxtable channels 8
+vtxtable band 1 BOSCAM_A A CUSTOM     0    0    0    0    0    0    0    0
+vtxtable band 2 BOSCAM_B B CUSTOM     0    0    0    0    0    0    0    0
+vtxtable band 3 BOSCAM_E E CUSTOM  5705    0    0    0    0    0    0    0
+vtxtable band 4 FATSHARK F CUSTOM  5740 5760    0 5800    0    0    0    0
+vtxtable band 5 RACEBAND R CUSTOM  5658 5695 5732 5769 5806 5843 5880 5917
+vtxtable band 6 LOWBAND  L CUSTOM     0    0    0    0    0    0    0    0
+vtxtable powerlevels 3
+vtxtable powervalues 14 23 0
+vtxtable powerlabels 25 200 0
+set gyro_lpf1_static_hz = 0
+set gyro_lpf2_static_hz = 600
+set dyn_notch_count = 1
+set dyn_notch_q = 400
+set gyro_lpf1_dyn_min_hz = 300
+set gyro_lpf1_dyn_max_hz = 600
+set max_check = 1950
+set rc_smoothing_auto_factor = 25
+set rc_smoothing_auto_factor_throttle = 25
+set dshot_bidir = ON
+set vbat_min_cell_voltage = 335
+set yaw_motors_reversed = ON
+set small_angle = 180
+set simplified_gyro_filter_multiplier = 120
+set osd_warn_bitmask = 24319
+set osd_rssi_dbm_alarm = -95
+set osd_tim1 = 784
+set osd_tim2 = 785
+set osd_link_quality_pos = 3628
+set osd_tim_2_pos = 2592
+set osd_throttle_pos = 3404
+set osd_current_pos = 3595
+set osd_craft_name_pos = 459
+set osd_pilot_name_pos = 2614
+set osd_altitude_pos = 352
+set osd_warnings_pos = 14707
+set osd_avg_cell_voltage_pos = 3436
+set osd_esc_tmp_pos = 472
+set osd_rate_profile_name_pos = 1035
+set osd_pid_profile_name_pos = 2048
+set osd_stat_bitmask = 1879787044
+set vtx_band = 5
+set vtx_channel = 3
+set vtx_power = 2
+set vtx_freq = 5732
+set rpm_filter_weights = 90,60,90
+set rpm_filter_q = 700
+profile 0
+set dterm_lpf1_dyn_min_hz = 0
+set dterm_lpf1_dyn_max_hz = 0
+set dterm_lpf1_dyn_expo = 0
+set dterm_lpf1_type = PT3
+set dterm_lpf1_static_hz = 120
+set dterm_lpf2_static_hz = 0
+set feedforward_jitter_factor = 3
+set feedforward_boost = 18
+set simplified_dterm_filter_multiplier = 160
+profile 1
+profile 2
+profile 3
+profile 0
+rateprofile 0
+rateprofile 1
+rateprofile 2
+rateprofile 3
+rateprofile 0

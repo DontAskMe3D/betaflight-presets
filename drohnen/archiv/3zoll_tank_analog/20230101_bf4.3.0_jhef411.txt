@@ -1,0 +1,104 @@
+# ARCHIV: alt, nicht ungeprueft einspielen. Nur zum Nachschlagen.
+# Betaflight 4.3.0, Board JHEF411, Stand 20230101
+# defaults nosave
+# defaults nosave
+board_name JHEF411
+manufacturer_id JHEF
+resource BEEPER 1 C14
+resource MOTOR 1 A08
+resource MOTOR 2 A09
+resource MOTOR 3 A10
+resource MOTOR 4 B00
+resource MOTOR 5 B04
+resource PPM 1 A02
+resource PWM 1 B01
+resource PWM 2 A03
+resource LED_STRIP 1 A15
+resource SERIAL_TX 1 B06
+resource SERIAL_TX 2 A02
+resource SERIAL_RX 1 B07
+resource SERIAL_RX 2 A03
+resource I2C_SCL 1 B08
+resource I2C_SDA 1 B09
+resource LED 1 C13
+resource SPI_SCK 1 A05
+resource SPI_SCK 2 B13
+resource SPI_MISO 1 A06
+resource SPI_MISO 2 B14
+resource SPI_MOSI 1 A07
+resource SPI_MOSI 2 B15
+resource CAMERA_CONTROL 1 B10
+resource ADC_BATT 1 A00
+resource ADC_RSSI 1 B01
+resource ADC_CURR 1 A01
+resource PINIO 1 B05
+resource FLASH_CS 1 B02
+resource OSD_CS 1 B12
+resource GYRO_EXTI 1 B03
+resource GYRO_CS 1 A04
+resource USB_DETECT 1 C15
+timer A02 AF3
+timer A08 AF1
+timer A09 AF1
+timer A10 AF1
+timer B00 AF2
+timer B04 AF2
+timer B01 AF2
+timer A03 AF2
+timer B10 AF1
+timer A15 AF1
+dma ADC 1 1
+dma pin A08 1
+dma pin A09 1
+dma pin A10 0
+dma pin B00 0
+dma pin B04 0
+dma pin B01 0
+dma pin A03 1
+dma pin B10 0
+dma pin A15 0
+feature -RX_PARALLEL_PWM
+feature RX_SERIAL
+feature MOTOR_STOP
+feature OSD
+led 0 9,6::CB:8
+led 1 10,6::CB:8
+led 2 11,6::CB:8
+led 3 12,6::CB:8
+set mag_bustype = I2C
+set mag_i2c_device = 1
+set mag_hardware = NONE
+set baro_bustype = I2C
+set baro_i2c_device = 1
+set serialrx_provider = CRSF
+set blackbox_device = SPIFLASH
+set dshot_burst = ON
+set motor_pwm_protocol = DSHOT600
+set current_meter = ADC
+set battery_meter = ADC
+set ibata_scale = 170
+set beeper_inversion = ON
+set beeper_od = OFF
+set pid_process_denom = 1
+set osd_vbat_pos = 14570
+set osd_current_pos = 14634
+set osd_warnings_pos = 14730
+set system_hse_mhz = 8
+set max7456_spi_bus = 2
+set flash_spi_bus = 2
+set gyro_1_bustype = SPI
+set gyro_1_spibus = 1
+set gyro_1_sensor_align = CW270
+set gyro_1_align_yaw = 2700
+set gyro_2_spibus = 1
+profile 0
+profile 1
+profile 2
+profile 0
+rateprofile 0
+rateprofile 1
+rateprofile 2
+rateprofile 3
+rateprofile 4
+rateprofile 5
+rateprofile 0

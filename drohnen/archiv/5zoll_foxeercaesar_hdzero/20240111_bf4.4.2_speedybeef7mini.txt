@@ -1,0 +1,56 @@
+# ARCHIV: alt, nicht ungeprueft einspielen. Nur zum Nachschlagen.
+# Betaflight 4.4.2, Board SPEEDYBEEF7MINI, Stand 20240111
+# defaults nosave
+# defaults nosave
+board_name SPEEDYBEEF7MINI
+manufacturer_id SPBE
+serial 1 131073 115200 57600 0 115200
+serial 5 0 115200 57600 0 115200
+beacon RX_SET
+aux 0 0 0 1700 2100 0 0
+aux 1 1 2 1300 1700 0 0
+aux 2 13 3 1700 2100 0 0
+aux 3 35 2 900 1300 0 0
+aux 4 39 1 900 1300 0 0
+vtxtable bands 5
+vtxtable channels 8
+vtxtable band 1 BOSCAM_A A CUSTOM     0    0    0    0    0    0    0    0
+vtxtable band 2 BOSCAM_B B CUSTOM     0    0    0    0    0    0    0    0
+vtxtable band 3 BOSCAM_E E CUSTOM     0    0    0    0    0    0    0    0
+vtxtable band 4 FATSHARK F CUSTOM     0 5760    0 5800    0    0    0    0
+vtxtable band 5 RACEBAND R CUSTOM  5658 5695 5732 5769 5806 5843 5880 5917
+vtxtable powerlevels 3
+vtxtable powervalues 14 23 0
+vtxtable powerlabels 25 200 0
+set gyro_calib_noise_limit = 200
+set rc_smoothing_auto_factor = 25
+set rc_smoothing_auto_factor_throttle = 25
+set serialrx_provider = CRSF
+set dshot_bidir = ON
+set motor_pwm_protocol = DSHOT600
+set yaw_motors_reversed = ON
+set small_angle = 180
+set report_cell_voltage = ON
+set osd_avg_cell_voltage_pos = 14563
+set osd_displayport_device = MSP
+set osd_canvas_width = 50
+set osd_canvas_height = 18
+set vtx_band = 5
+set vtx_channel = 1
+set vtx_power = 2
+set vtx_freq = 5658
+set vcd_video_system = HD
+profile 0
+set feedforward_averaging = 2_POINT
+set feedforward_smooth_factor = 65
+set feedforward_jitter_factor = 3
+set feedforward_boost = 18
+profile 1
+profile 2
+profile 3
+profile 2
+rateprofile 0
+rateprofile 1
+rateprofile 2
+rateprofile 3
+rateprofile 0

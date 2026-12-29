@@ -67,7 +67,7 @@ function readPreset(file) {
     const line = l.trim();
     const n = i + 1;
     if (!line.startsWith("#$")) {
-      if (/^(mcu_id|signature|(set )?(expresslrs_uid|acc_calibration))\b/.test(line)) err(n, `gehoert nur zu einer Drohne: ${line.split(" ")[0]}`);
+      if (/^(mcu_id|signature|(set )?(expresslrs_uid|acc_calibration|mag_calibration|gps_lap_timer_gate_l(at|on)))\b/.test(line)) err(n, `gehoert nur zu einer Drohne: ${line.split(" ")[0]}`);
       if (/^(save|defaults|batch)\b/.test(line)) err(n, `'${line}' darf nicht in einem Preset stehen`);
       return;
     }

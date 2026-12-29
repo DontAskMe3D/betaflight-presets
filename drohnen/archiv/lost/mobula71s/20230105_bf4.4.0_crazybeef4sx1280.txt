@@ -1,0 +1,114 @@
+# ARCHIV: alt, nicht ungeprueft einspielen. Nur zum Nachschlagen.
+# Betaflight 4.4.0, Board CRAZYBEEF4SX1280, Stand 20230105
+# defaults nosave
+# defaults nosave
+board_name CRAZYBEEF4SX1280
+manufacturer_id HAMO
+feature -RX_SERIAL
+feature RX_SPI
+serial 0 128 115200 57600 0 2000000
+serial 1 2048 115200 57600 0 115200
+beacon RX_LOST
+beacon RX_SET
+aux 0 0 2 1800 2100 0 0
+aux 1 1 1 1425 1650 0 0
+aux 2 13 3 1825 2100 0 0
+aux 3 28 1 1750 2100 0 0
+aux 4 35 1 900 1075 0 0
+aux 5 39 0 900 1225 0 0
+map TAER1234
+vtxtable bands 6
+vtxtable channels 8
+vtxtable band 1 BOSCAM_A A FACTORY 5865 5845 5825 5805 5785 5765 5745 5725
+vtxtable band 2 BOSCAM_B B FACTORY 5733 5752 5771 5790 5809 5828 5847 5866
+vtxtable band 3 BOSCAM_E E FACTORY 5705 5685 5665 5645 5885 5905 5925 5945
+vtxtable band 4 FATSHARK F FACTORY 5740 5760 5780 5800 5820 5840 5860 5880
+vtxtable band 5 RACEBAND R FACTORY 5658 5695 5732 5769 5806 5843 5880 5917
+vtxtable band 6 LOWRACE  L FACTORY 5333 5373 5413 5453 5493 5533 5573 5613
+vtxtable powerlevels 5
+vtxtable powervalues 10 2 10 16 26
+vtxtable powerlabels 0 RCE 25 100 400
+set gyro_lpf1_static_hz = 375
+set gyro_lpf2_static_hz = 750
+set dyn_notch_count = 2
+set dyn_notch_max_hz = 1000
+set gyro_lpf1_dyn_min_hz = 375
+set gyro_lpf1_dyn_max_hz = 750
+set acc_lpf_hz = 10
+set rc_smoothing_auto_factor = 120
+set serialrx_provider = CRSF
+set dshot_idle_value = 1000
+set dshot_bidir = ON
+set motor_pwm_protocol = DSHOT300
+set motor_poles = 12
+set vbat_max_cell_voltage = 440
+set vbat_min_cell_voltage = 320
+set small_angle = 180
+set pid_process_denom = 1
+set simplified_gyro_filter_multiplier = 150
+set osd_warn_batt_not_full = OFF
+set osd_warn_batt_warning = OFF
+set osd_warn_esc_fail = OFF
+set osd_warn_core_temp = OFF
+set osd_cap_alarm = 270
+set osd_rssi_pos = 314
+set osd_link_quality_pos = 2401
+set osd_rssi_dbm_pos = 2369
+set osd_tim_2_pos = 2433
+set osd_flymode_pos = 409
+set osd_g_force_pos = 2361
+set osd_throttle_pos = 377
+set osd_vtx_channel_pos = 257
+set osd_current_pos = 2496
+set osd_mah_drawn_pos = 2392
+set osd_craft_name_pos = 2444
+set osd_warnings_pos = 2345
+set osd_avg_cell_voltage_pos = 2423
+set osd_disarmed_pos = 2314
+set osd_esc_rpm_pos = 161
+set osd_core_temp_pos = 2455
+set osd_stat_tim_1 = ON
+set osd_stat_max_spd = OFF
+set osd_stat_battery = ON
+set osd_stat_bbox = OFF
+set osd_stat_bb_no = OFF
+set report_cell_voltage = ON
+set rpm_filter_harmonics = 2
+profile 0
+set vbat_sag_compensation = 100
+set iterm_relax_cutoff = 10
+set p_pitch = 75
+set i_pitch = 134
+set d_pitch = 76
+set f_pitch = 199
+set p_roll = 71
+set i_roll = 127
+set d_roll = 67
+set f_roll = 191
+set p_yaw = 71
+set i_yaw = 127
+set f_yaw = 191
+set d_min_roll = 67
+set d_min_pitch = 76
+set thrust_linear = 40
+set feedforward_averaging = 2_POINT
+set feedforward_smooth_factor = 65
+set simplified_master_multiplier = 160
+set simplified_d_gain = 140
+set simplified_dmax_gain = 0
+profile 1
+profile 2
+profile 3
+profile 2
+rateprofile 0
+rateprofile 1
+set rates_type = BETAFLIGHT
+set roll_rc_rate = 110
+set pitch_rc_rate = 110
+set yaw_rc_rate = 100
+set roll_srate = 75
+set pitch_srate = 75
+set yaw_srate = 70
+set tpa_breakpoint = 1250
+rateprofile 3
+rateprofile 0

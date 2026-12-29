@@ -1,11 +1,12 @@
-#$ TITLE: Grins - Gaskurve fuer starke Drohnen (bis 4.5)
+#$ TITLE: Grins - Gaskurve fuer Race-Drohnen (bis 4.5)
 #$ FIRMWARE_VERSION: 4.4
 #$ FIRMWARE_VERSION: 4.5
 #$ CATEGORY: RATES
 #$ STATUS: COMMUNITY
-#$ KEYWORDS: grins, gas, throttle, expo
+#$ KEYWORDS: grins, race, racing, 6s, gas, throttle, expo
 #$ AUTHOR: Grins
 #$ DESCRIPTION: Mehr Feingefuehl um den Schwebepunkt bei etwa 25 % Gas, in Rate-Profil 1 bis 3.
+#$ DESCRIPTION: Gleiche Werte wie die Gaskurve fuer 6S-Racer im offiziellen Preset Karate Race. Fuer starke 5-Zoll-Drohnen.
 
 rateprofile 0
 set thr_mid = 25

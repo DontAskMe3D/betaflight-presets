@@ -150,6 +150,7 @@
     ],
     "keywords": [
       "5 zoll",
+      "6s",
       "actual",
       "akku",
       "altitude hold",
@@ -192,6 +193,7 @@
       "osd",
       "position hold",
       "props out",
+      "race",
       "racing",
       "rates",
       "rescue",
@@ -216,7 +218,7 @@
   "presets": [
     {
       "fullPath": "presets/baukasten_2026_12.txt",
-      "hash": "de959bee07bb241a28a2ac56e1c579774d77a6f96a756e01bf5789473db374d7",
+      "hash": "af20a0d8e4351a4069c2daa57003a86e1481ac5ae78ff38866d76cc406e011bf",
       "title": "Grins - Baukasten 2026.12 (auch 2025.12)",
       "firmware_version": [
         "2025.12",
@@ -342,8 +344,8 @@
     },
     {
       "fullPath": "presets/bausteine/gaskurve.txt",
-      "hash": "e553aed7f9fa35f0231c6967614f84ff434d2111dfecce82b4b4fb58c865d9cd",
-      "title": "Grins - Gaskurve fuer starke Drohnen (ab 2025.12)",
+      "hash": "0c54e80fd424df4a98caf0dcdacb38765c7e35d8c01e4f42c62d20e071fb0d42",
+      "title": "Grins - Gaskurve fuer Race-Drohnen (ab 2025.12)",
       "firmware_version": [
         "2025.12",
         "2026.12"
@@ -352,6 +354,9 @@
       "status": "COMMUNITY",
       "keywords": [
         "grins",
+        "race",
+        "racing",
+        "6s",
         "gas",
         "throttle",
         "expo"
@@ -361,8 +366,8 @@
     },
     {
       "fullPath": "presets/bausteine/gaskurve_bis_4_5.txt",
-      "hash": "6cc389f052fc40d713d67bb6ea1431f3f9c22dda6ac9e1fb35b633eab556cfa1",
-      "title": "Grins - Gaskurve fuer starke Drohnen (bis 4.5)",
+      "hash": "8576404368b5855300a10e712504924f29af023b6ed84dbb7282681a2c7c0420",
+      "title": "Grins - Gaskurve fuer Race-Drohnen (bis 4.5)",
       "firmware_version": [
         "4.4",
         "4.5"
@@ -371,6 +376,9 @@
       "status": "COMMUNITY",
       "keywords": [
         "grins",
+        "race",
+        "racing",
+        "6s",
         "gas",
         "throttle",
         "expo"

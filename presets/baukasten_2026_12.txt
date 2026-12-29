@@ -40,7 +40,7 @@
 #$ OPTION_GROUP END
 
 #$ OPTION_GROUP BEGIN: Rates-Extras
-    #$ OPTION BEGIN (UNCHECKED): Gaskurve fuer starke Drohnen, in Profil 1 bis 3
+    #$ OPTION BEGIN (UNCHECKED): Gaskurve fuer Race-Drohnen (6S, stark), in Profil 1 bis 3
         #$ INCLUDE: presets/bausteine/gaskurve.txt
     #$ OPTION END
     #$ OPTION BEGIN (UNCHECKED): Ruhige Rates in Rate-Profil 3

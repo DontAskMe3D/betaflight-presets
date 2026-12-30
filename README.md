@@ -53,13 +53,13 @@ Danach nach **Grins** suchen. Klappt nur, solange das Repo öffentlich ist.
 | --- | --- | --- | --- |
 | 1 | RACING | [MinChan Kim (MCK)](https://github.com/betaflight/firmware-presets/pull/99): 747/600/533 Grad/s, Betaflight-Rates | Bisherige Rates, geflogen |
 | 2 | FREESTYL | Actual, Mitte 180, max. 1000, Expo 0.70, nach [Oscar Liang](https://oscarliang.com/switch-rateprofile-betaflight/) | Nicht geflogen |
-| 3 | CINEMA | Actual, Mitte 20, max. 500 | Vorhandene ruhige Rates |
+| 3 | CINEMA | [Alex Vanover](https://github.com/betaflight/firmware-presets/pull/96), FPV-Pilot im Film [Ambulance](https://dronexl.co/2022/04/06/how-the-fpv-drone-shots-ambulance/): Mitte 200, max. 488 Grad/s, Betaflight-Rates | Nicht geflogen |
 
 - **Umschalten im OSD:** unscharf, Gas Mitte, Gier links, Nick vor. Dann unter **PROFILE** den Punkt **RATE PROF** ändern und speichern.
 - **Umschalten am Sender:** Betaflight-Lua-Skript, Seite **Profiles**, Feld **Rate Profile**. Dort stehen nur Nummern, keine Namen. Nur 1 bis 4 benutzen, am besten am Boden.
 - **Gaskurve:** in allen drei Profilen gleich einstellen, sonst verschiebt sich beim Wechsel der Schwebepunkt. Dafür gibt es eigene Presets ("Grins - Gaskurve"). Für Race-Drohnen empfohlen: 25 / 25 / 65 (`thr_mid` / `thr_hover` / `thr_expo`), dieselben Werte wie im offiziellen Preset Karate Race für 6S.
 - **Achtung bei alten Gaskurven:** Ab 2025.12 gehört `thr_hover` dazu und steht ab Werk auf 50. Mit `thr_mid = 25` allein geben 25 % Knüppel schon 50 % Gas. So steht es noch im alten Backup der NeutronRC F435 SE, die Chirp-Startdatei ist korrigiert. Vor dem Flug `get thr_` prüfen: `thr_hover` sollte dort 25 sein.
-- **Andere Werte:** Frühere eigene Rates, Mobula8 und eine flottere Cinematic-Variante sind in der Rates-Auswahl zum Ankreuzen.
+- **Andere Werte:** Frühere eigene Rates, die bisherigen sehr sanften Cinema-Rates (Mitte 20, max. 500), Mobula8 und eine Cinematic-Variante nach Oscar Liang sind in der Rates-Auswahl zum Ankreuzen.
 
 ## Zusatzfunktionen zum Ankreuzen
 

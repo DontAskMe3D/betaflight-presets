@@ -5,11 +5,11 @@
 #$ FIRMWARE_VERSION: 2026.12
 #$ CATEGORY: RATES
 #$ STATUS: COMMUNITY
-#$ KEYWORDS: grins, rates, racing, freestyle, cinematic, film, mck, minchan
+#$ KEYWORDS: grins, rates, racing, freestyle, cinematic, film, mck, minchan, vanover
 #$ AUTHOR: Grins
 #$ DESCRIPTION: Profil 1 RACING: Rates von MinChan Kim (MCK), max. 747/600/533 Grad/s. Das sind die bisherigen Betaflight-Rates.
 #$ DESCRIPTION: Profil 2 FREESTYL: Actual, Mitte 180, max. 1000 Grad/s, Expo 0.70, nach Oscar Liang. Noch nicht geflogen.
-#$ DESCRIPTION: Profil 3 CINEMA: die vorhandenen ruhigen Rates, Mitte 20, max. 500 Grad/s.
+#$ DESCRIPTION: Profil 3 CINEMA: Rates von Alex Vanover, FPV-Pilot im Film Ambulance, max. 488 Grad/s. Noch nicht geflogen.
 #$ DESCRIPTION: Umschalten im OSD-Menue (nur unscharf) oder mit dem Betaflight-Lua-Skript. Kein Schalter noetig. Danach ist Profil 1 aktiv.
 #$ DESCRIPTION: Profil 4 und alle Gaskurven bleiben unveraendert.
 #$ WARNING: Ueberschreibt die Rate-Profile 1 bis 3. Vorher Backup machen. Nach jedem Wechsel im OSD oder Sender nachsehen, welches Profil aktiv ist.
@@ -41,17 +41,18 @@ set yaw_rc_rate = 18
 set yaw_srate = 100
 set yaw_expo = 70
 
+# Quelle Cinema: offizielles Preset "Vanover racing/freestyle rates", github.com/betaflight/firmware-presets/pull/96
 rateprofile 2
 set rateprofile_name = CINEMA
-set rates_type = ACTUAL
-set roll_rc_rate = 2
-set roll_srate = 50
-set roll_expo = 0
-set pitch_rc_rate = 2
-set pitch_srate = 50
-set pitch_expo = 0
-set yaw_rc_rate = 2
-set yaw_srate = 50
-set yaw_expo = 0
+set rates_type = BETAFLIGHT
+set roll_rc_rate = 100
+set roll_srate = 59
+set roll_expo = 1
+set pitch_rc_rate = 100
+set pitch_srate = 59
+set pitch_expo = 1
+set yaw_rc_rate = 100
+set yaw_srate = 59
+set yaw_expo = 1
 
 rateprofile 0

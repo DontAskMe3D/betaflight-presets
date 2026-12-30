@@ -38,7 +38,7 @@
 #$ OPTION_GROUP END
 
 #$ OPTION_GROUP BEGIN: Rates-Extras
-    #$ OPTION BEGIN (UNCHECKED): Rates ruhig in Rate-Profil 3
+    #$ OPTION BEGIN (UNCHECKED): Cinema-Rates (Vanover) in Rate-Profil 3
         #$ INCLUDE: presets/bausteine/rates_ruhig.txt
     #$ OPTION END
 #$ OPTION_GROUP END

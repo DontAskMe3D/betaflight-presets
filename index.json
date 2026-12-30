@@ -163,6 +163,7 @@
       "baukasten",
       "blackbox",
       "chirp",
+      "cinema",
       "cinematic",
       "crashflip",
       "dji",
@@ -204,7 +205,6 @@
       "rpm",
       "rth",
       "rueckkehr",
-      "ruhig",
       "runden",
       "setup",
       "standard",
@@ -212,6 +212,7 @@
       "throttle",
       "tune",
       "turtle",
+      "vanover",
       "vbat sag",
       "vtx",
       "vtxtable",
@@ -221,7 +222,7 @@
   "presets": [
     {
       "fullPath": "presets/baukasten_2026_12.txt",
-      "hash": "af20a0d8e4351a4069c2daa57003a86e1481ac5ae78ff38866d76cc406e011bf",
+      "hash": "809e6187e8d4ec961741cc11da793a5a3d9c2714e6c1106bfd76c84bb01c64e9",
       "title": "Grins - Baukasten 2026.12 (auch 2025.12)",
       "firmware_version": [
         "2025.12",
@@ -858,7 +859,7 @@
     },
     {
       "fullPath": "presets/bausteine/rates_drei_profile.txt",
-      "hash": "f64588ffdb16502abfcf53529476671424f6b5b8ec5a00eeec58c73dcefce459",
+      "hash": "083f8cdd09ac8db7da0153f4b3156b8ea93d2e08d911a62062d946a2e8093e42",
       "title": "Grins - Drei Rate-Profile (Racing, Freestyle, Cinematic)",
       "firmware_version": [
         "4.4",
@@ -876,7 +877,8 @@
         "cinematic",
         "film",
         "mck",
-        "minchan"
+        "minchan",
+        "vanover"
       ],
       "author": "Grins",
       "priority": 10000
@@ -904,8 +906,8 @@
     },
     {
       "fullPath": "presets/bausteine/rates_ruhig.txt",
-      "hash": "442b9116a70cf4f537a0aff033025ca915b5028724b1a95e44b77b3a35c7f6f1",
-      "title": "Grins - Rates ruhig (Rate-Profil 3)",
+      "hash": "3f40f96095af8d6f11388aeabf71a1e71060e4791ebb943a5cbb71f7b83b32cb",
+      "title": "Grins - Cinema-Rates (Rate-Profil 3)",
       "firmware_version": [
         "4.4",
         "4.5",
@@ -917,8 +919,10 @@
       "keywords": [
         "grins",
         "rates",
-        "ruhig",
-        "film"
+        "cinema",
+        "cinematic",
+        "film",
+        "vanover"
       ],
       "author": "Grins",
       "priority": 10000
@@ -1062,7 +1066,7 @@
     },
     {
       "fullPath": "presets/rates_auswahl.txt",
-      "hash": "550f0c5a3ebc98f108a2ec797911d53cb26c5aa61e76fc8163183ddda19cf358",
+      "hash": "e6e7357e8bbec4d95a2e6f8136007feb2f6a758db5d430d52ba84a029f1b040f",
       "title": "Grins - Rates-Auswahl (Racing, Freestyle, Cinematic)",
       "firmware_version": [
         "4.4",
@@ -1080,7 +1084,8 @@
         "cinematic",
         "film",
         "mck",
-        "minchan"
+        "minchan",
+        "vanover"
       ],
       "author": "Grins",
       "force_options_review": true,
@@ -1088,7 +1093,7 @@
     },
     {
       "fullPath": "presets/standard_setup.txt",
-      "hash": "a67e572c98195b32518154127a2b6515c2761aad77acf2189df2f4fa5e3adf44",
+      "hash": "3beebe4b0b3aadfa591e90d09c4a1241836397850d21533c8421cdb3d8234298",
       "title": "Grins - Standard-Setup",
       "firmware_version": [
         "4.4",

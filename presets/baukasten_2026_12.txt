@@ -43,7 +43,7 @@
     #$ OPTION BEGIN (UNCHECKED): Gaskurve fuer Race-Drohnen (6S, stark), in Profil 1 bis 3
         #$ INCLUDE: presets/bausteine/gaskurve.txt
     #$ OPTION END
-    #$ OPTION BEGIN (UNCHECKED): Ruhige Rates in Rate-Profil 3
+    #$ OPTION BEGIN (UNCHECKED): Cinema-Rates (Vanover) in Rate-Profil 3
         #$ INCLUDE: presets/bausteine/rates_ruhig.txt
     #$ OPTION END
 #$ OPTION_GROUP END

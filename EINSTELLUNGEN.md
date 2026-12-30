@@ -23,7 +23,7 @@ Im Configurator unter **Presets** nach **Grins - Baukasten 2026.12 (auch 2025.12
 | Rates (nur eine) | Betaflight (nur das aktive Profil) |  |
 | Rates (nur eine) | Mobula8 (Actual) |  |
 | Rates-Extras | Gaskurve für Race-Drohnen (6S, stark), in Profil 1 bis 3 |  |
-| Rates-Extras | Ruhige Rates in Rate-Profil 3 |  |
+| Rates-Extras | Cinema-Rates (Vanover) in Rate-Profil 3 |  |
 | Motoren (vorher prüfen) (nur eine) | DShot300 mit RPM-Filter, 12 Magnete |  |
 | Motoren (vorher prüfen) (nur eine) | DShot600 mit RPM-Filter, 14 Magnete |  |
 | Einzeln | Props out (Drehrichtung vorher prüfen) |  |
@@ -107,7 +107,7 @@ Die drei Profile:
 | --- | --- | --- | --- | --- | --- |
 | 1 RACING | BETAFLIGHT | 112 / 90 / 80 | 70 | 0 | 747 / 600 / 533 |
 | 2 FREESTYL | ACTUAL | 18 / 18 / 18 | 100 | 70 | 1000 |
-| 3 CINEMA | ACTUAL | 2 / 2 / 2 | 50 | 0 | 500 |
+| 3 CINEMA | BETAFLIGHT | 100 / 100 / 100 | 59 | 1 | 488 |
 
 ### Höhe und Position halten
 

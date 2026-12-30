@@ -143,7 +143,7 @@
       "OSD",
       "OTHER",
       "RATES",
-      "VTX"
+      "TUNE"
     ],
     "author": [
       "Grins"
@@ -152,44 +152,29 @@
       "5 inch",
       "5 zoll",
       "6s",
-      "actual",
       "akku",
+      "alte firmware",
       "altitude hold",
-      "auto rearm",
       "autotune",
       "aux",
-      "baro",
-      "basis",
-      "baukasten",
       "blackbox",
       "chirp",
-      "cinema",
       "cinematic",
-      "crashflip",
       "dji",
       "dshot",
       "dynamic idle",
-      "expo",
       "failsafe",
       "film",
-      "flip over after crash",
       "freestyle",
-      "gas",
       "gaskurve",
       "gps",
       "grins",
-      "hd",
       "hdzero",
-      "hoehe",
-      "kompass",
       "lap timer",
       "launch control",
       "layout",
-      "leeren",
-      "leerlauf",
       "mck",
       "minchan",
-      "mobula8",
       "modes",
       "motor",
       "o4",
@@ -201,823 +186,113 @@
       "racing",
       "rates",
       "rescue",
-      "return to home",
       "rpm",
       "rth",
       "rueckkehr",
-      "runden",
+      "schalter",
       "setup",
-      "standard",
-      "start",
       "throttle",
-      "tune",
       "turtle",
       "vanover",
       "vbat sag",
       "vtx",
-      "vtxtable",
       "warnungen"
     ]
   },
   "presets": [
     {
-      "fullPath": "presets/baukasten_2026_12.txt",
-      "hash": "270fd41df4a20e13ffa8c33d8771d92a77ab1f2de4f12e552f414ef7fd5db393",
-      "title": "Grins - Baukasten 2026.12 (auch 2025.12)",
-      "firmware_version": [
-        "2025.12",
-        "2026.12"
-      ],
-      "category": "OTHER",
-      "status": "COMMUNITY",
-      "keywords": [
-        "grins",
-        "position hold",
-        "launch control",
-        "turtle",
-        "lap timer",
-        "baukasten",
-        "standard",
-        "setup",
-        "gps",
-        "chirp",
-        "osd",
-        "racing"
-      ],
-      "author": "Grins",
-      "force_options_review": true,
-      "priority": 0
-    },
-    {
-      "fullPath": "presets/bausteine/akku_ausgleich.txt",
-      "hash": "f09aec5a44a3039444e6f16957f9701d8adc9455cf10ebf8895828df8b4b4bbe",
-      "title": "Grins - Akku-Ausgleich",
-      "firmware_version": [
-        "4.4",
-        "4.5",
-        "2025.12",
-        "2026.12"
-      ],
-      "category": "OTHER",
-      "status": "EXPERIMENTAL",
-      "keywords": [
-        "grins",
-        "akku",
-        "vbat sag"
-      ],
-      "author": "Grins",
-      "priority": 0
-    },
-    {
-      "fullPath": "presets/bausteine/basis.txt",
-      "hash": "60ccc0c9e34e9afdda640c3be9af11887d929fc02d71622e4f90592cd9637380",
-      "title": "Grins - Basis",
-      "firmware_version": [
-        "4.4",
-        "4.5",
-        "2025.12",
-        "2026.12"
-      ],
-      "category": "OTHER",
-      "status": "COMMUNITY",
-      "keywords": [
-        "grins",
-        "basis",
-        "standard"
-      ],
-      "author": "Grins",
-      "priority": 0
-    },
-    {
-      "fullPath": "presets/bausteine/chirp_autotune.txt",
-      "hash": "7a57cc1e1f42fe72a214617940a3995fb0602b945dac00b23a4812aa93b5833d",
-      "title": "Grins - Chirp und Autotune vorbereiten",
-      "firmware_version": [
-        "2026.12"
-      ],
-      "category": "OTHER",
-      "status": "COMMUNITY",
-      "keywords": [
-        "grins",
-        "chirp",
-        "autotune",
-        "blackbox",
-        "tune"
-      ],
-      "author": "Grins",
-      "force_options_review": true,
-      "priority": 0
-    },
-    {
-      "fullPath": "presets/bausteine/chirp_fertig.txt",
-      "hash": "9ede7c75a4c91e16be605d5646cbb426f56c5f0f5861f70d34373377a5ffded9",
-      "title": "Grins - Nach dem Autotune aufraeumen",
-      "firmware_version": [
-        "2026.12"
-      ],
-      "category": "OTHER",
-      "status": "COMMUNITY",
-      "keywords": [
-        "grins",
-        "chirp",
-        "autotune",
-        "blackbox"
-      ],
-      "author": "Grins",
-      "priority": 0
-    },
-    {
-      "fullPath": "presets/bausteine/dynamic_idle.txt",
-      "hash": "075bcb4ddec5f9bd44a80b0355954bee70f18b31eb9a662f50e066594597c0cc",
-      "title": "Grins - Dynamic Idle 3500",
-      "firmware_version": [
-        "4.4",
-        "4.5",
-        "2025.12",
-        "2026.12"
-      ],
-      "category": "OTHER",
-      "status": "EXPERIMENTAL",
-      "keywords": [
-        "grins",
-        "dynamic idle",
-        "leerlauf"
-      ],
-      "author": "Grins",
-      "priority": 0
-    },
-    {
-      "fullPath": "presets/bausteine/gaskurve.txt",
-      "hash": "0c54e80fd424df4a98caf0dcdacb38765c7e35d8c01e4f42c62d20e071fb0d42",
-      "title": "Grins - Gaskurve fuer Race-Drohnen (ab 2025.12)",
-      "firmware_version": [
-        "2025.12",
-        "2026.12"
-      ],
-      "category": "RATES",
-      "status": "COMMUNITY",
-      "keywords": [
-        "grins",
-        "race",
-        "racing",
-        "6s",
-        "gas",
-        "throttle",
-        "expo"
-      ],
-      "author": "Grins",
-      "priority": 10000
-    },
-    {
-      "fullPath": "presets/bausteine/gaskurve_bis_4_5.txt",
-      "hash": "8576404368b5855300a10e712504924f29af023b6ed84dbb7282681a2c7c0420",
-      "title": "Grins - Gaskurve fuer Race-Drohnen (bis 4.5)",
+      "fullPath": "presets/alles_bis_4_5.txt",
+      "hash": "02b72454dff48944215062bb39fa617e48dd8f5f5ecc1b0e1e6754840740785c",
+      "title": "Grins - 2 Alles zum Ankreuzen (bis 4.5)",
       "firmware_version": [
         "4.4",
         "4.5"
       ],
-      "category": "RATES",
-      "status": "COMMUNITY",
-      "keywords": [
-        "grins",
-        "race",
-        "racing",
-        "6s",
-        "gas",
-        "throttle",
-        "expo"
-      ],
-      "author": "Grins",
-      "priority": 10000
-    },
-    {
-      "fullPath": "presets/bausteine/gaskurve_werk.txt",
-      "hash": "9db5c5b6930557e278ba77514aa06aad27623fa08ecf9384756c050cbf4adf4a",
-      "title": "Grins - Gaskurve wie ab Werk (ab 2025.12)",
-      "firmware_version": [
-        "2025.12",
-        "2026.12"
-      ],
-      "category": "RATES",
-      "status": "COMMUNITY",
-      "keywords": [
-        "grins",
-        "gas",
-        "throttle",
-        "expo"
-      ],
-      "author": "Grins",
-      "priority": 10000
-    },
-    {
-      "fullPath": "presets/bausteine/gps.txt",
-      "hash": "b1ddf6d044623818b6301dd245065740b5184ca827b9585d1034bb095ca04e94",
-      "title": "Grins - GPS",
-      "firmware_version": [
-        "4.4",
-        "4.5",
-        "2025.12",
-        "2026.12"
-      ],
       "category": "OTHER",
       "status": "COMMUNITY",
+      "priority": 5400,
       "keywords": [
         "grins",
-        "gps"
-      ],
-      "author": "Grins",
-      "priority": 0
-    },
-    {
-      "fullPath": "presets/bausteine/gps_lap_timer.txt",
-      "hash": "c9c25a0d36b98430171dbfa76077bef836cbbd3f15bbc56805a5b36db11c8d44",
-      "title": "Grins - GPS Lap Timer",
-      "firmware_version": [
-        "4.5",
-        "2025.12",
-        "2026.12"
-      ],
-      "category": "OSD",
-      "status": "EXPERIMENTAL",
-      "keywords": [
-        "grins",
-        "gps",
-        "lap timer",
-        "runden",
-        "racing"
-      ],
-      "author": "Grins",
-      "priority": 0
-    },
-    {
-      "fullPath": "presets/bausteine/gps_rescue.txt",
-      "hash": "0171b3759b554536dd41d7416791c55b7da1a03fcd86e6e7f9c7071bb0cefa45",
-      "title": "Grins - GPS Rescue (Rueckkehr)",
-      "firmware_version": [
-        "4.4",
-        "4.5",
-        "2025.12",
-        "2026.12"
-      ],
-      "category": "OTHER",
-      "status": "COMMUNITY",
-      "keywords": [
-        "grins",
-        "gps",
-        "rescue",
-        "rueckkehr",
-        "return to home",
-        "rth",
-        "failsafe"
-      ],
-      "author": "Grins",
-      "force_options_review": true,
-      "priority": 0
-    },
-    {
-      "fullPath": "presets/bausteine/hoehe_halten.txt",
-      "hash": "433b12124db6f58c8a55d2df4d5972846e18b0a1d51c51796510110644ef709c",
-      "title": "Grins - Hoehe halten (Altitude Hold)",
-      "firmware_version": [
-        "2025.12",
-        "2026.12"
-      ],
-      "category": "MODES",
-      "status": "EXPERIMENTAL",
-      "keywords": [
-        "grins",
-        "altitude hold",
-        "hoehe",
-        "baro"
-      ],
-      "author": "Grins",
-      "priority": 0
-    },
-    {
-      "fullPath": "presets/bausteine/launch_control.txt",
-      "hash": "ca0dbb71328af1089fa786901e3d6a968f19e1491919e9634242f17cb3459b1c",
-      "title": "Grins - Launch Control (Racing)",
-      "firmware_version": [
-        "4.4",
-        "4.5",
-        "2025.12",
-        "2026.12"
-      ],
-      "category": "MODES",
-      "status": "EXPERIMENTAL",
-      "keywords": [
-        "grins",
-        "launch control",
-        "racing",
-        "start"
-      ],
-      "author": "Grins",
-      "priority": 0
-    },
-    {
-      "fullPath": "presets/bausteine/modes_mobula8.txt",
-      "hash": "a6529f6752911dee41c82b1edf769ef1800a789e2e16e4803a88a74be4060353",
-      "title": "Grins - Modes Mobula8",
-      "firmware_version": [
-        "4.4",
-        "4.5",
-        "2025.12",
-        "2026.12"
-      ],
-      "category": "MODES",
-      "status": "COMMUNITY",
-      "keywords": [
-        "grins",
+        "schalter",
         "modes",
-        "aux",
-        "mobula8"
-      ],
-      "author": "Grins",
-      "priority": 0
-    },
-    {
-      "fullPath": "presets/bausteine/modes_standard.txt",
-      "hash": "d0ff24f5ca1f55a6904ed8af7bc795b5d9db3c5f928ae8c7c3ff7d238c7cc87f",
-      "title": "Grins - Modes Standard",
-      "firmware_version": [
-        "4.4",
-        "4.5",
-        "2025.12",
-        "2026.12"
-      ],
-      "category": "MODES",
-      "status": "COMMUNITY",
-      "keywords": [
-        "grins",
-        "modes",
-        "aux"
-      ],
-      "author": "Grins",
-      "priority": 0
-    },
-    {
-      "fullPath": "presets/bausteine/motoren_dshot300.txt",
-      "hash": "10e3dcffe144cb504462f577ed19115169a6109ce08042a67b8c8d11b00fa61a",
-      "title": "Grins - DShot300 mit RPM-Filter",
-      "firmware_version": [
-        "4.4",
-        "4.5",
-        "2025.12",
-        "2026.12"
-      ],
-      "category": "OTHER",
-      "status": "COMMUNITY",
-      "keywords": [
-        "grins",
+        "rates",
+        "osd",
+        "vtx",
+        "hdzero",
         "motor",
         "dshot",
-        "rpm"
+        "gps",
+        "rescue",
+        "launch control",
+        "gaskurve",
+        "alte firmware"
       ],
       "author": "Grins",
-      "priority": 0
+      "force_options_review": true
     },
     {
-      "fullPath": "presets/bausteine/motoren_dshot600.txt",
-      "hash": "ac454e7f74b17742a48e1d460fef2647318cde34edc1bce372677a0a07b77ff9",
-      "title": "Grins - DShot600 mit RPM-Filter",
+      "fullPath": "presets/motoren_und_tuning.txt",
+      "hash": "d9b5a547edc7be918ab957bc6fc146262034a8dcdfb5f631b4ce0f1399c89c6a",
+      "title": "Grins - 5 Motoren und Tuning",
       "firmware_version": [
-        "4.4",
-        "4.5",
         "2025.12",
         "2026.12"
       ],
-      "category": "OTHER",
+      "category": "TUNE",
       "status": "COMMUNITY",
+      "priority": 5100,
       "keywords": [
         "grins",
         "motor",
         "dshot",
         "rpm",
-        "5 zoll"
+        "props out",
+        "dynamic idle",
+        "akku",
+        "vbat sag",
+        "chirp",
+        "autotune",
+        "blackbox"
       ],
       "author": "Grins",
-      "priority": 0
+      "force_options_review": true
     },
     {
-      "fullPath": "presets/bausteine/motoren_props_out.txt",
-      "hash": "e19792ba947d382534b71579511fd4ad980f605de6ff93a8ed09c6e7c5b4a41d",
-      "title": "Grins - Props out",
-      "firmware_version": [
-        "4.4",
-        "4.5",
-        "2025.12",
-        "2026.12"
-      ],
-      "category": "OTHER",
-      "status": "COMMUNITY",
-      "keywords": [
-        "grins",
-        "motor",
-        "props out"
-      ],
-      "author": "Grins",
-      "priority": 0
-    },
-    {
-      "fullPath": "presets/bausteine/osd_gps.txt",
-      "hash": "8b8b09daf4e6f68ef9a293a2b9e8f8333b4168fe0c38719da8564396ac29b4b1",
-      "title": "Grins - OSD GPS-Anzeigen",
-      "firmware_version": [
-        "4.4",
-        "4.5",
-        "2025.12",
-        "2026.12"
-      ],
-      "category": "OSD",
-      "status": "COMMUNITY",
-      "keywords": [
-        "grins",
-        "osd",
-        "gps",
-        "hdzero"
-      ],
-      "author": "Grins",
-      "priority": 0
-    },
-    {
-      "fullPath": "presets/bausteine/osd_hdzero.txt",
-      "hash": "1cc59ac00af1301a5e8d4c5b9e56f97d39798590b2a6112e1da17b0d81ecb1a3",
-      "title": "Grins - HDZero OSD Grundlage",
-      "firmware_version": [
-        "4.4",
-        "4.5",
-        "2025.12",
-        "2026.12"
-      ],
-      "category": "OSD",
-      "status": "COMMUNITY",
-      "keywords": [
-        "grins",
-        "osd",
-        "hdzero",
-        "hd"
-      ],
-      "author": "Grins",
-      "priority": 0
-    },
-    {
-      "fullPath": "presets/bausteine/osd_layout_crazybee.txt",
-      "hash": "5e7221719dd1752d8a5c053ea6d851cc71e37779fe9d434dad5f621d8eee4f65",
-      "title": "Grins - OSD-Layout Crazybee",
-      "firmware_version": [
-        "4.4",
-        "4.5",
-        "2025.12",
-        "2026.12"
-      ],
-      "category": "OSD",
-      "status": "COMMUNITY",
-      "keywords": [
-        "grins",
-        "osd",
-        "layout"
-      ],
-      "author": "Grins",
-      "priority": 0
-    },
-    {
-      "fullPath": "presets/bausteine/osd_layout_mobula8.txt",
-      "hash": "33ed3484b2d69ba48e8bb49670bc290940cdcc622e947e3c689c069c1d056ad1",
-      "title": "Grins - OSD-Layout Mobula8",
-      "firmware_version": [
-        "4.4",
-        "4.5",
-        "2025.12",
-        "2026.12"
-      ],
-      "category": "OSD",
-      "status": "COMMUNITY",
-      "keywords": [
-        "grins",
-        "osd",
-        "layout",
-        "mobula8"
-      ],
-      "author": "Grins",
-      "priority": 0
-    },
-    {
-      "fullPath": "presets/bausteine/osd_layout_neutronrc.txt",
-      "hash": "60ba11a7178bd2f179b63d01d90ba7ba6a5405a6be28eaddfa6639699c205a0e",
-      "title": "Grins - OSD-Layout NeutronRC",
-      "firmware_version": [
-        "4.4",
-        "4.5",
-        "2025.12",
-        "2026.12"
-      ],
-      "category": "OSD",
-      "status": "COMMUNITY",
-      "keywords": [
-        "grins",
-        "osd",
-        "hdzero",
-        "layout"
-      ],
-      "author": "Grins",
-      "priority": 0
-    },
-    {
-      "fullPath": "presets/bausteine/osd_layout_o4.txt",
-      "hash": "6fb4dfbacb6d59732daff64a0e4054c4f3b91fbb243df3e3677277c9295226ac",
-      "title": "Grins - OSD-Layout DJI O4",
+      "fullPath": "presets/osd_und_video.txt",
+      "hash": "6352909af87ae5d49a8eb8c16de3033c710c4d1cd362ab6feeee502b0b0efc9a",
+      "title": "Grins - 4 OSD und Video",
       "firmware_version": [
         "2025.12",
         "2026.12"
       ],
       "category": "OSD",
       "status": "COMMUNITY",
+      "priority": 5200,
       "keywords": [
         "grins",
         "osd",
-        "dji",
-        "o4",
-        "layout"
-      ],
-      "author": "Grins",
-      "priority": 0
-    },
-    {
-      "fullPath": "presets/bausteine/osd_leeren.txt",
-      "hash": "d508cecd18db0639af43c4661be35d8432680414755b7e2eb0db40f5b177894d",
-      "title": "Grins - OSD leeren",
-      "firmware_version": [
-        "4.4",
-        "4.5",
-        "2025.12",
-        "2026.12"
-      ],
-      "category": "OSD",
-      "status": "COMMUNITY",
-      "keywords": [
-        "grins",
-        "osd",
-        "leeren",
-        "layout"
-      ],
-      "author": "Grins",
-      "priority": 0
-    },
-    {
-      "fullPath": "presets/bausteine/osd_rate_profil.txt",
-      "hash": "9dba58fde7447c9ad406898798bd4c17c9d9182b83b4b7e7428095eb36dc4b8c",
-      "title": "Grins - OSD: Name des Rate-Profils",
-      "firmware_version": [
-        "4.4",
-        "4.5",
-        "2025.12",
-        "2026.12"
-      ],
-      "category": "OSD",
-      "status": "EXPERIMENTAL",
-      "keywords": [
-        "grins",
-        "osd",
-        "rates"
-      ],
-      "author": "Grins",
-      "priority": 0
-    },
-    {
-      "fullPath": "presets/bausteine/osd_warnungen.txt",
-      "hash": "9d0eb203efdf056486876488ec0d29dbd2d89213373902e2d8b9424542ea51df",
-      "title": "Grins - OSD-Warnungen (ab 2025.12)",
-      "firmware_version": [
-        "2025.12",
-        "2026.12"
-      ],
-      "category": "OSD",
-      "status": "COMMUNITY",
-      "keywords": [
-        "grins",
-        "osd",
-        "warnungen"
-      ],
-      "author": "Grins",
-      "priority": 0
-    },
-    {
-      "fullPath": "presets/bausteine/osd_warnungen_bis_4_5.txt",
-      "hash": "dd51d21716890188ef68a495baf186d8d837404696e94f7b2ea5f09b0c5fe82f",
-      "title": "Grins - OSD-Warnungen (bis 4.5)",
-      "firmware_version": [
-        "4.4",
-        "4.5"
-      ],
-      "category": "OSD",
-      "status": "COMMUNITY",
-      "keywords": [
-        "grins",
-        "osd",
-        "warnungen"
-      ],
-      "author": "Grins",
-      "priority": 0
-    },
-    {
-      "fullPath": "presets/bausteine/position_halten.txt",
-      "hash": "1f50d80c7ea4685b92301370d8c36b2101237f195081a06ba9146d6c94d21625",
-      "title": "Grins - Position halten (Position Hold)",
-      "firmware_version": [
-        "2025.12",
-        "2026.12"
-      ],
-      "category": "MODES",
-      "status": "EXPERIMENTAL",
-      "keywords": [
-        "grins",
-        "position hold",
-        "gps",
-        "kompass"
-      ],
-      "author": "Grins",
-      "priority": 0
-    },
-    {
-      "fullPath": "presets/bausteine/rates_betaflight.txt",
-      "hash": "9d5e9ce48db0124c5cea7e45332282898a1d12995d64a4879f8c7609076de167",
-      "title": "Grins - Rates Betaflight",
-      "firmware_version": [
-        "4.4",
-        "4.5",
-        "2025.12",
-        "2026.12"
-      ],
-      "category": "RATES",
-      "status": "COMMUNITY",
-      "keywords": [
-        "grins",
-        "rates"
-      ],
-      "author": "Grins",
-      "priority": 10000
-    },
-    {
-      "fullPath": "presets/bausteine/rates_drei_profile.txt",
-      "hash": "083f8cdd09ac8db7da0153f4b3156b8ea93d2e08d911a62062d946a2e8093e42",
-      "title": "Grins - Drei Rate-Profile (Racing, Freestyle, Cinematic)",
-      "firmware_version": [
-        "4.4",
-        "4.5",
-        "2025.12",
-        "2026.12"
-      ],
-      "category": "RATES",
-      "status": "COMMUNITY",
-      "keywords": [
-        "grins",
-        "rates",
-        "racing",
-        "freestyle",
-        "cinematic",
-        "film",
-        "mck",
-        "minchan",
-        "vanover"
-      ],
-      "author": "Grins",
-      "priority": 10000
-    },
-    {
-      "fullPath": "presets/bausteine/rates_mobula8.txt",
-      "hash": "4845a1ceea3a2c6316cd4a5050a8005d20e4c07979739c322e5ab16b51d7ae8c",
-      "title": "Grins - Rates Mobula8 (Actual)",
-      "firmware_version": [
-        "4.4",
-        "4.5",
-        "2025.12",
-        "2026.12"
-      ],
-      "category": "RATES",
-      "status": "COMMUNITY",
-      "keywords": [
-        "grins",
-        "rates",
-        "actual",
-        "mobula8"
-      ],
-      "author": "Grins",
-      "priority": 10000
-    },
-    {
-      "fullPath": "presets/bausteine/rates_ruhig.txt",
-      "hash": "3f40f96095af8d6f11388aeabf71a1e71060e4791ebb943a5cbb71f7b83b32cb",
-      "title": "Grins - Cinema-Rates (Rate-Profil 3)",
-      "firmware_version": [
-        "4.4",
-        "4.5",
-        "2025.12",
-        "2026.12"
-      ],
-      "category": "RATES",
-      "status": "COMMUNITY",
-      "keywords": [
-        "grins",
-        "rates",
-        "cinema",
-        "cinematic",
-        "film",
-        "vanover"
-      ],
-      "author": "Grins",
-      "priority": 10000
-    },
-    {
-      "fullPath": "presets/bausteine/schalter_leeren.txt",
-      "hash": "032c8a88afb3e76b42f07e7c732c24b5c086bd99a382c34c89422007a40bf5c2",
-      "title": "Grins - Schalter vorher leeren",
-      "firmware_version": [
-        "4.4",
-        "4.5",
-        "2025.12",
-        "2026.12"
-      ],
-      "category": "MODES",
-      "status": "EXPERIMENTAL",
-      "keywords": [
-        "grins",
-        "modes",
-        "aux",
-        "leeren"
-      ],
-      "author": "Grins",
-      "priority": 0
-    },
-    {
-      "fullPath": "presets/bausteine/turtle_autostopp.txt",
-      "hash": "efde52a07f4131b2d1e6be74a5ca4fdc5c414f8214304a3b9ab3ec088e9b2f49",
-      "title": "Grins - Turtle mit Autostopp",
-      "firmware_version": [
-        "2025.12",
-        "2026.12"
-      ],
-      "category": "OTHER",
-      "status": "EXPERIMENTAL",
-      "keywords": [
-        "grins",
-        "turtle",
-        "crashflip",
-        "flip over after crash"
-      ],
-      "author": "Grins",
-      "priority": 0
-    },
-    {
-      "fullPath": "presets/bausteine/turtle_weiterfliegen.txt",
-      "hash": "617510c788365720be80732da98d4812d74201f0e77b79cc856b41ecd57c644d",
-      "title": "Grins - Turtle ohne neues Armen",
-      "firmware_version": [
-        "2025.12",
-        "2026.12"
-      ],
-      "category": "OTHER",
-      "status": "EXPERIMENTAL",
-      "keywords": [
-        "grins",
-        "turtle",
-        "crashflip",
-        "auto rearm",
-        "racing"
-      ],
-      "author": "Grins",
-      "priority": 0
-    },
-    {
-      "fullPath": "presets/bausteine/vtx_hdzero.txt",
-      "hash": "5f1bb89232a7b3f4dce5f6d2eabcebba7210a76949bc8f7b6784ce84bb9444c1",
-      "title": "Grins - HDZero VTX-Tabelle",
-      "firmware_version": [
-        "4.4",
-        "4.5",
-        "2025.12",
-        "2026.12"
-      ],
-      "category": "VTX",
-      "status": "COMMUNITY",
-      "keywords": [
-        "grins",
         "vtx",
         "hdzero",
-        "vtxtable"
+        "dji",
+        "o4",
+        "layout",
+        "warnungen",
+        "gps"
       ],
       "author": "Grins",
-      "priority": 1000000
+      "force_options_review": true
     },
     {
       "fullPath": "presets/race_5zoll.txt",
-      "hash": "cb4b2c11c26824e3547cbf9a3264e11183b621adfee986765a60f914f46c5191",
-      "title": "Grins - Race 5 Zoll",
+      "hash": "b348f6d776f2d5fdce54686ee5a65421467c702e3f43930a7a582fe166ae9fd5",
+      "title": "Grins - 1 Race 5 Zoll, alles auf einmal",
       "firmware_version": [
         "2025.12",
         "2026.12"
       ],
       "category": "OTHER",
       "status": "COMMUNITY",
+      "priority": 5500,
       "keywords": [
         "grins",
         "race",
@@ -1033,19 +308,19 @@
         "setup"
       ],
       "author": "Grins",
-      "force_options_review": true,
-      "priority": 0
+      "force_options_review": true
     },
     {
       "fullPath": "presets/race_5zoll_bis_4_5.txt",
-      "hash": "ac5e8ef2593b5fe6c9f0f328d5d9d6464843317a0202608a4ef02304eb9e223a",
-      "title": "Grins - Race 5 Zoll (bis 4.5)",
+      "hash": "bbf3ef6bd81725d936f770dab7b80d49e9ef22917cd1cc7ffa5369402c93a2b8",
+      "title": "Grins - 1 Race 5 Zoll, alles auf einmal (bis 4.5)",
       "firmware_version": [
         "4.4",
         "4.5"
       ],
       "category": "OTHER",
       "status": "COMMUNITY",
+      "priority": 5500,
       "keywords": [
         "grins",
         "race",
@@ -1061,21 +336,19 @@
         "setup"
       ],
       "author": "Grins",
-      "force_options_review": true,
-      "priority": 0
+      "force_options_review": true
     },
     {
-      "fullPath": "presets/rates_auswahl.txt",
-      "hash": "e6e7357e8bbec4d95a2e6f8136007feb2f6a758db5d430d52ba84a029f1b040f",
-      "title": "Grins - Rates-Auswahl (Racing, Freestyle, Cinematic)",
+      "fullPath": "presets/rates_und_gas.txt",
+      "hash": "007421f7b309ad808f7c53294c9a05a642dcd9f4f0d8c9dbda826f8824d07581",
+      "title": "Grins - 2 Rates und Gaskurve",
       "firmware_version": [
-        "4.4",
-        "4.5",
         "2025.12",
         "2026.12"
       ],
       "category": "RATES",
       "status": "COMMUNITY",
+      "priority": 5400,
       "keywords": [
         "grins",
         "rates",
@@ -1085,33 +358,42 @@
         "film",
         "mck",
         "minchan",
-        "vanover"
+        "vanover",
+        "gaskurve",
+        "throttle"
       ],
       "author": "Grins",
-      "force_options_review": true,
-      "priority": 10000
+      "force_options_review": true
     },
     {
-      "fullPath": "presets/standard_setup.txt",
-      "hash": "3beebe4b0b3aadfa591e90d09c4a1241836397850d21533c8421cdb3d8234298",
-      "title": "Grins - Standard-Setup",
+      "fullPath": "presets/schalter_und_gps.txt",
+      "hash": "767298507199a7b8c83f36f12fb10c8541c674fe5fa1a838d17a06b232a1c63f",
+      "title": "Grins - 3 Schalter, GPS und Flugmodi",
       "firmware_version": [
-        "4.4",
-        "4.5",
         "2025.12",
         "2026.12"
       ],
-      "category": "OTHER",
+      "category": "MODES",
       "status": "COMMUNITY",
+      "priority": 5300,
       "keywords": [
         "grins",
-        "standard",
-        "setup",
-        "hdzero"
+        "schalter",
+        "modes",
+        "aux",
+        "gps",
+        "rescue",
+        "rueckkehr",
+        "rth",
+        "failsafe",
+        "position hold",
+        "altitude hold",
+        "launch control",
+        "turtle",
+        "lap timer"
       ],
       "author": "Grins",
-      "force_options_review": true,
-      "priority": 0
+      "force_options_review": true
     }
   ]
 }

@@ -63,6 +63,8 @@ function readPreset(file) {
   const p = { fullPath: file, hash: crypto.createHash("sha256").update(raw).digest("hex") };
   let option = false;
   let group = false;
+  const names = new Set();
+  const baustein = file.startsWith("presets/bausteine/");
   raw.split("\n").forEach((l, i) => {
     const line = l.trim();
     const n = i + 1;
@@ -77,6 +79,11 @@ function readPreset(file) {
     if (low.startsWith("option_group end")) { if (!group) err(n, "Gruppe nicht offen"); group = false; return; }
     if (low.startsWith("option begin")) {
       if (option) err(n, "Option in Option");
+      // Der Configurator liest Haken nur aus der Hauptdatei und unterscheidet sie nur nach Namen.
+      if (baustein) err(n, "Haken gehoeren in die Preset-Datei, nicht in einen Baustein");
+      const optionName = low.replace(/^option begin \((un)?checked\):\s*/, "");
+      if (names.has(optionName)) err(n, `Haken-Name doppelt: ${optionName}`);
+      names.add(optionName);
       if (!/^option begin \((un)?checked\): \S/.test(low)) err(n, "erwartet: OPTION BEGIN (CHECKED): Name");
       option = true;
       return;
@@ -107,7 +114,8 @@ function readPreset(file) {
   return p;
 }
 
-const presets = walk("presets").map(readPreset);
+// Bausteine werden geprueft, stehen aber nicht in der Liste im Configurator.
+const presets = walk("presets").map(readPreset).filter((p) => !p.fullPath.startsWith("presets/bausteine/"));
 if (errors.length) {
   console.error(errors.join("\n"));
   process.exit(1);

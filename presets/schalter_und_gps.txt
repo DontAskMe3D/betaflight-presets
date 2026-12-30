@@ -1,0 +1,85 @@
+#$ TITLE: Grins - 3 Schalter, GPS und Flugmodi
+#$ FIRMWARE_VERSION: 2025.12
+#$ FIRMWARE_VERSION: 2026.12
+#$ CATEGORY: MODES
+#$ STATUS: COMMUNITY
+#$ PRIORITY: 5300
+#$ KEYWORDS: grins, schalter, modes, aux, gps, rescue, rueckkehr, rth, failsafe, position hold, altitude hold, launch control, turtle, lap timer
+#$ AUTHOR: Grins
+#$ DESCRIPTION: Nur was du anhakst, wird geaendert. Es ist nichts vorausgewaehlt.
+#$ DESCRIPTION: Schalter, Rueckkehr (GPS Rescue), Hoehe und Position halten, Launch Control, Turtle und Lap Timer.
+#$ DESCRIPTION: Je Drohne verschieden und nicht enthalten: Ports, Schwebegas (ap_hover_throttle) und Kompass-Ausrichtung.
+#$ WARNING: Vorher Backup machen, danach ohne Propeller alle Schalter und Failsafe pruefen. Wer ohne 8 Satelliten armt, hat keinen Startpunkt: AUX2 dann NICHT nach unten schalten, die Drohne kann sofort abstuerzen. Rueckkehr zuerst ueber freiem Feld kurz per Schalter testen, mit deutlich mehr als 15 m Abstand. Ohne Kompass vorher zuegig geradeaus fliegen. Ein falsch ausgerichteter Kompass kann sie in die falsche Richtung schicken. Am 29.12.2025 (6 Satelliten, kein Kompass) stieg eine Drohne beim Rescue nur, trieb ab und schaltete in 78 m Hoehe die Motoren aus. Hoehe und Position halten: nur mit AUX2 oben armen. Launch Control: Die Motoren laufen, waehrend die Drohne steht, also Abstand halten. Turtle mit Weiterfliegen: Die Propeller koennen nach dem Zurueckschalten sofort loslaufen.
+#$ FORCE_OPTIONS_REVIEW: true
+
+#$ OPTION BEGIN (UNCHECKED): Basis (Name, Telemetrie, Armen in jeder Lage)
+    #$ INCLUDE: presets/bausteine/basis.txt
+#$ OPTION END
+
+#$ OPTION BEGIN (UNCHECKED): Alle alten Schalter vorher loeschen (danach unten eine Belegung waehlen)
+    #$ INCLUDE: presets/bausteine/schalter_leeren.txt
+#$ OPTION END
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Schalter-Belegung
+    #$ OPTION BEGIN (UNCHECKED): Ohne GPS: AUX1 Arm, AUX2 unten Pit, AUX3 Angle/Turtle, AUX4 Beeper
+        #$ INCLUDE: presets/bausteine/modes_standard.txt
+        aux 11 0 0 900 900 0 0
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Mit GPS: wie oben, aber AUX2 unten Rueckkehr und AUX2 Mitte Pit. Schaltet GPS ein
+        #$ INCLUDE: presets/bausteine/modes_standard.txt
+        #$ INCLUDE: presets/bausteine/gps.txt
+        # Pit Mode auf AUX2 Mitte, Rueckkehr auf AUX2 unten
+        aux 4 39 1 1300 1700 0 0
+        aux 11 46 1 900 1300 0 0
+        set gps_rescue_min_sats = 8
+        set gps_rescue_return_alt = 30
+        set gps_rescue_initial_climb = 10
+        set gps_rescue_allow_arming_without_fix = ON
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Mobula8: AUX1 Arm, AUX2 unten Angle, AUX3 oben Turtle
+        #$ INCLUDE: presets/bausteine/modes_mobula8.txt
+        aux 11 0 0 900 900 0 0
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION_GROUP BEGIN: GPS-Extras
+    #$ OPTION BEGIN (UNCHECKED): Armen erst ab 8 Satelliten erlauben
+        set gps_rescue_allow_arming_without_fix = OFF
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Kompass nicht benutzen (empfohlen, solange er nicht geprueft ist)
+        set mag_hardware = NONE
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): GPS Lap Timer (Firmware mit GPS_LAP_TIMER)
+        #$ INCLUDE: presets/bausteine/gps_lap_timer.txt
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Bei Funkverlust
+    #$ OPTION BEGIN (UNCHECKED): Motoren aus (DROP)
+        set failsafe_procedure = DROP
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Mit GPS: automatisch zurueck, erst nach Test per Schalter
+        set failsafe_procedure = GPS-RESCUE
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) AUX2 Mitte (nicht geflogen)
+    #$ OPTION BEGIN (UNCHECKED): Mit GPS: Hoehe halten, erster Test (Schwebegas muss stimmen)
+        #$ INCLUDE: presets/bausteine/hoehe_halten.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Mit GPS: Position und Hoehe halten, erst nach Pruefung
+        #$ INCLUDE: presets/bausteine/position_halten.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Ohne GPS: Launch Control
+        #$ INCLUDE: presets/bausteine/launch_control.txt
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Turtle (nicht geflogen)
+    #$ OPTION BEGIN (UNCHECKED): Autostopp, danach neu armen
+        #$ INCLUDE: presets/bausteine/turtle_autostopp.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Autostopp und direkt weiterfliegen, Motoren bleiben scharf
+        #$ INCLUDE: presets/bausteine/turtle_weiterfliegen.txt
+    #$ OPTION END
+#$ OPTION_GROUP END

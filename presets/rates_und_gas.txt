@@ -1,19 +1,27 @@
-#$ TITLE: Grins - Rates-Auswahl (Racing, Freestyle, Cinematic)
-#$ FIRMWARE_VERSION: 4.4
-#$ FIRMWARE_VERSION: 4.5
+#$ TITLE: Grins - 2 Rates und Gaskurve
 #$ FIRMWARE_VERSION: 2025.12
 #$ FIRMWARE_VERSION: 2026.12
 #$ CATEGORY: RATES
 #$ STATUS: COMMUNITY
-#$ KEYWORDS: grins, rates, racing, freestyle, cinematic, film, mck, minchan, vanover
+#$ PRIORITY: 5400
+#$ KEYWORDS: grins, rates, racing, freestyle, cinematic, film, mck, minchan, vanover, gaskurve, throttle
 #$ AUTHOR: Grins
-#$ DESCRIPTION: Fuer jede Drohne: drei benannte Rate-Profile auf einmal. 1 RACING (MCK), 2 FREESTYL, 3 CINEMA.
-#$ DESCRIPTION: Umschalten im OSD-Menue (nur unscharf) oder mit dem Betaflight-Lua-Skript.
-#$ DESCRIPTION: Die Gaskurve bleibt unveraendert. Dafuer gibt es eigene Presets: Grins - Gaskurve.
-#$ WARNING: Ueberschreibt die Rate-Profile 1 bis 3. Vorher Backup machen. Freestyle und Cinema sind noch nicht geflogen.
+#$ DESCRIPTION: Nur was du anhakst, wird geaendert. Es ist nichts vorausgewaehlt.
+#$ DESCRIPTION: Drei Rate-Profile fuer jede Drohne und die passende Gaskurve. Umschalten im OSD-Menue (nur unscharf) oder mit dem Betaflight-Lua-Skript.
+#$ WARNING: Vorher Backup machen. Ueberschreibt die angehakten Rate-Profile. Freestyle und Cinema sind noch nicht geflogen. Race-Gaskurve nur fuer starke Drohnen.
 #$ FORCE_OPTIONS_REVIEW: true
 
-#$ INCLUDE: presets/bausteine/rates_drei_profile.txt
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Rate-Profile
+    #$ OPTION BEGIN (UNCHECKED): Alle drei Profile: 1 RACING (MCK), 2 FREESTYL, 3 CINEMA
+        #$ INCLUDE: presets/bausteine/rates_drei_profile.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Nur aktives Profil: Betaflight-Rates (Crazybee, JHEF405)
+        #$ INCLUDE: presets/bausteine/rates_betaflight.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Nur aktives Profil: Mobula8, ruhig
+        #$ INCLUDE: presets/bausteine/rates_mobula8.txt
+    #$ OPTION END
+#$ OPTION_GROUP END
 
 #$ OPTION_GROUP BEGIN: (EXCLUSIVE) Andere Freestyle-Rates in Profil 2
     #$ OPTION BEGIN (UNCHECKED): Fruehere eigene Rates (Mitte 220, max. 880/880/667)
@@ -61,7 +69,7 @@
         set yaw_expo = 70
         rateprofile 0
     #$ OPTION END
-    #$ OPTION BEGIN (UNCHECKED): Mobula8 (Mitte 190, max. 490)
+    #$ OPTION BEGIN (UNCHECKED): Mobula8-Rates (Mitte 190, max. 490)
         rateprofile 2
         set rates_type = ACTUAL
         set roll_rc_rate = 19
@@ -74,5 +82,14 @@
         set yaw_srate = 49
         set yaw_expo = 39
         rateprofile 0
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Gaskurve, in Profil 1 bis 3
+    #$ OPTION BEGIN (UNCHECKED): Race: Schweben bei 25 % Gas (starke 5-Zoll-Racer)
+        #$ INCLUDE: presets/bausteine/gaskurve.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Wie ab Werk (gerade)
+        #$ INCLUDE: presets/bausteine/gaskurve_werk.txt
     #$ OPTION END
 #$ OPTION_GROUP END

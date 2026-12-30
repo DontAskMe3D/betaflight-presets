@@ -1,8 +1,9 @@
-#$ TITLE: Grins - Race 5 Zoll
+#$ TITLE: Grins - 1 Race 5 Zoll, alles auf einmal
 #$ FIRMWARE_VERSION: 2025.12
 #$ FIRMWARE_VERSION: 2026.12
 #$ CATEGORY: OTHER
 #$ STATUS: COMMUNITY
+#$ PRIORITY: 5500
 #$ KEYWORDS: grins, race, racing, racer, 5 zoll, 5 inch, 6s, hdzero, gaskurve, throttle, mck, setup
 #$ AUTHOR: Grins
 #$ DESCRIPTION: Alles fuer die 5-Zoll-Racer mit HDZero auf einmal: Schalter, drei Rate-Profile (RACING = MCK), Race-Gaskurve, OSD und VTX-Tabelle.

@@ -1,72 +1,100 @@
 # Einstellungen und Presets
 
 Nachschlagewerk zu den Presets in diesem Repo. Geprüft am Quellcode von Betaflight 2025.12.1 und 2026.12.1.
-Stand: 29.12.2026. Einrichtung und Testliste stehen im [README](README.md).
+Stand: 30.12.2026. Einrichtung und Testliste stehen im [README](README.md).
 
-1. [Preset-Auswahl im Baukasten](#1-preset-auswahl-im-baukasten)
-2. [Weitere Presets](#2-weitere-presets)
+1. [Auswahl in den Presets](#1-auswahl-in-den-presets)
+2. [Alte Firmware](#2-alte-firmware)
 3. [Schalter](#3-schalter)
 4. [Einstellungen und ihr Zweck](#4-einstellungen-und-ihr-zweck)
 5. [Für Lua-Skripte auf dem Sender](#5-für-lua-skripte-auf-dem-sender)
 
-## 1. Preset-Auswahl im Baukasten
+## 1. Auswahl in den Presets
 
-Im Configurator unter **Presets** nach **Grins - Baukasten 2026.12 (auch 2025.12)** suchen.
+Im Configurator unter **Presets** nach **Grins** suchen. ✔ heißt vorausgewählt, alles andere ändert ohne Haken nichts.
 
-| Gruppe | Auswahl | Vorausgewählt |
-| --- | --- | --- |
-| Einzeln | Basis | ja |
-| Einzeln | Alle Schalter vorher leeren (danach Schalter unten wählen) |  |
-| Schalter (nur eine) | Standard (AUX1 Arm, AUX3 Flugmodus, AUX4 Beeper) | ja |
-| Schalter (nur eine) | Mobula8 |  |
-| Rates (nur eine) | Alle drei Profile: RACING (MCK), FREESTYL, CINEMA | ja |
-| Rates (nur eine) | Betaflight (nur das aktive Profil) |  |
-| Rates (nur eine) | Mobula8 (Actual) |  |
-| Rates-Extras | Gaskurve für Race-Drohnen (6S, stark), in Profil 1 bis 3 |  |
-| Rates-Extras | Cinema-Rates (Vanover) in Rate-Profil 3 |  |
-| Motoren (vorher prüfen) (nur eine) | DShot300 mit RPM-Filter, 12 Magnete |  |
-| Motoren (vorher prüfen) (nur eine) | DShot600 mit RPM-Filter, 14 Magnete |  |
-| Einzeln | Props out (Drehrichtung vorher prüfen) |  |
-| HDZero | OSD auf HDZero | ja |
-| HDZero | VTX-Tabelle | ja |
-| Einzeln | OSD vorher leeren (kein Durcheinander) | ja |
-| OSD-Layout (nur eine) | Stick-Anzeige (Crazybee, Flywoo) | ja |
-| OSD-Layout (nur eine) | Racing (NeutronRC) |  |
-| OSD-Layout (nur eine) | DJI O4 (NeutronRC Mini) |  |
-| OSD-Layout (nur eine) | Mobula8 |  |
-| Einzeln | OSD-Warnungen | ja |
-| GPS | GPS einschalten |  |
-| GPS | Rückkehr auf AUX2 unten, Pit Mode Mitte. Armen geht auch ohne 8 Satelliten, dann AUX2 **nicht** nach unten |  |
-| GPS | Kompass nicht benutzen |  |
-| GPS | Bei Funkverlust automatisch zurück (erst nach Test) |  |
-| AUX2 Mitte (nicht geflogen) (nur eine) | Mit GPS: nur Höhe halten, erster Test |  |
-| AUX2 Mitte (nicht geflogen) (nur eine) | Mit GPS: Position und Höhe halten, erst nach Prüfung |  |
-| AUX2 Mitte (nicht geflogen) (nur eine) | Ohne GPS: Launch Control, Pit Mode bleibt unten |  |
-| Turtle (nicht geflogen) (nur eine) | Autostopp, danach neu armen |  |
-| Turtle (nicht geflogen) (nur eine) | Autostopp und direkt weiterfliegen, Motoren bleiben scharf |  |
-| Extras | Dynamic Idle 3500 (5 Zoll, braucht bidirektionales DShot) |  |
-| Extras | Akku-Ausgleich |  |
-| Extras | OSD: Name des Rate-Profils |  |
-| Extras | GPS Lap Timer (Firmware mit GPS_LAP_TIMER) |  |
-| OSD für GPS | Rückkehr: Satelliten, Entfernung, Höhe, Pfeil zum Start |  |
-| OSD für GPS | Tempo |  |
-| OSD für GPS | Flugmodus (zeigt RESC bei der Rückkehr) |  |
-| OSD für GPS | Koordinaten (zum Wiederfinden) |  |
-| Chirp für Autotune, AUX4 oben (Firmware mit Option Chirp) (nur eine) | PID-Loop 3,2 kHz (BMI270) |  |
-| Chirp für Autotune, AUX4 oben (Firmware mit Option Chirp) (nur eine) | PID-Loop 4 kHz |  |
-| Chirp für Autotune, AUX4 oben (Firmware mit Option Chirp) (nur eine) | PID-Loop 8 kHz |  |
+### 1 Race 5 Zoll
 
-## 2. Weitere Presets
+| Gruppe | Auswahl |
+| --- | --- |
+| Einzeln | Basis ✔ |
+| Einzeln | Schalter: alte leeren, dann Standard (AUX1 Arm, AUX2 unten Pit, AUX3 Flugmodus, AUX4 Beeper) ✔ |
+| Einzeln | Drei Rate-Profile: RACING (MCK), FREESTYL, CINEMA ✔ |
+| Einzeln | Race-Gaskurve 25/65, in Profil 1 bis 3 ✔ |
+| Einzeln | OSD auf HDZero und VTX-Tabelle ✔ |
+| Einzeln | OSD-Layout Racing mit Warnungen ✔ |
+| Extras (nicht geflogen) | Launch Control auf AUX2 Mitte |
+| Extras (nicht geflogen) | Turtle mit Autostopp |
+| Extras (nicht geflogen) | Dynamic Idle 3500 (braucht bidirektionales DShot) |
 
-| Preset | Für | Zweck |
-| --- | --- | --- |
-| Grins - Rates-Auswahl | ab 4.4 | Drei Rate-Profile, mit anderen Freestyle- und Cinematic-Rates zur Wahl |
-| Grins - Race 5 Zoll | getrennt bis 4.5 und ab 2025.12 | Alles für 5-Zoll-Racer mit HDZero auf einmal, mit Race-Gaskurve |
-| Grins - Standard-Setup | ab 4.4 | Einfaches Grundsetup, vor allem für 4.4 und 4.5 |
-| Grins - Gaskurve | getrennt bis 4.5 und ab 2025.12 | Schwebepunkt bei etwa 25 % Gas, in Profil 1 bis 3 |
-| Grins - Chirp und Autotune | 2026.12 | Messflug zum Tunen vorbereiten und danach zurückstellen |
+### 2 Rates und Gaskurve
 
-Jeder Baustein aus dem Baukasten lässt sich auch einzeln laden.
+| Gruppe | Auswahl |
+| --- | --- |
+| Rate-Profile – **nur eine** | Alle drei Profile: 1 RACING (MCK), 2 FREESTYL, 3 CINEMA |
+| Rate-Profile – **nur eine** | Nur aktives Profil: Betaflight-Rates (Crazybee, JHEF405) |
+| Rate-Profile – **nur eine** | Nur aktives Profil: Mobula8, ruhig |
+| Andere Freestyle-Rates in Profil 2 – **nur eine** | Fruehere eigene Rates (Mitte 220, max. 880/880/667) |
+| Andere Cinematic-Rates in Profil 3 – **nur eine** | Fruehere ruhige Rates (Mitte 20, max. 500), sehr sanft |
+| Andere Cinematic-Rates in Profil 3 – **nur eine** | Nach Oscar Liang (Mitte 70, max. 670), weniger traege |
+| Andere Cinematic-Rates in Profil 3 – **nur eine** | Mobula8-Rates (Mitte 190, max. 490) |
+| Gaskurve, in Profil 1 bis 3 – **nur eine** | Race: Schweben bei 25 % Gas (starke 5-Zoll-Racer) |
+| Gaskurve, in Profil 1 bis 3 – **nur eine** | Wie ab Werk (gerade) |
+
+### 3 Schalter, GPS und Flugmodi
+
+| Gruppe | Auswahl |
+| --- | --- |
+| Einzeln | Basis (Name, Telemetrie, Armen in jeder Lage) |
+| Einzeln | Alle alten Schalter vorher loeschen (danach unten eine Belegung waehlen) |
+| Schalter-Belegung – **nur eine** | Ohne GPS: AUX1 Arm, AUX2 unten Pit, AUX3 Angle/Turtle, AUX4 Beeper |
+| Schalter-Belegung – **nur eine** | Mit GPS: wie oben, aber AUX2 unten Rueckkehr und AUX2 Mitte Pit. Schaltet GPS ein |
+| Schalter-Belegung – **nur eine** | Mobula8: AUX1 Arm, AUX2 unten Angle, AUX3 oben Turtle |
+| GPS-Extras | Armen erst ab 8 Satelliten erlauben |
+| GPS-Extras | Kompass nicht benutzen (empfohlen, solange er nicht geprueft ist) |
+| GPS-Extras | GPS Lap Timer (Firmware mit GPS_LAP_TIMER) |
+| Bei Funkverlust – **nur eine** | Motoren aus (DROP) |
+| Bei Funkverlust – **nur eine** | Mit GPS: automatisch zurueck, erst nach Test per Schalter |
+| AUX2 Mitte (nicht geflogen) – **nur eine** | Mit GPS: Hoehe halten, erster Test (Schwebegas muss stimmen) |
+| AUX2 Mitte (nicht geflogen) – **nur eine** | Mit GPS: Position und Hoehe halten, erst nach Pruefung |
+| AUX2 Mitte (nicht geflogen) – **nur eine** | Ohne GPS: Launch Control |
+| Turtle (nicht geflogen) – **nur eine** | Autostopp, danach neu armen |
+| Turtle (nicht geflogen) – **nur eine** | Autostopp und direkt weiterfliegen, Motoren bleiben scharf |
+
+### 4 OSD und Video
+
+| Gruppe | Auswahl |
+| --- | --- |
+| HDZero | OSD auf HDZero umstellen |
+| HDZero | VTX-Tabelle, Start auf R3 mit 25 mW |
+| OSD-Layout (loescht vorher das alte) – **nur eine** | Stick-Anzeige (Crazybee, Flywoo) |
+| OSD-Layout (loescht vorher das alte) – **nur eine** | Racing (NeutronRC) |
+| OSD-Layout (loescht vorher das alte) – **nur eine** | DJI O4 (NeutronRC Mini) |
+| OSD-Layout (loescht vorher das alte) – **nur eine** | Mobula8-Layout |
+| Zusatz-Anzeigen | Warnungen |
+| Zusatz-Anzeigen | Name des Rate-Profils |
+| GPS-Anzeigen | Rueckkehr: Satelliten, Entfernung, Hoehe, Pfeil zum Start |
+| GPS-Anzeigen | Tempo |
+| GPS-Anzeigen | Flugmodus (zeigt RESC bei der Rueckkehr) |
+| GPS-Anzeigen | Koordinaten (zum Wiederfinden, verraten den Flugort) |
+
+### 5 Motoren und Tuning
+
+| Gruppe | Auswahl |
+| --- | --- |
+| Motoren (vorher pruefen) – **nur eine** | DShot300 mit RPM-Filter, 12 Magnete (klein) |
+| Motoren (vorher pruefen) – **nur eine** | DShot600 mit RPM-Filter, 14 Magnete (5 Zoll) |
+| Einzeln | Props out (nur wenn die Motoren wirklich so drehen) |
+| Flugverhalten, im aktiven PID-Profil | Dynamic Idle 3500 (5 Zoll, braucht DShot mit RPM-Filter) |
+| Flugverhalten, im aktiven PID-Profil | Akku-Ausgleich |
+| Chirp und Autotune, AUX4 oben (nur 2026.12) – **nur eine** | Vorbereiten: PID-Loop 3,2 kHz (BMI270) |
+| Chirp und Autotune, AUX4 oben (nur 2026.12) – **nur eine** | Vorbereiten: PID-Loop 4 kHz |
+| Chirp und Autotune, AUX4 oben (nur 2026.12) – **nur eine** | Vorbereiten: PID-Loop 8 kHz |
+| Chirp und Autotune, AUX4 oben (nur 2026.12) – **nur eine** | Fertig: nach dem Autotune aufraeumen |
+
+## 2. Alte Firmware
+
+Mit Betaflight 4.4 und 4.5 erscheinen stattdessen zwei Presets: **1 Race 5 Zoll (bis 4.5)** und **2 Alles zum Ankreuzen (bis 4.5)**. Das zweite enthält die Haken aus 2 bis 5, soweit die alte Firmware sie kann. Höhe und Position halten, Turtle mit Autostopp, Chirp und das DJI-O4-Layout fehlen dort.
 
 ## 3. Schalter
 
@@ -78,7 +106,7 @@ Jeder Baustein aus dem Baukasten lässt sich auch einzeln laden.
 | AUX3 | Acro | Angle | Turtle |
 | AUX4 | Beeper, beim Tunen auch Chirp | | Aus |
 
-Das ist die Belegung aus dem Baukasten mit allen passenden Optionen. Die Mobula8 und ältere Backups weichen ab.
+Das ist die Belegung aus Preset 3 mit allen passenden Haken. Die Mobula8 und ältere Backups weichen ab.
 Die Rate-Profile haben absichtlich keinen Schalter.
 
 ## 4. Einstellungen und ihr Zweck

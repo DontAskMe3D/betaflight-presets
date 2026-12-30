@@ -1,0 +1,225 @@
+#$ TITLE: Grins - 2 Alles zum Ankreuzen (bis 4.5)
+#$ FIRMWARE_VERSION: 4.4
+#$ FIRMWARE_VERSION: 4.5
+#$ CATEGORY: OTHER
+#$ STATUS: COMMUNITY
+#$ PRIORITY: 5400
+#$ KEYWORDS: grins, schalter, modes, rates, osd, vtx, hdzero, motor, dshot, gps, rescue, launch control, gaskurve, alte firmware
+#$ AUTHOR: Grins
+#$ DESCRIPTION: Nur was du anhakst, wird geaendert. Es ist nichts vorausgewaehlt.
+#$ DESCRIPTION: Fuer Drohnen mit Betaflight 4.4 und 4.5: Rates, Schalter, GPS, OSD, Video und Motoren in einem Preset.
+#$ WARNING: Vorher Backup machen, danach ohne Propeller alle Schalter und Failsafe pruefen. Wer ohne 8 Satelliten armt, hat keinen Startpunkt: AUX2 dann NICHT nach unten schalten, die Drohne kann sofort abstuerzen. Rueckkehr zuerst ueber freiem Feld kurz per Schalter testen, mit deutlich mehr als 15 m Abstand. Ohne Kompass vorher zuegig geradeaus fliegen. Ein falsch ausgerichteter Kompass kann sie in die falsche Richtung schicken. Am 29.12.2025 (6 Satelliten, kein Kompass) stieg eine Drohne beim Rescue nur, trieb ab und schaltete in 78 m Hoehe die Motoren aus. Launch Control: Die Motoren laufen, waehrend die Drohne steht, also Abstand halten. Ein neues Layout loescht alle alten Anzeigen: Bei GPS-Drohnen die GPS-Anzeigen gleich mit anhaken. Die VTX-Tabelle ist nur fuer HDZero. Danach ohne Propeller Motoren, Drehrichtung und Drehzahlmeldung pruefen. Mit falscher Drehrichtung dreht die Drohne beim Start unkontrolliert. Ein leerer Akku ist mit Akku-Ausgleich schwerer zu spueren.
+#$ FORCE_OPTIONS_REVIEW: true
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Rate-Profile
+    #$ OPTION BEGIN (UNCHECKED): Alle drei Profile: 1 RACING (MCK), 2 FREESTYL, 3 CINEMA
+        #$ INCLUDE: presets/bausteine/rates_drei_profile.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Nur aktives Profil: Betaflight-Rates (Crazybee, JHEF405)
+        #$ INCLUDE: presets/bausteine/rates_betaflight.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Nur aktives Profil: Mobula8, ruhig
+        #$ INCLUDE: presets/bausteine/rates_mobula8.txt
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Andere Freestyle-Rates in Profil 2
+    #$ OPTION BEGIN (UNCHECKED): Fruehere eigene Rates (Mitte 220, max. 880/880/667)
+        rateprofile 1
+        set rates_type = BETAFLIGHT
+        set roll_rc_rate = 110
+        set roll_srate = 75
+        set roll_expo = 0
+        set pitch_rc_rate = 110
+        set pitch_srate = 75
+        set pitch_expo = 0
+        set yaw_rc_rate = 100
+        set yaw_srate = 70
+        set yaw_expo = 0
+        rateprofile 0
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Andere Cinematic-Rates in Profil 3
+    #$ OPTION BEGIN (UNCHECKED): Fruehere ruhige Rates (Mitte 20, max. 500), sehr sanft
+        rateprofile 2
+        set rates_type = ACTUAL
+        set roll_rc_rate = 2
+        set roll_srate = 50
+        set roll_expo = 0
+        set pitch_rc_rate = 2
+        set pitch_srate = 50
+        set pitch_expo = 0
+        set yaw_rc_rate = 2
+        set yaw_srate = 50
+        set yaw_expo = 0
+        rateprofile 0
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Nach Oscar Liang (Mitte 70, max. 670), weniger traege
+        rateprofile 2
+        set rates_type = ACTUAL
+        set roll_rc_rate = 7
+        set roll_srate = 67
+        set roll_expo = 70
+        set pitch_rc_rate = 7
+        set pitch_srate = 67
+        set pitch_expo = 70
+        set yaw_rc_rate = 7
+        set yaw_srate = 67
+        set yaw_expo = 70
+        rateprofile 0
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Mobula8-Rates (Mitte 190, max. 490)
+        rateprofile 2
+        set rates_type = ACTUAL
+        set roll_rc_rate = 19
+        set roll_srate = 49
+        set roll_expo = 39
+        set pitch_rc_rate = 19
+        set pitch_srate = 49
+        set pitch_expo = 39
+        set yaw_rc_rate = 19
+        set yaw_srate = 49
+        set yaw_expo = 39
+        rateprofile 0
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Gaskurve, in Profil 1 bis 3
+    #$ OPTION BEGIN (UNCHECKED): Race: Schweben bei 25 % Gas (starke 5-Zoll-Racer)
+        #$ INCLUDE: presets/bausteine/gaskurve_bis_4_5.txt
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION BEGIN (UNCHECKED): Basis (Name, Telemetrie, Armen in jeder Lage)
+    #$ INCLUDE: presets/bausteine/basis.txt
+#$ OPTION END
+
+#$ OPTION BEGIN (UNCHECKED): Alle alten Schalter vorher loeschen (danach unten eine Belegung waehlen)
+    #$ INCLUDE: presets/bausteine/schalter_leeren.txt
+#$ OPTION END
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Schalter-Belegung
+    #$ OPTION BEGIN (UNCHECKED): Ohne GPS: AUX1 Arm, AUX2 unten Pit, AUX3 Angle/Turtle, AUX4 Beeper
+        #$ INCLUDE: presets/bausteine/modes_standard.txt
+        aux 11 0 0 900 900 0 0
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Mit GPS: wie oben, aber AUX2 unten Rueckkehr und AUX2 Mitte Pit. Schaltet GPS ein
+        #$ INCLUDE: presets/bausteine/modes_standard.txt
+        #$ INCLUDE: presets/bausteine/gps.txt
+        # Pit Mode auf AUX2 Mitte, Rueckkehr auf AUX2 unten
+        aux 4 39 1 1300 1700 0 0
+        aux 11 46 1 900 1300 0 0
+        set gps_rescue_min_sats = 8
+        set gps_rescue_return_alt = 30
+        set gps_rescue_initial_climb = 10
+        set gps_rescue_allow_arming_without_fix = ON
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Mobula8: AUX1 Arm, AUX2 unten Angle, AUX3 oben Turtle
+        #$ INCLUDE: presets/bausteine/modes_mobula8.txt
+        aux 11 0 0 900 900 0 0
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION_GROUP BEGIN: GPS-Extras
+    #$ OPTION BEGIN (UNCHECKED): Armen erst ab 8 Satelliten erlauben
+        set gps_rescue_allow_arming_without_fix = OFF
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Kompass nicht benutzen (empfohlen, solange er nicht geprueft ist)
+        set mag_hardware = NONE
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): GPS Lap Timer nur 4.5 (Firmware mit GPS_LAP_TIMER)
+        #$ INCLUDE: presets/bausteine/gps_lap_timer.txt
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Bei Funkverlust
+    #$ OPTION BEGIN (UNCHECKED): Motoren aus (DROP)
+        set failsafe_procedure = DROP
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Mit GPS: automatisch zurueck, erst nach Test per Schalter
+        set failsafe_procedure = GPS-RESCUE
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) AUX2 Mitte (nicht geflogen)
+    #$ OPTION BEGIN (UNCHECKED): Ohne GPS: Launch Control
+        #$ INCLUDE: presets/bausteine/launch_control.txt
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION_GROUP BEGIN: HDZero
+    #$ OPTION BEGIN (UNCHECKED): OSD auf HDZero umstellen (50x18)
+        #$ INCLUDE: presets/bausteine/osd_hdzero.txt
+        set osd_canvas_width = 50
+        set osd_canvas_height = 18
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): VTX-Tabelle, Start auf R3 mit 25 mW
+        #$ INCLUDE: presets/bausteine/vtx_hdzero.txt
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) OSD-Layout (loescht vorher das alte)
+    #$ OPTION BEGIN (UNCHECKED): Stick-Anzeige (Crazybee, Flywoo)
+        #$ INCLUDE: presets/bausteine/osd_leeren.txt
+        #$ INCLUDE: presets/bausteine/osd_layout_crazybee.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Racing (NeutronRC)
+        #$ INCLUDE: presets/bausteine/osd_leeren.txt
+        #$ INCLUDE: presets/bausteine/osd_layout_neutronrc.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Mobula8-Layout
+        #$ INCLUDE: presets/bausteine/osd_leeren.txt
+        #$ INCLUDE: presets/bausteine/osd_layout_mobula8.txt
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION_GROUP BEGIN: Zusatz-Anzeigen
+    #$ OPTION BEGIN (UNCHECKED): Warnungen
+        #$ INCLUDE: presets/bausteine/osd_warnungen_bis_4_5.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Name des Rate-Profils
+        #$ INCLUDE: presets/bausteine/osd_rate_profil.txt
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION_GROUP BEGIN: GPS-Anzeigen
+    #$ OPTION BEGIN (UNCHECKED): Rueckkehr: Satelliten, Entfernung, Hoehe, Pfeil zum Start
+        set osd_gps_sats_pos = 2113
+        set osd_home_dist_pos = 2145
+        set osd_altitude_pos = 2177
+        set osd_home_dir_pos = 2136
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Tempo
+        set osd_gps_speed_pos = 2209
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Flugmodus (zeigt RESC bei der Rueckkehr)
+        set osd_flymode_pos = 3140
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Koordinaten (zum Wiederfinden, verraten den Flugort)
+        set osd_gps_lat_pos = 3172
+        set osd_gps_lon_pos = 3204
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Motoren (vorher pruefen)
+    #$ OPTION BEGIN (UNCHECKED): DShot300 mit RPM-Filter, 12 Magnete (klein)
+        #$ INCLUDE: presets/bausteine/motoren_dshot300.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): DShot600 mit RPM-Filter, 14 Magnete (5 Zoll)
+        #$ INCLUDE: presets/bausteine/motoren_dshot600.txt
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION BEGIN (UNCHECKED): Props out (nur wenn die Motoren wirklich so drehen)
+    #$ INCLUDE: presets/bausteine/motoren_props_out.txt
+#$ OPTION END
+
+#$ OPTION_GROUP BEGIN: Flugverhalten, im aktiven PID-Profil
+    #$ OPTION BEGIN (UNCHECKED): Dynamic Idle 3500 (5 Zoll, braucht DShot mit RPM-Filter)
+        #$ INCLUDE: presets/bausteine/dynamic_idle.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Akku-Ausgleich
+        #$ INCLUDE: presets/bausteine/akku_ausgleich.txt
+    #$ OPTION END
+#$ OPTION_GROUP END

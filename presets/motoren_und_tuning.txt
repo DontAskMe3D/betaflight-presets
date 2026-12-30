@@ -1,0 +1,71 @@
+#$ TITLE: Grins - 5 Motoren und Tuning
+#$ FIRMWARE_VERSION: 2025.12
+#$ FIRMWARE_VERSION: 2026.12
+#$ CATEGORY: TUNE
+#$ STATUS: COMMUNITY
+#$ PRIORITY: 5100
+#$ KEYWORDS: grins, motor, dshot, rpm, props out, dynamic idle, akku, vbat sag, chirp, autotune, blackbox
+#$ AUTHOR: Grins
+#$ DESCRIPTION: Nur was du anhakst, wird geaendert. Es ist nichts vorausgewaehlt.
+#$ DESCRIPTION: Motorprotokoll, Drehrichtung, Dynamic Idle, Akku-Ausgleich und Vorbereitung fuer Chirp und Autotune. PIDs und Filter bleiben unveraendert.
+#$ DESCRIPTION: Chirp: Blackbox vorher leeren, alle drei Achsen in einem Flug ohne Disarm in Acro fliegen. AUX4 aus schaltet zur naechsten Achse.
+#$ WARNING: Vorher Backup machen. Danach ohne Propeller Motoren, Drehrichtung und Drehzahlmeldung pruefen. Mit falscher Drehrichtung dreht die Drohne beim Start unkontrolliert. Ein leerer Akku ist mit Akku-Ausgleich schwerer zu spueren. Chirp nur mit Firmware 2026.12 und der Option Chirp. Liegt auf AUX4 schon etwas anderes, wird es gleichzeitig ausgeloest.
+#$ FORCE_OPTIONS_REVIEW: true
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Motoren (vorher pruefen)
+    #$ OPTION BEGIN (UNCHECKED): DShot300 mit RPM-Filter, 12 Magnete (klein)
+        #$ INCLUDE: presets/bausteine/motoren_dshot300.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): DShot600 mit RPM-Filter, 14 Magnete (5 Zoll)
+        #$ INCLUDE: presets/bausteine/motoren_dshot600.txt
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION BEGIN (UNCHECKED): Props out (nur wenn die Motoren wirklich so drehen)
+    #$ INCLUDE: presets/bausteine/motoren_props_out.txt
+#$ OPTION END
+
+#$ OPTION_GROUP BEGIN: Flugverhalten, im aktiven PID-Profil
+    #$ OPTION BEGIN (UNCHECKED): Dynamic Idle 3500 (5 Zoll, braucht DShot mit RPM-Filter)
+        #$ INCLUDE: presets/bausteine/dynamic_idle.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Akku-Ausgleich
+        #$ INCLUDE: presets/bausteine/akku_ausgleich.txt
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Chirp und Autotune, AUX4 oben (nur 2026.12)
+    #$ OPTION BEGIN (UNCHECKED): Vorbereiten: PID-Loop 3,2 kHz (BMI270)
+        set debug_mode = CHIRP
+        set blackbox_mode = NORMAL
+        set blackbox_high_resolution = OFF
+        set blackbox_disable_setpoint = OFF
+        set blackbox_disable_gyro = OFF
+        set blackbox_disable_debug = OFF
+        set blackbox_sample_rate = 1/2
+        aux 10 55 3 1700 2100 0 0
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Vorbereiten: PID-Loop 4 kHz
+        set debug_mode = CHIRP
+        set blackbox_mode = NORMAL
+        set blackbox_high_resolution = OFF
+        set blackbox_disable_setpoint = OFF
+        set blackbox_disable_gyro = OFF
+        set blackbox_disable_debug = OFF
+        set blackbox_sample_rate = 1/2
+        aux 10 55 3 1700 2100 0 0
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Vorbereiten: PID-Loop 8 kHz
+        set debug_mode = CHIRP
+        set blackbox_mode = NORMAL
+        set blackbox_high_resolution = OFF
+        set blackbox_disable_setpoint = OFF
+        set blackbox_disable_gyro = OFF
+        set blackbox_disable_debug = OFF
+        set blackbox_sample_rate = 1/4
+        aux 10 55 3 1700 2100 0 0
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Fertig: nach dem Autotune aufraeumen
+        #$ INCLUDE: presets/bausteine/chirp_fertig.txt
+    #$ OPTION END
+#$ OPTION_GROUP END

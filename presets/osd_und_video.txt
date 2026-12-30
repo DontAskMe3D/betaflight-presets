@@ -1,0 +1,68 @@
+#$ TITLE: Grins - 4 OSD und Video
+#$ FIRMWARE_VERSION: 2025.12
+#$ FIRMWARE_VERSION: 2026.12
+#$ CATEGORY: OSD
+#$ STATUS: COMMUNITY
+#$ PRIORITY: 5200
+#$ KEYWORDS: grins, osd, vtx, hdzero, dji, o4, layout, warnungen, gps
+#$ AUTHOR: Grins
+#$ DESCRIPTION: Nur was du anhakst, wird geaendert. Es ist nichts vorausgewaehlt.
+#$ DESCRIPTION: Anzeigen in der Brille und HDZero-Videosender. Den MSP-Port im Ports-Tab von Hand setzen.
+#$ WARNING: Vorher Backup machen. Ein neues Layout loescht alle alten Anzeigen: Bei GPS-Drohnen die GPS-Anzeigen gleich mit anhaken. Die VTX-Tabelle ist nur fuer HDZero.
+#$ FORCE_OPTIONS_REVIEW: true
+
+#$ OPTION_GROUP BEGIN: HDZero
+    #$ OPTION BEGIN (UNCHECKED): OSD auf HDZero umstellen
+        #$ INCLUDE: presets/bausteine/osd_hdzero.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): VTX-Tabelle, Start auf R3 mit 25 mW
+        #$ INCLUDE: presets/bausteine/vtx_hdzero.txt
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION_GROUP BEGIN: (EXCLUSIVE) OSD-Layout (loescht vorher das alte)
+    #$ OPTION BEGIN (UNCHECKED): Stick-Anzeige (Crazybee, Flywoo)
+        #$ INCLUDE: presets/bausteine/osd_leeren.txt
+        #$ INCLUDE: presets/bausteine/osd_layout_crazybee.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Racing (NeutronRC)
+        #$ INCLUDE: presets/bausteine/osd_leeren.txt
+        #$ INCLUDE: presets/bausteine/osd_layout_neutronrc.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): DJI O4 (NeutronRC Mini)
+        #$ INCLUDE: presets/bausteine/osd_leeren.txt
+        #$ INCLUDE: presets/bausteine/osd_layout_o4.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Mobula8-Layout
+        #$ INCLUDE: presets/bausteine/osd_leeren.txt
+        #$ INCLUDE: presets/bausteine/osd_layout_mobula8.txt
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION_GROUP BEGIN: Zusatz-Anzeigen
+    #$ OPTION BEGIN (UNCHECKED): Warnungen
+        #$ INCLUDE: presets/bausteine/osd_warnungen.txt
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Name des Rate-Profils
+        #$ INCLUDE: presets/bausteine/osd_rate_profil.txt
+    #$ OPTION END
+#$ OPTION_GROUP END
+
+#$ OPTION_GROUP BEGIN: GPS-Anzeigen
+    #$ OPTION BEGIN (UNCHECKED): Rueckkehr: Satelliten, Entfernung, Hoehe, Pfeil zum Start
+        set osd_gps_sats_pos = 2113
+        set osd_home_dist_pos = 2145
+        set osd_altitude_pos = 2177
+        set osd_home_dir_pos = 2136
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Tempo
+        set osd_gps_speed_pos = 2209
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Flugmodus (zeigt RESC bei der Rueckkehr)
+        set osd_flymode_pos = 3140
+    #$ OPTION END
+    #$ OPTION BEGIN (UNCHECKED): Koordinaten (zum Wiederfinden, verraten den Flugort)
+        set osd_gps_lat_pos = 3172
+        set osd_gps_lon_pos = 3204
+    #$ OPTION END
+#$ OPTION_GROUP END

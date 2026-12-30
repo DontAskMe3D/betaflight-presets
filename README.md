@@ -7,47 +7,55 @@ Erstellt aus Backups mit Betaflight 4.4, 4.5 und 2025.12. Für 2026.12 am Quellc
 
 **Alle Einstellungen und die Preset-Auswahl zum Nachschlagen: [EINSTELLUNGEN.md](EINSTELLUNGEN.md)**
 
+## Die Presets
+
+Einmalig im Configurator unter **Presets → Preset Sources** eine Quelle anlegen: URL `https://github.com/DontAskMe3D/betaflight-presets`, Branch `main`, dann aktivieren. Klappt nur, solange das Repo öffentlich ist.
+Danach nach **Grins** suchen. Es erscheinen nur wenige Presets, sortiert nach Kategorie:
+
+| Preset | Inhalt | Vorausgewählt |
+| --- | --- | --- |
+| **1 Race 5 Zoll, alles auf einmal** | Komplettes Setup für 5-Zoll-Racer mit HDZero, ohne GPS | Ja, alles Nötige |
+| **2 Rates und Gaskurve** | RACING, FREESTYL, CINEMA, andere Rates, Gaskurve | Nein |
+| **3 Schalter, GPS und Flugmodi** | Schalter, Rückkehr, Höhe und Position halten, Launch Control, Turtle, Lap Timer | Nein |
+| **4 OSD und Video** | HDZero, VTX-Tabelle, OSD-Layouts, Warnungen, GPS-Anzeigen | Nein |
+| **5 Motoren und Tuning** | DShot, Props out, Dynamic Idle, Akku-Ausgleich, Chirp und Autotune | Nein |
+
+**In den Presets 2 bis 5 wird nur geändert, was du anhakst.**
+
+Mit Betaflight 4.4 und 4.5 sind es nur zwei: **1 Race 5 Zoll (bis 4.5)** und **2 Alles zum Ankreuzen (bis 4.5)**.
+
 ## Neue Drohne einrichten
 
-Am einfachsten über den Configurator, siehe unten. Ohne Internet geht es auch über die CLI:
-
 1. Backup machen (`diff all` in der CLI) und in `drohnen/` ablegen.
-2. Gewünschte Dateien aus `presets/bausteine/` öffnen und den Inhalt nacheinander in die CLI kopieren.
-   Bei Modes, Rates und OSD-Layout jeweils nur eine Variante nehmen.
-3. `save` eingeben.
-4. Von Hand einstellen: Ports, Empfänger, Board-Ausrichtung, Akkuwerte, Motoren, Tune.
-5. **Ohne Propeller** Schalter, Failsafe, Motorreihenfolge und Drehrichtung prüfen.
+2. 5-Zoll-Racer mit HDZero ohne GPS: Preset 1 laden, fertig. Alle anderen: Presets 2 bis 5 nacheinander öffnen und anhaken, was die Drohne haben soll.
+3. Von Hand einstellen: Ports, Empfänger, Board-Ausrichtung, Akkuwerte, Motoren, Tune.
+4. **Ohne Propeller** Schalter, Failsafe, Motorreihenfolge und Drehrichtung prüfen.
 
-`presets/standard_setup.txt` nicht in die CLI kopieren. Die Datei verweist nur auf die Bausteine und funktioniert nur als Preset-Quelle.
-
-## Direkt im Configurator laden
-
-Einmalig unter **Presets → Preset Sources** eine Quelle anlegen: URL `https://github.com/DontAskMe3D/betaflight-presets`, Branch `main`, dann aktivieren.
-Danach nach **Grins** suchen. Klappt nur, solange das Repo öffentlich ist.
+Die Preset-Dateien nicht in die CLI kopieren, dort wären alle Varianten gleichzeitig aktiv. Ohne Internet gehen einzelne Dateien aus `presets/bausteine/`.
 
 ## Race-Drohnen: ein Preset für alle
 
-**Grins - Race 5 Zoll** (ab 2025.12) und **Grins - Race 5 Zoll (bis 4.5)** richten jeden 5-Zoll-Racer mit HDZero gleich ein. Alles Nötige ist schon angehakt: Schalter, drei Rate-Profile (RACING = MCK), Race-Gaskurve, OSD und VTX-Tabelle.
+**Grins - 1 Race 5 Zoll** gibt es für 2025.12 und 2026.12 und einmal für Firmware bis 4.5. Beide richten jeden 5-Zoll-Racer mit HDZero gleich ein. Alles Nötige ist schon angehakt: Schalter, drei Rate-Profile (RACING = MCK), Race-Gaskurve, OSD und VTX-Tabelle.
 
 - **Gaskurve:** `thr_mid = 25`, `thr_expo = 65`, ab 2025.12 zusätzlich `thr_hover = 25`. Fehlt der letzte Wert, kommt das Gas schon bei wenig Knüppel viel zu stark.
 - **Bleibt unberührt:** Ports, Empfänger, Ausrichtung, Motoren, Akku, Filter und PID-Tune.
-- **Alte Schalter werden gelöscht**, auch Chirp. Chirp bei Bedarf danach über "Grins - Chirp und Autotune vorbereiten" laden.
+- **Alte Schalter werden gelöscht**, auch Chirp. Chirp bei Bedarf danach in "5 Motoren und Tuning" anhaken.
 - **Nicht für** GPS-Drohnen, Whoops oder schwache Drohnen.
 - **Passt vermutlich zu:** NeutronRC F435 SE und den Archiv-Modellen Foxeer Caesar, Foxeer Caesar V2 und Switchback Pro (alle 5 Zoll mit HDZero). Vorher prüfen, ob die Hardware noch stimmt. Noch auf keiner Drohne geladen.
 - **Für Agenten:** Einen 5-Zoll-Racer mit HDZero immer mit diesem Preset einrichten und danach `get thr_` in allen drei Rate-Profilen zurücklesen.
 
-## Baukasten für 2026.12
+## Drohnen mit GPS
 
-**Grins - Baukasten 2026.12 (auch 2025.12)** enthält alles zum Ankreuzen: Racing- oder Stick-OSD, GPS, Rückkehr (GPS Rescue), GPS-Anzeigen und Chirp.
+In **3 Schalter, GPS und Flugmodi** die Belegung **Mit GPS** wählen, in **4 OSD und Video** die GPS-Anzeigen anhaken.
 
-- **Rückkehr:** liegt auf AUX2 unten, der Pit Mode auf AUX2 Mitte. Nicht in der Mitte stehen lassen, sonst ist das Bild fast weg. Erst per Schalter über freiem Feld testen, dann "Bei Funkverlust automatisch zurück" einschalten.
+- **Rückkehr:** liegt auf AUX2 unten, der Pit Mode auf AUX2 Mitte. Nicht in der Mitte stehen lassen, sonst ist das Bild fast weg. Erst per Schalter über freiem Feld testen, dann bei Funkverlust "automatisch zurück" wählen.
 - **Kompass:** erst benutzen, wenn die Richtung geprüft ist.
-- **OSD:** Die GPS-Anzeigen liegen in den Zeilen 2 bis 5 und passen zu allen drei Layouts.
-- **Nicht im Preset:** Ports, Ausrichtung, Motoren, Akku, Filter und PID-Tune. Die sind bei jeder Drohne anders.
+- **OSD:** Ein neues Layout löscht alle alten Anzeigen, die GPS-Anzeigen deshalb gleich mit anhaken. Sie liegen in den Zeilen 2 bis 5 und passen zu allen Layouts.
+- **Nicht im Preset:** Ports, Ausrichtung, Akku, Schwebegas, Filter und PID-Tune. Die sind bei jeder Drohne anders.
 
 ## Rates: drei Profile auf jeder Drohne
 
-**Grins - Rates-Auswahl** (ab 4.4) schreibt alle drei auf einmal. Im Baukasten und im Standard-Setup sind sie schon angehakt.
+In **2 Rates und Gaskurve** schreibt der Haken "Alle drei Profile" alle auf einmal. Im Race-Preset ist er schon gesetzt.
 
 | Profil | Name | Werte | Stand |
 | --- | --- | --- | --- |
@@ -57,13 +65,13 @@ Danach nach **Grins** suchen. Klappt nur, solange das Repo öffentlich ist.
 
 - **Umschalten im OSD:** unscharf, Gas Mitte, Gier links, Nick vor. Dann unter **PROFILE** den Punkt **RATE PROF** ändern und speichern.
 - **Umschalten am Sender:** Betaflight-Lua-Skript, Seite **Profiles**, Feld **Rate Profile**. Dort stehen nur Nummern, keine Namen. Nur 1 bis 4 benutzen, am besten am Boden.
-- **Gaskurve:** in allen drei Profilen gleich einstellen, sonst verschiebt sich beim Wechsel der Schwebepunkt. Dafür gibt es eigene Presets ("Grins - Gaskurve"). Für Race-Drohnen empfohlen: 25 / 25 / 65 (`thr_mid` / `thr_hover` / `thr_expo`), dieselben Werte wie im offiziellen Preset Karate Race für 6S.
+- **Gaskurve:** in allen drei Profilen gleich einstellen, sonst verschiebt sich beim Wechsel der Schwebepunkt. Die Haken dafür stehen im selben Preset. Für Race-Drohnen empfohlen: 25 / 25 / 65 (`thr_mid` / `thr_hover` / `thr_expo`), dieselben Werte wie im offiziellen Preset Karate Race für 6S.
 - **Achtung bei alten Gaskurven:** Ab 2025.12 gehört `thr_hover` dazu und steht ab Werk auf 50. Mit `thr_mid = 25` allein geben 25 % Knüppel schon 50 % Gas. So steht es noch im alten Backup der NeutronRC F435 SE, die Chirp-Startdatei ist korrigiert. Vor dem Flug `get thr_` prüfen: `thr_hover` sollte dort 25 sein.
-- **Andere Werte:** Frühere eigene Rates, die bisherigen sehr sanften Cinema-Rates (Mitte 20, max. 500), Mobula8 und eine Cinematic-Variante nach Oscar Liang sind in der Rates-Auswahl zum Ankreuzen.
+- **Andere Werte:** Frühere eigene Rates, die bisherigen sehr sanften Cinema-Rates (Mitte 20, max. 500), Mobula8 und eine Cinematic-Variante nach Oscar Liang sind im selben Preset zum Ankreuzen.
 
 ## Zusatzfunktionen zum Ankreuzen
 
-Alle sind im Baukasten und als einzelnes Preset da, **nicht vorausgewählt und noch nicht geflogen**.
+Sie stehen in den Presets 3 und 5, sind **nicht vorausgewählt und noch nicht geflogen**. Bis 4.5 gibt es nur Launch Control, Lap Timer, Dynamic Idle und Akku-Ausgleich.
 
 | Funktion | Was sie macht | Ab | Braucht |
 | --- | --- | --- | --- |
@@ -127,9 +135,9 @@ Stand der Backups vom Dezember 2026. ✔ passt, ✖ passt nicht, ⚠ erst prüfe
 | JHEF405 Pro | ✔ | ✖ | ✖ | ✔ | ✖ erst Update | ✖ | ⚠ prüfen |
 | Mobula8 | ✔ | ✖ | ✖ | ⚠ andere Schalter | ✖ erst Update | ✖ | ✖ Whoop |
 
-- **NeutronRC F435 Mini:** benutzt andere Mode-Plätze. Vor dem Baukasten "Alle Schalter vorher leeren" ankreuzen, sonst mischen sich alte und neue Belegung. AUX2 oben ist dort heute Position halten, das ändert sich dann.
+- **NeutronRC F435 Mini:** benutzt andere Mode-Plätze. In Preset 3 zusätzlich "Alle alten Schalter vorher loeschen" anhaken, sonst mischen sich alte und neue Belegung. AUX2 oben ist dort heute Position halten, das ändert sich dann.
 - **Mini, wichtig:** Im Backup fliegt sie bei Funkverlust automatisch zurück, schon ab 5 Satelliten und ohne Kompass. Bitte vor dem nächsten Flug prüfen.
-- **Mobula8:** hat eine eigene Schalterbelegung, siehe Baustein `modes_mobula8.txt`.
+- **Mobula8:** hat eine eigene Schalterbelegung, im Preset "Alles zum Ankreuzen (bis 4.5)" die Belegung "Mobula8" wählen.
 - **Modelle aus dem Archiv:** Drei Rate-Profile passen ab 4.4 immer. Für den Rest zählen Firmware, GPS und Sensoren aus den Tabellen oben. Vorher ein frisches Backup machen.
 
 ## Noch zu testen
@@ -157,19 +165,18 @@ Im Flug, freies Feld, ein Punkt nach dem anderen:
 
 Ab Betaflight 2026.12, Firmware mit der Option **Chirp** bauen.
 
-1. `chirp_autotune.txt` einspielen. In der CLI aus der Gruppe "PID-Loop" nur **eine** `blackbox_sample_rate`-Zeile übernehmen.
+1. In **5 Motoren und Tuning** unter "Chirp und Autotune" den passenden PID-Loop anhaken.
 2. Blackbox-Speicher leeren.
 3. In Acro fliegen, alles in einem Flug ohne Disarm: AUX4 oben, 20 Sekunden warten, AUX4 aus. Dreimal, für Roll, Pitch und Yaw.
 4. Log im Tab **Autotune** laden und die Werte übernehmen.
-5. `chirp_fertig.txt` einspielen und ein Backup in `drohnen/` ablegen.
+5. Im selben Preset "Fertig: nach dem Autotune aufraeumen" wählen und ein Backup in `drohnen/` ablegen.
 
 ## Aufbau
 
 | Pfad | Inhalt |
 | --- | --- |
-| `presets/standard_setup.txt` | Alles zusammen, zum Ankreuzen (nur als Preset-Quelle) |
-| `presets/rates_auswahl.txt` | Drei Rate-Profile mit Auswahl |
-| `presets/bausteine/` | Einzelne Presets: Basis, Modes, Rates, OSD, VTX, Motoren, GPS, Chirp |
+| `presets/*.txt` | Die Presets, die im Configurator erscheinen |
+| `presets/bausteine/` | Einzelteile, aus denen die Presets bestehen. Erscheinen nicht im Configurator |
 | `drohnen/` | Vollständige Backups je Drohne, inklusive Tune |
 | `index.json` | Liste für den Configurator, wird automatisch erzeugt |
 
@@ -177,6 +184,8 @@ Ab Betaflight 2026.12, Firmware mit der Option **Chirp** bauen.
 
 Datei in `presets/` bearbeiten und pushen, das geht auch direkt auf GitHub. Eine GitHub Action erneuert danach `index.json`.
 Lokal: `node tools/index.mjs`
+
+**Übersichtlich halten:** Neue Funktionen als Haken in ein vorhandenes Preset einbauen, kein neues Preset anlegen. Der Configurator erkennt Haken nur in der Preset-Datei selbst, nicht in Bausteinen, und jeder Haken-Name darf je Datei nur einmal vorkommen. `tools/index.mjs` prüft beides.
 
 ## Backups in `drohnen/`
 

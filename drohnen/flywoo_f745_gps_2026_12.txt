@@ -1,5 +1,5 @@
 # Flywoo F745 AIO mit GPS: nur die drohnenspezifischen Werte fuer Betaflight 2026.12
-# Reihenfolge: 1. diese Datei in die CLI, 2. Preset "Grins - Baukasten 2026.12", 3. Kalibrieren und pruefen
+# Reihenfolge: 1. diese Datei in die CLI, 2. Presets "Grins" 2 bis 4 laden (Belegung "Mit GPS"), 3. Kalibrieren und pruefen
 # Am 23.12.2026 eingespielt und zurueckgelesen, NOCH NICHT GEFLOGEN
 
 # Ports: Empfaenger UART5, GPS UART6, HDZero UART4

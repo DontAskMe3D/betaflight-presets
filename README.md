@@ -102,6 +102,7 @@ GPS-Drohnen lassen sich auch ohne 8 Satelliten armen (`gps_rescue_allow_arming_w
 - **Kein Startpunkt:** Er wird nur beim Armen gesetzt. Kommen die Satelliten erst im Flug dazu, gibt es trotzdem keine Rückkehr. Abhilfe: landen, disarmen, neu armen.
 - **Hinweis im OSD:** In 2026.12 steht nach dem Armen etwa 5 Sekunden "RESCUE N/A".
 - **AUX2 in diesem Flug nicht nach unten.** Der Schalter bleibt aktiv, Betaflight nimmt dann das Gas weg oder schaltet die Motoren ab. Passiert es doch: sofort zurück nach oben.
+- **Flywoo:** Dort steht `gps_rescue_sanity_checks = RESCUE_SANITY_ON`. Mit Barometer sinkt sie dann laut Quellcode langsam, statt zu fallen. Unter etwa 7 m können die Motoren trotzdem ausgehen. Nicht unter 2025.12 übernehmen, dort schaltet diese Einstellung die Motoren ab.
 - **Failsafe:** Mit GPS-RESCUE und ohne Startpunkt gibt es bei Funkverlust auch keine Rückkehr.
 
 ## Welche Drohne kann was?

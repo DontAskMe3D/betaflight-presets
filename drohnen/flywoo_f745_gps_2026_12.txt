@@ -36,6 +36,8 @@ set mag_hardware = NONE
 
 # Armen auch ohne 8 Satelliten. Dann gibt es keinen Startpunkt: AUX2 in diesem Flug nicht nach unten
 set gps_rescue_allow_arming_without_fix = ON
+# Scheitert die Rueckkehr, sinkt sie langsam (braucht Barometer). Nur ab 2026.12, unter 2025.12 gehen dabei die Motoren aus
+set gps_rescue_sanity_checks = RESCUE_SANITY_ON
 # Schwebegas aus Flug-Logs (frueher gps_rescue_throttle_hover)
 set ap_hover_throttle = 1225
 

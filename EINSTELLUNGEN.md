@@ -36,7 +36,7 @@ Im Configurator unter **Presets** nach **Grins - Baukasten 2026.12 (auch 2025.12
 | OSD-Layout (nur eine) | Mobula8 |  |
 | Einzeln | OSD-Warnungen | ja |
 | GPS | GPS einschalten |  |
-| GPS | Rückkehr auf AUX2 unten, Pit Mode Mitte, Armen erst mit Fix |  |
+| GPS | Rückkehr auf AUX2 unten, Pit Mode Mitte. Armen geht auch ohne 8 Satelliten, dann AUX2 **nicht** nach unten |  |
 | GPS | Kompass nicht benutzen |  |
 | GPS | Bei Funkverlust automatisch zurück (erst nach Test) |  |
 | AUX2 Mitte (nicht geflogen) (nur eine) | Mit GPS: nur Höhe halten, erster Test |  |
@@ -128,7 +128,7 @@ Die drei Profile:
 | `gps_rescue_return_alt` | 5 bis 1000 | alles | 30 | Höhe beim Rückflug in Metern |
 | `gps_rescue_initial_climb` | 0 bis 100 | alles | 10 | Erst so viele Meter steigen |
 | `gps_rescue_ground_speed` | bis 3000 | alles | – | Tempo beim Rückflug in cm/s |
-| `gps_rescue_allow_arming_without_fix` | OFF, ON | alles | OFF | Armen ohne GPS-Fix erlauben |
+| `gps_rescue_allow_arming_without_fix` | OFF, ON | alles | ON | Armen ohne 8 Satelliten erlauben. In diesem Flug gibt es dann keine Rückkehr, siehe README |
 | `failsafe_procedure` | DROP, AUTO-LAND, GPS-RESCUE | alles | nur nach Auswahl | Was bei Funkverlust passiert |
 
 ### Racing, Turtle und Runden

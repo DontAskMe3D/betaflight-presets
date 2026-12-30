@@ -95,6 +95,15 @@ Firmware bauen: Für Höhe und Position halten in 2025.12 die Optionen `ALTITUDE
 
 Bei Drohnen **ohne GPS** liegt Launch Control auf AUX2 Mitte und der Pit Mode auf AUX2 unten.
 
+## GPS-Drohnen ohne 8 Satelliten armen
+
+GPS-Drohnen lassen sich auch ohne 8 Satelliten armen (`gps_rescue_allow_arming_without_fix = ON`). Laut Quellcode von 2025.12.1 und 2026.12.1 gilt dann:
+
+- **Kein Startpunkt:** Er wird nur beim Armen gesetzt. Kommen die Satelliten erst im Flug dazu, gibt es trotzdem keine Rückkehr. Abhilfe: landen, disarmen, neu armen.
+- **Hinweis im OSD:** In 2026.12 steht nach dem Armen etwa 5 Sekunden "RESCUE N/A".
+- **AUX2 in diesem Flug nicht nach unten.** Der Schalter bleibt aktiv, Betaflight nimmt dann das Gas weg oder schaltet die Motoren ab. Passiert es doch: sofort zurück nach oben.
+- **Failsafe:** Mit GPS-RESCUE und ohne Startpunkt gibt es bei Funkverlust auch keine Rückkehr.
+
 ## Welche Drohne kann was?
 
 Stand der Backups vom Dezember 2026. ✔ passt, ✖ passt nicht, ⚠ erst prüfen.

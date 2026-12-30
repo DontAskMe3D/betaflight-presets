@@ -97,13 +97,13 @@
     #$ OPTION BEGIN (UNCHECKED): GPS einschalten
         #$ INCLUDE: presets/bausteine/gps.txt
     #$ OPTION END
-    #$ OPTION BEGIN (UNCHECKED): Rueckkehr auf AUX2 unten, Pit Mode Mitte, Armen erst mit Fix
+    #$ OPTION BEGIN (UNCHECKED): Rueckkehr auf AUX2 unten, Pit Mode Mitte. Armen geht auch ohne 8 Satelliten, dann AUX2 NICHT nach unten
         aux 4 39 1 1300 1700 0 0
         aux 11 46 1 900 1300 0 0
         set gps_rescue_min_sats = 8
         set gps_rescue_return_alt = 30
         set gps_rescue_initial_climb = 10
-        set gps_rescue_allow_arming_without_fix = OFF
+        set gps_rescue_allow_arming_without_fix = ON
     #$ OPTION END
     #$ OPTION BEGIN (UNCHECKED): Kompass nicht benutzen
         set mag_hardware = NONE

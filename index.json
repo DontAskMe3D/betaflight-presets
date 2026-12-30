@@ -222,7 +222,7 @@
   "presets": [
     {
       "fullPath": "presets/baukasten_2026_12.txt",
-      "hash": "809e6187e8d4ec961741cc11da793a5a3d9c2714e6c1106bfd76c84bb01c64e9",
+      "hash": "270fd41df4a20e13ffa8c33d8771d92a77ab1f2de4f12e552f414ef7fd5db393",
       "title": "Grins - Baukasten 2026.12 (auch 2025.12)",
       "firmware_version": [
         "2025.12",
@@ -451,7 +451,7 @@
     },
     {
       "fullPath": "presets/bausteine/gps_rescue.txt",
-      "hash": "5d1bd530b27297aa915524795b90cf523f20404551bccee4b85be7a0bde35dc5",
+      "hash": "0171b3759b554536dd41d7416791c55b7da1a03fcd86e6e7f9c7071bb0cefa45",
       "title": "Grins - GPS Rescue (Rueckkehr)",
       "firmware_version": [
         "4.4",

@@ -34,6 +34,8 @@ feature LED_STRIP
 set align_mag = CW180
 set mag_hardware = NONE
 
+# Armen auch ohne 8 Satelliten. Dann gibt es keinen Startpunkt: AUX2 in diesem Flug nicht nach unten
+set gps_rescue_allow_arming_without_fix = ON
 # Schwebegas aus Flug-Logs (frueher gps_rescue_throttle_hover)
 set ap_hover_throttle = 1225
 

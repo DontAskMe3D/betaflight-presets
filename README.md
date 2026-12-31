@@ -120,6 +120,7 @@ Stand der Backups vom Dezember 2026. ✔ passt, ✖ passt nicht, ⚠ erst prüfe
 | Drohne | Firmware | GPS | Kompass | Barometer | Blackbox-Speicher |
 | --- | --- | --- | --- | --- | --- |
 | Flywoo F745 GPS | 2026.12.1 | Ja | Verbaut, aus | Verbaut | 16 MB |
+| HDZero AIO5 65 mm | 2026.12.2, ELRS 4 | Nein | Nein | Nein | Nicht erkannt |
 | NeutronRC F435 SE | 2026.12.1 | Nein | Nein | Aus | Ja, Größe prüfen |
 | NeutronRC F435 Mini | 2025.12.1 | Ja | Nicht eingerichtet | Aus | Ja, Größe prüfen |
 | Crazybee F4 | 4.5.0 | Nein | Nein | Nein | Ja, Größe prüfen |
@@ -129,6 +130,7 @@ Stand der Backups vom Dezember 2026. ✔ passt, ✖ passt nicht, ⚠ erst prüfe
 | Drohne | 3 Rate-Profile | Höhe halten | Position halten | Launch Control | Turtle neu | Lap Timer | Dynamic Idle 3500 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Flywoo F745 GPS | ✔ | ✔ | ⚠ erst Kompass prüfen | ✖ AUX2 belegt | ✔ | ⚠ Build-Option | ⚠ Propellergröße |
+| HDZero AIO5 65 mm | ✔ | ✖ | ✖ | ✔ | ✔ | ✖ | ✖ Whoop, Tune setzt 10000 |
 | NeutronRC F435 SE | ✔ | ✖ | ✖ | ✔ | ✔ | ✖ | ✔ |
 | NeutronRC F435 Mini | ✔ | ⚠ liegt schon auf AUX2 oben | ⚠ liegt schon auf AUX2 oben, ohne Kompass | ✖ AUX2 belegt | ✔ | ⚠ Build-Option | ⚠ prüfen |
 | Crazybee F4 | ✔ | ✖ | ✖ | ✔ | ✖ erst Update | ✖ | ✖ Whoop |
@@ -137,6 +139,7 @@ Stand der Backups vom Dezember 2026. ✔ passt, ✖ passt nicht, ⚠ erst prüfe
 
 - **NeutronRC F435 Mini:** benutzt andere Mode-Plätze. In Preset 3 zusätzlich "Alle alten Schalter vorher loeschen" anhaken, sonst mischen sich alte und neue Belegung. AUX2 oben ist dort heute Position halten, das ändert sich dann.
 - **Mini, wichtig:** Im Backup fliegt sie bei Funkverlust automatisch zurück, schon ab 5 Satelliten und ohne Kompass. Bitte vor dem nächsten Flug prüfen.
+- **HDZero AIO5 mit ELRS 4:** Firmware mit dem Custom Define `ELRSV4` bauen. Ab 2026.12 liegt die Sensor-Lage fest, deshalb ist `align_board_yaw` dort 135 statt 45. In Presets nie eine CRSF-Option wählen, der Empfänger sitzt im Board.
 - **Mobula8:** hat eine eigene Schalterbelegung, im Preset "Alles zum Ankreuzen (bis 4.5)" die Belegung "Mobula8" wählen.
 - **Modelle aus dem Archiv:** Drei Rate-Profile passen ab 4.4 immer. Für den Rest zählen Firmware, GPS und Sensoren aus den Tabellen oben. Vorher ein frisches Backup machen.
 

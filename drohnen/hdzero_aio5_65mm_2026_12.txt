@@ -1,0 +1,318 @@
+# HDZero AIO5 mit 65-mm-Rahmen von BetaFPV, Target CRAZYBEEF4SX1280, Betaflight 2026.12.2 mit Custom Define ELRSV4 (ELRS 4.x)
+# Aus dem Backup vom 31.12.2026 (4.5.1) umgerechnet. Am 31.12.2026 eingespielt und zurueckgelesen, NOCH NICHT GEFLOGEN
+# Danach: Beschleunigungssensor kalibrieren, 3D-Bild und Motoren OHNE Propeller pruefen
+
+# Einbaulage: 4.5.1 war yaw = 45 mit gyro_1_sensor_align = DEFAULT. 2026.12 nutzt fest CW90 vom Board, deshalb 135
+set align_board_roll = 180
+set align_board_yaw = 135
+
+# Motoren wie bisher
+resource MOTOR 1 B08
+resource MOTOR 2 B10
+resource MOTOR 3 B06
+resource MOTOR 4 B07
+set motor_output_reordering = 0,3,2,1,4,5,6,7
+set yaw_motors_reversed = ON
+set motor_pwm_protocol = DSHOT300
+set dshot_burst = OFF
+set dshot_bitbang = AUTO
+set motor_poles = 12
+set pid_process_denom = 2
+set cpu_overclock = 120MHZ
+
+# HDZero am UART1
+set osd_uart = UART1
+set vtx_uart = UART1
+set msp_2_uart = UART1
+set vtx_type = MSP
+feature OSD
+feature TELEMETRY
+set osd_displayport_device = MSP
+set vcd_video_system = HD
+
+# expresslrs_uid entfernt: nach dem Einspielen neu binden
+
+# Akku
+set bat_capacity = 300
+set vbat_max_cell_voltage = 445
+set vbat_min_cell_voltage = 310
+set vbat_warning_cell_voltage = 325
+
+# Failsafe, Schalter, Beeper
+set failsafe_delay = 4
+set failsafe_recovery_delay = 20
+beeper -ARMED
+beacon RX_LOST
+beacon RX_SET
+aux 0 0 0 1800 2100 0 0
+aux 1 1 2 1275 1675 0 0
+aux 2 13 3 1700 2100 0 0
+aux 3 35 2 900 1250 0 0
+aux 4 39 1 900 1300 0 0
+set small_angle = 180
+set craft_name = Gsus
+
+# Video
+vtxtable bands 6
+vtxtable channels 8
+vtxtable band 1 BOSCAM_A A CUSTOM     0    0    0    0    0    0    0    0
+vtxtable band 2 BOSCAM_B B CUSTOM     0    0    0    0    0    0    0    0
+vtxtable band 3 BOSCAM_E E CUSTOM  5705    0    0    0    0    0    0    0
+vtxtable band 4 FATSHARK F CUSTOM  5740 5760    0 5800    0    0    0    0
+vtxtable band 5 RACEBAND R CUSTOM  5658 5695 5732 5769 5806 5843 5880 5917
+vtxtable band 6 LOWBAND  L CUSTOM     0    0    0    0    0    0    0    0
+vtxtable powerlevels 3
+vtxtable powervalues 14 23 0
+vtxtable powerlabels 25 200 0
+vtx 0 3 0 0 3 900 1300
+vtx 1 3 0 0 1 1300 1700
+vtx 2 3 0 0 2 1700 2100
+set vtx_band = 5
+set vtx_channel = 4
+set vtx_power = 1
+set vtx_freq = 5769
+
+# OSD
+set osd_vbat_pos = 45
+set osd_rssi_pos = 33
+set osd_link_quality_pos = 3564
+set osd_rssi_dbm_pos = 1517
+set osd_tim_1_pos = 1068
+set osd_tim_2_pos = 2560
+set osd_flymode_pos = 3630
+set osd_g_force_pos = 65
+set osd_throttle_pos = 2496
+set osd_vtx_channel_pos = 2593
+set osd_current_pos = 2528
+set osd_mah_drawn_pos = 3597
+set osd_craft_name_pos = 2610
+set osd_warnings_pos = 329
+set osd_avg_cell_voltage_pos = 2070
+set osd_disarmed_pos = 2517
+set osd_esc_rpm_pos = 161
+set osd_core_temp_pos = 15821
+set osd_warn_bitmask = 20479
+set osd_rssi_dbm_alarm = -95
+
+# Rates: 1 RACING, 2 FREESTYL, 3 CINEMA. Profil 4 bleibt Betaflight-Standard, so flog sie bisher
+rateprofile 0
+set rateprofile_name = RACING
+set rates_type = BETAFLIGHT
+set roll_rc_rate = 112
+set roll_srate = 70
+set roll_expo = 0
+set pitch_rc_rate = 90
+set pitch_srate = 70
+set pitch_expo = 0
+set yaw_rc_rate = 80
+set yaw_srate = 70
+set yaw_expo = 0
+rateprofile 1
+set rateprofile_name = FREESTYL
+set rates_type = ACTUAL
+set roll_rc_rate = 18
+set roll_srate = 100
+set roll_expo = 70
+set pitch_rc_rate = 18
+set pitch_srate = 100
+set pitch_expo = 70
+set yaw_rc_rate = 18
+set yaw_srate = 100
+set yaw_expo = 70
+rateprofile 2
+set rateprofile_name = CINEMA
+set rates_type = BETAFLIGHT
+set roll_rc_rate = 100
+set roll_srate = 59
+set roll_expo = 1
+set pitch_rc_rate = 100
+set pitch_srate = 59
+set pitch_expo = 1
+set yaw_rc_rate = 100
+set yaw_srate = 59
+set yaw_expo = 1
+rateprofile 0
+
+# PID-Profil 2: bisheriger Tune als Rueckfall (D-Werte umbenannt: frueher d_min/d, jetzt d/d_max)
+profile 1
+set profile_name = ALT
+set simplified_pids_mode = OFF
+set p_roll = 45
+set i_roll = 80
+set d_roll = 49
+set d_max_roll = 66
+set f_roll = 120
+set p_pitch = 47
+set i_pitch = 84
+set d_pitch = 56
+set d_max_pitch = 75
+set f_pitch = 125
+set p_yaw = 45
+set i_yaw = 80
+set f_yaw = 120
+set d_max_gain = 37
+set d_max_advance = 20
+
+# PID-Profil 1: HDZERO AIO5 65mm Whoop tune by Chris Rosser mit AOS 65mm Filters (offizielles Preset 2026.12)
+profile 0
+set yaw_spin_recovery = AUTO
+set motor_idle = 550
+set mixer_type = LEGACY
+set gyro_cal_on_first_arm = OFF
+set pid_at_min_throttle = ON
+set anti_gravity_gain = 80
+set anti_gravity_cutoff_hz = 5
+set anti_gravity_p_gain = 100
+set acc_limit_yaw = 0
+set acc_limit = 0
+set crash_dthreshold = 50
+set crash_gthreshold = 400
+set crash_setpoint_threshold = 350
+set crash_time = 500
+set crash_delay = 0
+set crash_recovery_angle = 10
+set crash_recovery_rate = 100
+set crash_limit_yaw = 200
+set crash_recovery = OFF
+set iterm_rotation = OFF
+set iterm_relax = RP
+set iterm_relax_type = SETPOINT
+set iterm_relax_cutoff = 15
+set iterm_windup = 80
+set pidsum_limit = 500
+set pidsum_limit_yaw = 400
+set throttle_boost = 5
+set throttle_boost_cutoff = 15
+set p_pitch = 47
+set i_pitch = 84
+set d_pitch = 34
+set f_pitch = 125
+set p_roll = 45
+set i_roll = 80
+set d_roll = 30
+set f_roll = 120
+set p_yaw = 45
+set i_yaw = 80
+set d_yaw = 0
+set f_yaw = 120
+set angle_p_gain = 50
+set angle_feedforward = 50
+set angle_feedforward_smoothing_ms = 80
+set angle_limit = 60
+set angle_earth_ref = 100
+set horizon_level_strength = 75
+set horizon_limit_sticks = 75
+set horizon_limit_degrees = 135
+set horizon_ignore_sticks = OFF
+set horizon_delay_ms = 500
+set d_max_roll = 40
+set d_max_pitch = 46
+set d_max_yaw = 0
+set d_max_gain = 0
+set d_max_advance = 35
+set thrust_linear = 0
+set feedforward_transition = 0
+set auto_profile_cell_count = 0
+set vbat_sag_compensation = 0
+set motor_output_limit = 100
+set level_race_mode = OFF
+set launch_control_mode = PITCHONLY
+set launch_trigger_allow_reset = ON
+set launch_trigger_throttle_percent = 20
+set launch_angle_limit = 0
+set launch_control_gain = 40
+set feedforward_max_rate_limit = 90
+set feedforward_yaw_hold_gain = 15
+set feedforward_yaw_hold_time = 100
+set dyn_idle_min_rpm = 0
+set dyn_idle_p_gain = 50
+set dyn_idle_i_gain = 50
+set dyn_idle_d_gain = 50
+set dyn_idle_max_increase = 150
+set simplified_pids_mode = RPY
+set simplified_master_multiplier = 100
+set simplified_i_gain = 100
+set simplified_d_gain = 100
+set simplified_pi_gain = 100
+set simplified_d_max_gain = 100
+set simplified_feedforward_gain = 100
+set simplified_pitch_d_gain = 100
+set simplified_pitch_pi_gain = 100
+set tpa_mode = D
+set tpa_rate = 65
+set tpa_breakpoint = 1350
+set tpa_low_rate = 20
+set tpa_low_breakpoint = 1050
+set tpa_low_always = OFF
+set ez_landing_threshold = 25
+set ez_landing_limit = 15
+set ez_landing_speed = 50
+set profile_name = AOS 65mm
+set angle_p_gain = 100
+set simplified_master_multiplier = 130
+set simplified_pi_gain = 130
+set simplified_d_max_gain = 0
+set simplified_pitch_pi_gain = 90
+set tpa_mode = PD
+set tpa_rate = 55
+set d_max_advance = 0
+set feedforward_max_rate_limit = 95
+set thrust_linear = 25
+set dyn_idle_min_rpm = 100
+set dyn_idle_p_gain = 40
+set gyro_hardware_lpf = NORMAL
+set gyro_lpf1_type = PT1
+set gyro_lpf1_static_hz = 250
+set gyro_lpf2_type = PT1
+set gyro_lpf2_static_hz = 500
+set gyro_notch1_hz = 0
+set gyro_notch1_cutoff = 0
+set gyro_notch2_hz = 0
+set gyro_notch2_cutoff = 0
+defaults group_id 554 nosave
+set gyro_lpf1_dyn_min_hz = 250
+set gyro_lpf1_dyn_max_hz = 500
+set gyro_lpf1_dyn_expo = 5
+set gyro_filter_debug_axis = ROLL
+set acc_lpf_hz = 25
+set dshot_bidir = OFF
+set simplified_gyro_filter = ON
+set simplified_gyro_filter_multiplier = 100
+defaults group_id 544 nosave
+set dterm_lpf1_dyn_min_hz = 75
+set dterm_lpf1_dyn_max_hz = 150
+set dterm_lpf1_dyn_expo = 5
+set dterm_lpf1_type = PT1
+set dterm_lpf1_static_hz = 75
+set dterm_lpf2_type = PT1
+set dterm_lpf2_static_hz = 150
+set dterm_notch_hz = 0
+set dterm_notch_cutoff = 0
+set yaw_lowpass_hz = 100
+set simplified_dterm_filter = ON
+set simplified_dterm_filter_multiplier = 100
+set gyro_lpf1_dyn_min_hz = 0
+set gyro_lpf1_dyn_max_hz = 0
+set gyro_lpf1_static_hz = 0
+set gyro_lpf2_static_hz = 1000
+set simplified_gyro_filter = OFF
+set dyn_notch_count = 1
+set dyn_notch_q = 500
+set dyn_notch_min_hz = 150
+set dshot_bidir = ON
+set rpm_filter_harmonics = 1
+set rpm_filter_fade_range_hz = 50
+set rpm_filter_min_hz = 100
+set dterm_lpf1_dyn_min_hz = 75
+set dterm_lpf1_dyn_max_hz = 150
+set dterm_lpf1_type = PT1
+set dterm_lpf2_static_hz = 150
+set simplified_dterm_filter = ON
+set vbat_sag_compensation = 100
+set vbat_sag_lpf_period = 2
+set small_angle = 180
+set yaw_motors_reversed = ON
+simplified_tuning apply
+
+profile 0
+rateprofile 0

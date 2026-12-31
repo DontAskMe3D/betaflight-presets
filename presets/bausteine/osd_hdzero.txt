@@ -12,3 +12,5 @@
 feature OSD
 set osd_displayport_device = MSP
 set vcd_video_system = HD
+# Die Brille kennt nur Schriftseite 0, sonst sind kritische Warnungen (LAND NOW) unsichtbar
+set displayport_msp_fonts = 0,0,0,0

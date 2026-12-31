@@ -28,6 +28,8 @@ set vtx_type = MSP
 feature OSD
 feature TELEMETRY
 set osd_displayport_device = MSP
+# HDZero kennt nur Schriftseite 0, sonst sind kritische Warnungen (LAND NOW) unsichtbar
+set displayport_msp_fonts = 0,0,0,0
 set vcd_video_system = HD
 
 # expresslrs_uid entfernt: nach dem Einspielen neu binden

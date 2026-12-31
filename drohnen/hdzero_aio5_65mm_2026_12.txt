@@ -72,26 +72,27 @@ set vtx_channel = 4
 set vtx_power = 1
 set vtx_freq = 5769
 
-# OSD
+# OSD: Akku links der Mitte, Warnungen knapp ueber der Mitte, Rest nach innen gerueckt.
+# Kerntemperatur-Warnung aus (20351 statt 20479), sie haette Vorrang vor LOW BATTERY
 set osd_vbat_pos = 45
 set osd_rssi_pos = 33
-set osd_link_quality_pos = 3564
+set osd_link_quality_pos = 3493
 set osd_rssi_dbm_pos = 1517
 set osd_tim_1_pos = 1068
-set osd_tim_2_pos = 2560
-set osd_flymode_pos = 3630
+set osd_tim_2_pos = 2503
+set osd_flymode_pos = 3557
 set osd_g_force_pos = 65
-set osd_throttle_pos = 2496
-set osd_vtx_channel_pos = 2593
-set osd_current_pos = 2528
-set osd_mah_drawn_pos = 3597
-set osd_craft_name_pos = 2610
-set osd_warnings_pos = 329
-set osd_avg_cell_voltage_pos = 2070
-set osd_disarmed_pos = 2517
+set osd_throttle_pos = 2439
+set osd_vtx_channel_pos = 2535
+set osd_current_pos = 2471
+set osd_mah_drawn_pos = 3525
+set osd_craft_name_pos = 2551
+set osd_warnings_pos = 2291
+set osd_avg_cell_voltage_pos = 2348
+set osd_disarmed_pos = 2453
 set osd_esc_rpm_pos = 161
-set osd_core_temp_pos = 15821
-set osd_warn_bitmask = 20479
+set osd_core_temp_pos = 3461
+set osd_warn_bitmask = 20351
 set osd_rssi_dbm_alarm = -95
 
 # Rates: 1 RACING, 2 FREESTYL, 3 CINEMA. Profil 4 bleibt Betaflight-Standard, so flog sie bisher

@@ -160,6 +160,11 @@
 #$ OPTION_GROUP END
 
 #$ OPTION_GROUP BEGIN: (EXCLUSIVE) OSD-Layout (loescht vorher das alte)
+    #$ OPTION BEGIN (UNCHECKED): Standard mit Warnungen (HDZero)
+        #$ INCLUDE: presets/bausteine/osd_leeren.txt
+        #$ INCLUDE: presets/bausteine/osd_layout_standard.txt
+        #$ INCLUDE: presets/bausteine/osd_warnungen_bis_4_5.txt
+    #$ OPTION END
     #$ OPTION BEGIN (UNCHECKED): Stick-Anzeige (Crazybee, Flywoo)
         #$ INCLUDE: presets/bausteine/osd_leeren.txt
         #$ INCLUDE: presets/bausteine/osd_layout_crazybee.txt

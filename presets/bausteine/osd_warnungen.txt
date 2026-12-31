@@ -9,4 +9,5 @@
 #$ DESCRIPTION: Ab 2025.12 sind die Warnungen anders nummeriert, deshalb gibt es fuer aeltere Versionen ein eigenes Preset.
 
 set osd_rssi_dbm_alarm = -95
-set osd_warn_bitmask = 20479
+# Kerntemperatur-Warnung ist aus, sie haette Vorrang vor LOW BATTERY
+set osd_warn_bitmask = 20351

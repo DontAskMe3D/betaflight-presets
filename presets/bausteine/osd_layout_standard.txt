@@ -1,0 +1,23 @@
+#$ TITLE: Grins - OSD-Layout Standard
+#$ FIRMWARE_VERSION: 4.4
+#$ FIRMWARE_VERSION: 4.5
+#$ FIRMWARE_VERSION: 2025.12
+#$ FIRMWARE_VERSION: 2026.12
+#$ CATEGORY: OSD
+#$ STATUS: COMMUNITY
+#$ KEYWORDS: grins, osd, layout, standard
+#$ AUTHOR: Grins
+#$ DESCRIPTION: Standard fuer alle HDZero-Drohnen (50x18): Zellspannung links der Mitte, Warnungen knapp ueber der Mitte, der Rest nach innen gerueckt.
+
+set osd_avg_cell_voltage_pos = 2348
+set osd_warnings_pos = 2291
+set osd_throttle_pos = 2439
+set osd_current_pos = 2471
+set osd_tim_2_pos = 2503
+set osd_vtx_channel_pos = 2535
+set osd_core_temp_pos = 3461
+set osd_link_quality_pos = 3493
+set osd_mah_drawn_pos = 3525
+set osd_flymode_pos = 3557
+set osd_craft_name_pos = 2551
+set osd_disarmed_pos = 2453

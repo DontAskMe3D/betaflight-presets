@@ -36,9 +36,9 @@
     #$ INCLUDE: presets/bausteine/vtx_hdzero.txt
 #$ OPTION END
 
-#$ OPTION BEGIN (CHECKED): OSD-Layout Racing mit Warnungen
+#$ OPTION BEGIN (CHECKED): OSD-Layout Standard mit Warnungen
     #$ INCLUDE: presets/bausteine/osd_leeren.txt
-    #$ INCLUDE: presets/bausteine/osd_layout_neutronrc.txt
+    #$ INCLUDE: presets/bausteine/osd_layout_standard.txt
     #$ INCLUDE: presets/bausteine/osd_warnungen_bis_4_5.txt
 #$ OPTION END
 

@@ -202,7 +202,7 @@
   "presets": [
     {
       "fullPath": "presets/alles_bis_4_5.txt",
-      "hash": "02b72454dff48944215062bb39fa617e48dd8f5f5ecc1b0e1e6754840740785c",
+      "hash": "d9193742883ed7f3e754ea8d8d06908bd272d04d22f50659f505b3aef015acfc",
       "title": "Grins - 2 Alles zum Ankreuzen (bis 4.5)",
       "firmware_version": [
         "4.4",
@@ -259,7 +259,7 @@
     },
     {
       "fullPath": "presets/osd_und_video.txt",
-      "hash": "6352909af87ae5d49a8eb8c16de3033c710c4d1cd362ab6feeee502b0b0efc9a",
+      "hash": "3ab6508f69d48a224741c1e563e18d30a5b0e265a6724f5ed04ec6e27e52992f",
       "title": "Grins - 4 OSD und Video",
       "firmware_version": [
         "2025.12",
@@ -284,7 +284,7 @@
     },
     {
       "fullPath": "presets/race_5zoll.txt",
-      "hash": "b348f6d776f2d5fdce54686ee5a65421467c702e3f43930a7a582fe166ae9fd5",
+      "hash": "40ce54b9d1b0d0ee22763e6092cd0d0b4c6d84149e890d57b6e578c278c03c00",
       "title": "Grins - 1 Race 5 Zoll, alles auf einmal",
       "firmware_version": [
         "2025.12",
@@ -312,7 +312,7 @@
     },
     {
       "fullPath": "presets/race_5zoll_bis_4_5.txt",
-      "hash": "bbf3ef6bd81725d936f770dab7b80d49e9ef22917cd1cc7ffa5369402c93a2b8",
+      "hash": "a52cc887d7e60ffa0dd02935eb490b43ca5104c2d1fb04b249631235dec00638",
       "title": "Grins - 1 Race 5 Zoll, alles auf einmal (bis 4.5)",
       "firmware_version": [
         "4.4",

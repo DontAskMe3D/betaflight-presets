@@ -8,4 +8,5 @@
 #$ DESCRIPTION: Akku, Failsafe, ESC, Beeper, GPS Rescue und schwaches Signal (dBm).
 
 set osd_rssi_dbm_alarm = -95
-set osd_warn_bitmask = 40959
+# Kerntemperatur-Warnung ist aus, sie haette Vorrang vor LOW BATTERY
+set osd_warn_bitmask = 40831

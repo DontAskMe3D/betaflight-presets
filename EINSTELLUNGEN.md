@@ -22,7 +22,7 @@ Im Configurator unter **Presets** nach **Grins** suchen. ✔ heißt vorausgewäh
 | Einzeln | Drei Rate-Profile: RACING (MCK), FREESTYL, CINEMA ✔ |
 | Einzeln | Race-Gaskurve 25/65, in Profil 1 bis 3 ✔ |
 | Einzeln | OSD auf HDZero und VTX-Tabelle ✔ |
-| Einzeln | OSD-Layout Racing mit Warnungen ✔ |
+| Einzeln | OSD-Layout Standard mit Warnungen ✔ |
 | Extras (nicht geflogen) | Launch Control auf AUX2 Mitte |
 | Extras (nicht geflogen) | Turtle mit Autostopp |
 | Extras (nicht geflogen) | Dynamic Idle 3500 (braucht bidirektionales DShot) |
@@ -67,6 +67,7 @@ Im Configurator unter **Presets** nach **Grins** suchen. ✔ heißt vorausgewäh
 | --- | --- |
 | HDZero | OSD auf HDZero umstellen |
 | HDZero | VTX-Tabelle, Start auf R3 mit 25 mW |
+| OSD-Layout (loescht vorher das alte) – **nur eine** | Standard mit Warnungen (HDZero) |
 | OSD-Layout (loescht vorher das alte) – **nur eine** | Stick-Anzeige (Crazybee, Flywoo) |
 | OSD-Layout (loescht vorher das alte) – **nur eine** | Racing (NeutronRC) |
 | OSD-Layout (loescht vorher das alte) – **nur eine** | DJI O4 (NeutronRC Mini) |
@@ -194,7 +195,8 @@ Die drei Profile:
 | --- | --- | --- | --- |
 | `vtx_band`, `vtx_channel`, `vtx_power` | alles | 5, 3, 1 | Funkkanal und Sendeleistung, Leistung ist die Stufe in der VTX-Tabelle |
 | `osd_displayport_device`, `vcd_video_system` | alles | MSP, HD | OSD über das digitale Videosystem |
-| `osd_warn_bitmask` | alles | 20479 (ab 2025.12) | Welche Warnungen erscheinen. Bis 4.5 anders nummeriert |
+| `osd_warn_bitmask` | alles | 20351 (ab 2025.12), 40831 (bis 4.5) | Welche Warnungen erscheinen. Ohne Kerntemperatur, sie würde LOW BATTERY verdecken |
+| `displayport_msp_fonts` | HDZero | 0,0,0,0 | Sonst sind kritische Warnungen wie LAND NOW unsichtbar |
 | `osd_rssi_dbm_alarm` | alles | -95 | Warnung bei schwachem Signal |
 | `osd_..._pos` | alles | je Layout | Position der Anzeigen |
 

@@ -42,6 +42,7 @@ Die Preset-Dateien nicht in die CLI kopieren, dort wären alle Varianten gleichz
 - **Alte Schalter werden gelöscht**, auch Chirp. Chirp bei Bedarf danach in "5 Motoren und Tuning" anhaken.
 - **Nicht für** GPS-Drohnen, Whoops oder schwache Drohnen.
 - **Passt vermutlich zu:** NeutronRC F435 SE und den Archiv-Modellen Foxeer Caesar, Foxeer Caesar V2 und Switchback Pro (alle 5 Zoll mit HDZero). Vorher prüfen, ob die Hardware noch stimmt. Noch auf keiner Drohne geladen.
+- **OSD:** Das Standard-Layout ist im Race-Preset schon angehakt. Bei allen anderen HDZero-Drohnen in "4 OSD und Video" **Standard mit Warnungen** wählen. Es ersetzt die alten Layouts, die bleiben nur zur Auswahl.
 - **Für Agenten:** Einen 5-Zoll-Racer mit HDZero immer mit diesem Preset einrichten und danach `get thr_` in allen drei Rate-Profilen zurücklesen.
 
 ## Drohnen mit GPS

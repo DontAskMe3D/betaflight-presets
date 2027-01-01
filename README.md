@@ -142,7 +142,7 @@ Stand der Backups vom Dezember 2026. ✔ passt, ✖ passt nicht, ⚠ erst prüfe
 
 - **NeutronRC F435 Mini:** benutzt andere Mode-Plätze. In Preset 3 zusätzlich "Alle alten Schalter vorher loeschen" anhaken, sonst mischen sich alte und neue Belegung. AUX2 oben ist dort heute Position halten, das ändert sich dann.
 - **Mini, wichtig:** Im Backup fliegt sie bei Funkverlust automatisch zurück, schon ab 5 Satelliten und ohne Kompass. Bitte vor dem nächsten Flug prüfen.
-- **HDZero AIO5 mit ELRS 4:** Firmware mit dem Custom Define `ELRSV4` bauen. Ab 2026.12 liegt die Sensor-Lage fest, deshalb kommen zu `align_board_yaw` 90 Grad dazu: 65 mm von 45 auf 135, 75 mm von 135 auf 225. In Presets nie eine CRSF-Option wählen, der Empfänger sitzt im Board.
+- **HDZero AIO5 mit ELRS 4:** Firmware mit dem Custom Define `ELRSV4` bauen. Ab 2026.12 liegt die Sensor-Lage fest, deshalb kommen zu `align_board_yaw` 90 Grad dazu: 65 mm von 45 auf 135. Bei der 75 mm war schon der alte Wert 135 falsch, richtig ist dort 45. Deshalb nach jeder Umstellung den Kipptest machen. In Presets nie eine CRSF-Option wählen, der Empfänger sitzt im Board.
 - **Mobula8:** hat eine eigene Schalterbelegung, im Preset "Alles zum Ankreuzen (bis 4.5)" die Belegung "Mobula8" wählen.
 - **Modelle aus dem Archiv:** Drei Rate-Profile passen ab 4.4 immer. Für den Rest zählen Firmware, GPS und Sensoren aus den Tabellen oben. Vorher ein frisches Backup machen.
 

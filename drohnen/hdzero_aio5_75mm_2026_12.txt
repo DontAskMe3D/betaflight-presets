@@ -1,9 +1,9 @@
 # HDZero AIO5 mit 75-mm-Rahmen (Mobula7 V4), Happymodel 1002 ca. 20000 KV, Gemfan 3-Blatt 40 mm. Target CRAZYBEEF4SX1280, Betaflight 2026.12.2 mit Custom Define ELRSV4 (ELRS 4.x)
 # Aus dem Backup vom 01.01.2027 (4.5.2) umgerechnet. Am 01.01.2027 eingespielt und zurueckgelesen, NOCH NICHT GEFLOGEN
 
-# Einbaulage: 4.5.2 war yaw = 135 mit gyro_1_sensor_align = DEFAULT. 2026.12 nutzt fest CW90 vom Board, deshalb 225
+# Einbaulage: Der alte Wert 135 (4.5.2) war um 180 Grad falsch (Kipptest und Motorreihenfolge, 01.01.2027). Richtig ist 45
 set align_board_roll = 180
-set align_board_yaw = 225
+set align_board_yaw = 45
 
 # Motoren wie bisher
 resource MOTOR 1 B08

@@ -155,46 +155,23 @@ set yaw_srate = 59
 set yaw_expo = 1
 rateprofile 0
 
-# Filter wie bisher
-set gyro_lpf1_static_hz = 0
-set gyro_lpf1_dyn_min_hz = 0
-set gyro_lpf1_dyn_max_hz = 0
+# Filter: Werk der Happymodel Mobula7 Freestyle HD (AIO5, Betaflight 4.5.1)
+set simplified_gyro_filter = ON
+set gyro_lpf1_static_hz = 250
+set gyro_lpf1_dyn_min_hz = 250
+set gyro_lpf1_dyn_max_hz = 500
 set gyro_lpf2_static_hz = 500
-set dyn_notch_count = 1
+set dyn_notch_count = 2
 set dyn_notch_q = 600
 set dyn_notch_min_hz = 100
-set dyn_notch_max_hz = 750
-set rpm_filter_harmonics = 1
+set dyn_notch_max_hz = 650
+set rpm_filter_harmonics = 3
+set rpm_filter_weights = 100,20,100
 set rpm_filter_min_hz = 100
-set rpm_filter_fade_range_hz = 120
+set rpm_filter_fade_range_hz = 100
 
-# PID-Profil 2: Werkstune der BetaFPV Air75 (75 mm, 1S, 40-mm-Propeller) zum Ausprobieren. Dynamic Idle vom bisherigen Tune
+# PID-Profil 2: bisheriger Tune (stammt von der Mobula6, D umbenannt: frueher d_min/d, jetzt d/d_max)
 profile 1
-set profile_name = AIR75
-set simplified_pids_mode = OFF
-set throttle_boost = 0
-set p_roll = 61
-set i_roll = 110
-set d_roll = 37
-set d_max_roll = 40
-set f_roll = 79
-set p_pitch = 64
-set i_pitch = 115
-set d_pitch = 43
-set d_max_pitch = 46
-set f_pitch = 82
-set p_yaw = 61
-set i_yaw = 110
-set f_yaw = 79
-set d_max_gain = 37
-set d_max_advance = 20
-set tpa_rate = 75
-set tpa_breakpoint = 1250
-set dyn_idle_min_rpm = 180
-set dyn_idle_p_gain = 35
-
-# PID-Profil 1 (aktiv): bisheriger Tune (D umbenannt: frueher d_min/d, jetzt d/d_max)
-profile 0
 set profile_name = BISHER
 set simplified_pids_mode = OFF
 set p_roll = 42
@@ -223,6 +200,33 @@ set feedforward_boost = 18
 set dyn_idle_min_rpm = 180
 set dyn_idle_p_gain = 35
 set ez_landing_limit = 5
+
+# PID-Profil 1 (aktiv): Werkstune der Happymodel Mobula7 Freestyle HD. Werk: RS0802 25000 KV, hier 1002. Dynamic Idle und Feedforward-Glaettung nicht vom Werk
+profile 0
+set profile_name = MOBULA7
+set simplified_pids_mode = OFF
+set p_roll = 41
+set i_roll = 70
+set d_roll = 37
+set d_max_roll = 37
+set f_roll = 111
+set p_pitch = 41
+set i_pitch = 70
+set d_pitch = 37
+set d_max_pitch = 37
+set f_pitch = 110
+set p_yaw = 41
+set i_yaw = 70
+set f_yaw = 111
+set d_max_gain = 0
+set pidsum_limit_yaw = 1000
+set iterm_relax_cutoff = 30
+set dterm_lpf1_dyn_expo = 7
+set vbat_sag_compensation = 100
+set thrust_linear = 20
+set ez_landing_limit = 5
+set dyn_idle_min_rpm = 180
+set dyn_idle_p_gain = 35
 
 profile 0
 rateprofile 0
